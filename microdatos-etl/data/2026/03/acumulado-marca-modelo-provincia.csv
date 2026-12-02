@@ -92,10 +92,10 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "APRILIA","SR GT 125","Jaén","Andalucía","125",5
 "APRILIA","SR GT 125","Lleida","Cataluña","125",2
 "APRILIA","SR GT 125","Lugo","Galicia","125",1
-"APRILIA","SR GT 125","Madrid","Comunidad de Madrid","125",10
+"APRILIA","SR GT 125","Madrid","Comunidad de Madrid","125",9
 "APRILIA","SR GT 125","Málaga","Andalucía","125",12
 "APRILIA","SR GT 125","Murcia","Región de Murcia","125",7
-"APRILIA","SR GT 125","Navarra","Comunidad Foral de Navarra","125",2
+"APRILIA","SR GT 125","Navarra","Comunidad Foral de Navarra","125",3
 "APRILIA","SR GT 125","Palmas (Las)","Canarias","125",9
 "APRILIA","SR GT 125","Pontevedra","Galicia","125",5
 "APRILIA","SR GT 125","Rioja (La)","La Rioja","125",1
@@ -239,27 +239,16 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "BENDA","LFC700","Girona","Cataluña","680",1
 "BENDA","LFC700","Granada","Andalucía","680",1
 "BENDA","LFC700","Lleida","Cataluña","680",1
-"BENDA","LFC700","Madrid","Comunidad de Madrid","680",2
+"BENDA","LFC700","Madrid","Comunidad de Madrid","680",1
 "BENDA","LFC700","Tarragona","Cataluña","680",1
+"BENDA","LFC700","Toledo","Castilla-La Mancha","680",1
 "BENDA","LFC700","Zaragoza","Aragón","680",1
-"BENDA","NAPOLEON","Albacete","Castilla-La Mancha","476",1
-"BENDA","NAPOLEON","Alicante/Alacant","Comunidad Valenciana","476",1
-"BENDA","NAPOLEON","Almería","Andalucía","476",2
-"BENDA","NAPOLEON","Asturias","Principado de Asturias","476",1
-"BENDA","NAPOLEON","Barcelona","Cataluña","476",2
-"BENDA","NAPOLEON","Cádiz","Andalucía","476",1
-"BENDA","NAPOLEON","Girona","Cataluña","476",1
-"BENDA","NAPOLEON","Guadalajara","Castilla-La Mancha","476",1
-"BENDA","NAPOLEON","Palmas (Las)","Canarias","476",1
-"BENDA","NAPOLEON","Pontevedra","Galicia","476",1
-"BENDA","NAPOLEON","Valladolid","Castilla y León","476",1
 "BENDA","NAPOLEON 125","Alicante/Alacant","Comunidad Valenciana","125",3
 "BENDA","NAPOLEON 125","Barcelona","Cataluña","125",5
 "BENDA","NAPOLEON 125","Bizkaia","País Vasco","125",1
 "BENDA","NAPOLEON 125","Cáceres","Extremadura","125",1
 "BENDA","NAPOLEON 125","Cádiz","Andalucía","125",2
 "BENDA","NAPOLEON 125","Ciudad Real","Castilla-La Mancha","125",1
-"BENDA","NAPOLEON 125","Córdoba","Andalucía","125",1
 "BENDA","NAPOLEON 125","Coruña (A)","Galicia","125",2
 "BENDA","NAPOLEON 125","Cuenca","Castilla-La Mancha","125",2
 "BENDA","NAPOLEON 125","Girona","Cataluña","125",2
@@ -267,6 +256,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "BENDA","NAPOLEON 125","Guadalajara","Castilla-La Mancha","125",1
 "BENDA","NAPOLEON 125","Huelva","Andalucía","125",2
 "BENDA","NAPOLEON 125","Huesca","Aragón","125",1
+"BENDA","NAPOLEON 125","Jaén","Andalucía","125",1
 "BENDA","NAPOLEON 125","Madrid","Comunidad de Madrid","125",8
 "BENDA","NAPOLEON 125","Málaga","Andalucía","125",1
 "BENDA","NAPOLEON 125","Murcia","Región de Murcia","125",1
@@ -288,6 +278,17 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "BENDA","NAPOLEON 250","Murcia","Región de Murcia","249",1
 "BENDA","NAPOLEON 250","Navarra","Comunidad Foral de Navarra","249",1
 "BENDA","NAPOLEON 250","Zaragoza","Aragón","249",1
+"BENDA","NAPOLEON 500","Albacete","Castilla-La Mancha","476",1
+"BENDA","NAPOLEON 500","Alicante/Alacant","Comunidad Valenciana","476",1
+"BENDA","NAPOLEON 500","Almería","Andalucía","476",2
+"BENDA","NAPOLEON 500","Asturias","Principado de Asturias","476",1
+"BENDA","NAPOLEON 500","Barcelona","Cataluña","476",2
+"BENDA","NAPOLEON 500","Cádiz","Andalucía","476",1
+"BENDA","NAPOLEON 500","Girona","Cataluña","476",1
+"BENDA","NAPOLEON 500","Guadalajara","Castilla-La Mancha","476",1
+"BENDA","NAPOLEON 500","Palmas (Las)","Canarias","476",1
+"BENDA","NAPOLEON 500","Pontevedra","Galicia","476",1
+"BENDA","NAPOLEON 500","Valladolid","Castilla y León","476",1
 "BENDA","V302C","Ciudad Real","Castilla-La Mancha","298",1
 "BENDA","V302C","Palmas (Las)","Canarias","298",1
 "BENDA","V302C","Valencia/València","Comunidad Valenciana","298",1
@@ -344,39 +345,6 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "BENELLI","TRK 702","Pontevedra","Galicia","698",2
 "BENELLI","TRK 702","Segovia","Castilla y León","698",1
 "BENELLI","TRK 702","Valencia/València","Comunidad Valenciana","698",1
-"BETA","N/A","Álava/Araba","País Vasco","293",1
-"BETA","N/A","Alicante/Alacant","Comunidad Valenciana","293",1
-"BETA","N/A","Almería","Andalucía","293",4
-"BETA","N/A","Ávila","Castilla y León","293",3
-"BETA","N/A","Barcelona","Cataluña","293",29
-"BETA","N/A","Bizkaia","País Vasco","293",1
-"BETA","N/A","Burgos","Castilla y León","293",1
-"BETA","N/A","Cáceres","Extremadura","293",2
-"BETA","N/A","Cádiz","Andalucía","293",9
-"BETA","N/A","Cantabria","Cantabria","293",1
-"BETA","N/A","Córdoba","Andalucía","293",1
-"BETA","N/A","Coruña (A)","Galicia","293",5
-"BETA","N/A","Cuenca","Castilla-La Mancha","293",2
-"BETA","N/A","Gipuzkoa","País Vasco","293",2
-"BETA","N/A","Girona","Cataluña","293",5
-"BETA","N/A","Granada","Andalucía","293",3
-"BETA","N/A","Huelva","Andalucía","293",3
-"BETA","N/A","Illes Balears","Illes Balears","293",2
-"BETA","N/A","Jaén","Andalucía","293",1
-"BETA","N/A","León","Castilla y León","293",1
-"BETA","N/A","Lleida","Cataluña","293",1
-"BETA","N/A","Madrid","Comunidad de Madrid","293",6
-"BETA","N/A","Málaga","Andalucía","293",2
-"BETA","N/A","Murcia","Región de Murcia","293",1
-"BETA","N/A","Navarra","Comunidad Foral de Navarra","293",2
-"BETA","N/A","Pontevedra","Galicia","293",1
-"BETA","N/A","Rioja (La)","La Rioja","293",1
-"BETA","N/A","Santa Cruz de Tenerife","Canarias","293",1
-"BETA","N/A","Sevilla","Andalucía","293",7
-"BETA","N/A","Tarragona","Cataluña","293",7
-"BETA","N/A","Teruel","Aragón","293",2
-"BETA","N/A","Toledo","Castilla-La Mancha","293",2
-"BETA","N/A","Valencia/València","Comunidad Valenciana","293",4
 "BETA","RR 4T 430 MY24","Zamora","Castilla y León","431",1
 "BMW","C 400 GT","Álava/Araba","País Vasco","350",1
 "BMW","C 400 GT","Albacete","Castilla-La Mancha","350",3
@@ -395,14 +363,14 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "BMW","C 400 GT","Córdoba","Andalucía","350",2
 "BMW","C 400 GT","Coruña (A)","Galicia","350",1
 "BMW","C 400 GT","Gipuzkoa","País Vasco","350",2
-"BMW","C 400 GT","Girona","Cataluña","350",4
+"BMW","C 400 GT","Girona","Cataluña","350",3
 "BMW","C 400 GT","Granada","Andalucía","350",6
 "BMW","C 400 GT","Guadalajara","Castilla-La Mancha","350",1
 "BMW","C 400 GT","Illes Balears","Illes Balears","350",3
 "BMW","C 400 GT","Jaén","Andalucía","350",1
 "BMW","C 400 GT","León","Castilla y León","350",1
 "BMW","C 400 GT","Lleida","Cataluña","350",1
-"BMW","C 400 GT","Madrid","Comunidad de Madrid","350",28
+"BMW","C 400 GT","Madrid","Comunidad de Madrid","350",29
 "BMW","C 400 GT","Málaga","Andalucía","350",12
 "BMW","C 400 GT","Murcia","Región de Murcia","350",4
 "BMW","C 400 GT","Palmas (Las)","Canarias","350",2
@@ -547,7 +515,6 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "BMW","F 900 R A2","Alicante/Alacant","Comunidad Valenciana","895",2
 "BMW","F 900 R A2","Barcelona","Cataluña","895",10
 "BMW","F 900 R A2","Bizkaia","País Vasco","895",2
-"BMW","F 900 R A2","Cantabria","Cantabria","895",1
 "BMW","F 900 R A2","Illes Balears","Illes Balears","895",1
 "BMW","F 900 R A2","Madrid","Comunidad de Madrid","895",7
 "BMW","F 900 R A2","Málaga","Andalucía","895",1
@@ -569,7 +536,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "BMW","F 900 XR","Huelva","Andalucía","895",1
 "BMW","F 900 XR","Jaén","Andalucía","895",2
 "BMW","F 900 XR","Lleida","Cataluña","895",1
-"BMW","F 900 XR","Madrid","Comunidad de Madrid","895",9
+"BMW","F 900 XR","Madrid","Comunidad de Madrid","895",10
 "BMW","F 900 XR","Málaga","Andalucía","895",2
 "BMW","F 900 XR","Murcia","Región de Murcia","895",2
 "BMW","F 900 XR","Palencia","Castilla y León","895",1
@@ -578,7 +545,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "BMW","F 900 XR","Rioja (La)","La Rioja","895",1
 "BMW","F 900 XR","Sevilla","Andalucía","895",4
 "BMW","F 900 XR","Tarragona","Cataluña","895",2
-"BMW","F 900 XR","Toledo","Castilla-La Mancha","895",3
+"BMW","F 900 XR","Toledo","Castilla-La Mancha","895",2
 "BMW","F 900 XR","Valencia/València","Comunidad Valenciana","895",5
 "BMW","F 900 XR","Zamora","Castilla y León","895",1
 "BMW","F 900 XR","Zaragoza","Aragón","895",2
@@ -627,16 +594,15 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "BMW","R 12","Málaga","Andalucía","1170",1
 "BMW","R 12","Valencia/València","Comunidad Valenciana","1170",1
 "BMW","R 12 G/S","Alicante/Alacant","Comunidad Valenciana","1170",2
-"BMW","R 12 G/S","Barcelona","Cataluña","1170",8
+"BMW","R 12 G/S","Barcelona","Cataluña","1170",9
 "BMW","R 12 G/S","Bizkaia","País Vasco","1170",1
 "BMW","R 12 G/S","Illes Balears","Illes Balears","1170",3
-"BMW","R 12 G/S","Madrid","Comunidad de Madrid","1170",7
+"BMW","R 12 G/S","Madrid","Comunidad de Madrid","1170",8
 "BMW","R 12 G/S","Málaga","Andalucía","1170",1
 "BMW","R 12 G/S","Melilla","Melilla","1170",1
-"BMW","R 12 G/S","Navarra","Comunidad Foral de Navarra","1170",2
+"BMW","R 12 G/S","Navarra","Comunidad Foral de Navarra","1170",1
 "BMW","R 12 G/S","Santa Cruz de Tenerife","Canarias","1170",1
 "BMW","R 12 G/S","Sevilla","Andalucía","1170",1
-"BMW","R 12 G/S","Tarragona","Cataluña","1170",1
 "BMW","R 12 G/S","Valencia/València","Comunidad Valenciana","1170",2
 "BMW","R 12 G/S","Valladolid","Castilla y León","1170",1
 "BMW","R 12 G/S","Zaragoza","Aragón","1170",1
@@ -671,7 +637,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "BMW","R 1300 GS","Granada","Andalucía","1300",7
 "BMW","R 1300 GS","Illes Balears","Illes Balears","1300",9
 "BMW","R 1300 GS","Jaén","Andalucía","1300",2
-"BMW","R 1300 GS","Madrid","Comunidad de Madrid","1300",67
+"BMW","R 1300 GS","Madrid","Comunidad de Madrid","1300",68
 "BMW","R 1300 GS","Málaga","Andalucía","1300",6
 "BMW","R 1300 GS","Murcia","Región de Murcia","1300",3
 "BMW","R 1300 GS","Navarra","Comunidad Foral de Navarra","1300",4
@@ -684,7 +650,6 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "BMW","R 1300 GS","Soria","Castilla y León","1300",1
 "BMW","R 1300 GS","Tarragona","Cataluña","1300",4
 "BMW","R 1300 GS","Teruel","Aragón","1300",1
-"BMW","R 1300 GS","Toledo","Castilla-La Mancha","1300",1
 "BMW","R 1300 GS","Valencia/València","Comunidad Valenciana","1300",14
 "BMW","R 1300 GS","Valladolid","Castilla y León","1300",1
 "BMW","R 1300 GS","Zamora","Castilla y León","1300",1
@@ -707,7 +672,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "BMW","R 1300 GS ADVENTURE","Gipuzkoa","País Vasco","1300",2
 "BMW","R 1300 GS ADVENTURE","Girona","Cataluña","1300",4
 "BMW","R 1300 GS ADVENTURE","Granada","Andalucía","1300",5
-"BMW","R 1300 GS ADVENTURE","Huelva","Andalucía","1300",1
+"BMW","R 1300 GS ADVENTURE","Huelva","Andalucía","1300",2
 "BMW","R 1300 GS ADVENTURE","Illes Balears","Illes Balears","1300",6
 "BMW","R 1300 GS ADVENTURE","Jaén","Andalucía","1300",3
 "BMW","R 1300 GS ADVENTURE","León","Castilla y León","1300",1
@@ -721,7 +686,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "BMW","R 1300 GS ADVENTURE","Santa Cruz de Tenerife","Canarias","1300",2
 "BMW","R 1300 GS ADVENTURE","Sevilla","Andalucía","1300",8
 "BMW","R 1300 GS ADVENTURE","Tarragona","Cataluña","1300",1
-"BMW","R 1300 GS ADVENTURE","Toledo","Castilla-La Mancha","1300",8
+"BMW","R 1300 GS ADVENTURE","Toledo","Castilla-La Mancha","1300",7
 "BMW","R 1300 GS ADVENTURE","Valencia/València","Comunidad Valenciana","1300",14
 "BMW","R 1300 GS ADVENTURE","Valladolid","Castilla y León","1300",2
 "BMW","R 1300 R","Alicante/Alacant","Comunidad Valenciana","1300",2
@@ -744,7 +709,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "BMW","R 1300 RS","Burgos","Castilla y León","1300",1
 "BMW","R 1300 RS","Cuenca","Castilla-La Mancha","1300",1
 "BMW","R 1300 RS","Illes Balears","Illes Balears","1300",1
-"BMW","R 1300 RS","Madrid","Comunidad de Madrid","1300",18
+"BMW","R 1300 RS","Madrid","Comunidad de Madrid","1300",17
 "BMW","R 1300 RS","Málaga","Andalucía","1300",1
 "BMW","R 1300 RS","Murcia","Región de Murcia","1300",2
 "BMW","R 1300 RS","Navarra","Comunidad Foral de Navarra","1300",1
@@ -753,6 +718,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "BMW","R 1300 RS","Santa Cruz de Tenerife","Canarias","1300",2
 "BMW","R 1300 RS","Sevilla","Andalucía","1300",2
 "BMW","R 1300 RS","Tarragona","Cataluña","1300",1
+"BMW","R 1300 RS","Toledo","Castilla-La Mancha","1300",1
 "BMW","R 1300 RS","Valencia/València","Comunidad Valenciana","1300",7
 "BMW","R 1300 RT","Alicante/Alacant","Comunidad Valenciana","1300",4
 "BMW","R 1300 RT","Almería","Andalucía","1300",1
@@ -771,7 +737,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "BMW","R 1300 RT","Illes Balears","Illes Balears","1300",1
 "BMW","R 1300 RT","Jaén","Andalucía","1300",1
 "BMW","R 1300 RT","Lleida","Cataluña","1300",3
-"BMW","R 1300 RT","Madrid","Comunidad de Madrid","1300",16
+"BMW","R 1300 RT","Madrid","Comunidad de Madrid","1300",17
 "BMW","R 1300 RT","Málaga","Andalucía","1300",4
 "BMW","R 1300 RT","Murcia","Región de Murcia","1300",2
 "BMW","R 1300 RT","Ourense","Galicia","1300",1
@@ -781,7 +747,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "BMW","R 1300 RT","Santa Cruz de Tenerife","Canarias","1300",2
 "BMW","R 1300 RT","Sevilla","Andalucía","1300",4
 "BMW","R 1300 RT","Tarragona","Cataluña","1300",3
-"BMW","R 1300 RT","Toledo","Castilla-La Mancha","1300",2
+"BMW","R 1300 RT","Toledo","Castilla-La Mancha","1300",1
 "BMW","R 1300 RT","Valencia/València","Comunidad Valenciana","1300",6
 "BMW","R 1300 RT","Valladolid","Castilla y León","1300",2
 "BMW","R 1300 RT","Zaragoza","Aragón","1300",3
@@ -838,7 +804,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "BRIXTON","CROSSFIRE 125XS","Cádiz","Andalucía","125",1
 "BRIXTON","CROSSFIRE 125XS","Girona","Cataluña","125",1
 "BRIXTON","CROSSFIRE125XS","Coruña (A)","Galicia","125",1
-"BRIXTON","FELSBERG 125","Lleida","Cataluña","125",1
+"BRIXTON","FELSBERG 125","Girona","Cataluña","125",1
 "BSA","BANTAM","Alicante/Alacant","Comunidad Valenciana","334",1
 "BSA","BANTAM","Asturias","Principado de Asturias","334",1
 "BSA","BANTAM","Barcelona","Cataluña","334",2
@@ -1107,14 +1073,14 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "DUCATI","DESERTX DISCOVERY","Ciudad Real","Castilla-La Mancha","937",1
 "DUCATI","DESERTX DISCOVERY","Illes Balears","Illes Balears","937",1
 "DUCATI","DESERTX WHITE LIVERY","Illes Balears","Illes Balears","937",1
-"DUCATI","DIAVEL V4","Madrid","Comunidad de Madrid","1158",1
+"DUCATI","DIAVEL V4","Guadalajara","Castilla-La Mancha","1158",1
 "DUCATI","DIAVEL V4 RS","Barcelona","Cataluña","1103",1
 "DUCATI","DIAVEL V4 RS","Madrid","Comunidad de Madrid","1103",3
 "DUCATI","DIAVEL V4 RS","Murcia","Región de Murcia","1103",1
 "DUCATI","DUCATI SCRAMBLER","Palmas (Las)","Canarias","803",3
 "DUCATI","DUCATI SCRAMBLER NIGHT","Málaga","Andalucía","803",1
 "DUCATI","DUCATI SCRAMBLER NIGHT","Valencia/València","Comunidad Valenciana","803",1
-"DUCATI","HYPERMOTARD 698","Madrid","Comunidad de Madrid","659",1
+"DUCATI","HYPERMOTARD 698","Barcelona","Cataluña","659",1
 "DUCATI","HYPERMOTARD 698 MONO","Santa Cruz de Tenerife","Canarias","659",1
 "DUCATI","HYPERMOTARD 698 MONO D","Barcelona","Cataluña","659",1
 "DUCATI","HYPERMOTARD 698 MONO R","Madrid","Comunidad de Madrid","659",2
@@ -1219,9 +1185,10 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "DUCATI","STREETFIGHTER","Bizkaia","País Vasco","890",1
 "DUCATI","STREETFIGHTER","Cádiz","Andalucía","890",1
 "DUCATI","STREETFIGHTER","Ciudad Real","Castilla-La Mancha","890",1
+"DUCATI","STREETFIGHTER","Coruña (A)","Galicia","890",1
 "DUCATI","STREETFIGHTER","Girona","Cataluña","890",1
 "DUCATI","STREETFIGHTER","Illes Balears","Illes Balears","890",1
-"DUCATI","STREETFIGHTER","Madrid","Comunidad de Madrid","890",2
+"DUCATI","STREETFIGHTER","Madrid","Comunidad de Madrid","890",1
 "DUCATI","STREETFIGHTER","Málaga","Andalucía","890",1
 "DUCATI","STREETFIGHTER","Murcia","Región de Murcia","890",1
 "DUCATI","STREETFIGHTER","Pontevedra","Galicia","890",1
@@ -1241,20 +1208,6 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "EFUN","LION","Valencia/València","Comunidad Valenciana","125",2
 "EFUN","PUMA","Sevilla","Andalucía","125",2
 "F.B MONDIAL","IMOLA","Toledo","Castilla-La Mancha","125",1
-"FANTIC MOTOR","---","Alicante/Alacant","Comunidad Valenciana","125",1
-"FANTIC MOTOR","---","Ávila","Castilla y León","125",1
-"FANTIC MOTOR","---","Cáceres","Extremadura","125",1
-"FANTIC MOTOR","---","Cádiz","Andalucía","125",2
-"FANTIC MOTOR","---","Girona","Cataluña","125",1
-"FANTIC MOTOR","---","Granada","Andalucía","125",1
-"FANTIC MOTOR","---","Guadalajara","Castilla-La Mancha","125",1
-"FANTIC MOTOR","---","Illes Balears","Illes Balears","125",2
-"FANTIC MOTOR","---","Jaén","Andalucía","125",1
-"FANTIC MOTOR","---","Madrid","Comunidad de Madrid","125",2
-"FANTIC MOTOR","---","Málaga","Andalucía","125",1
-"FANTIC MOTOR","---","Sevilla","Andalucía","125",1
-"FANTIC MOTOR","---","Teruel","Aragón","125",1
-"FANTIC MOTOR","---","Toledo","Castilla-La Mancha","125",1
 "GASGAS","EC 250F","Cantabria","Cantabria","250",1
 "GASGAS","EC 250F","Sevilla","Andalucía","250",1
 "GASGAS","EC 300","Alicante/Alacant","Comunidad Valenciana","293",1
@@ -1394,12 +1347,12 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "HONDA","ADV 750","Badajoz","Extremadura","745",2
 "HONDA","ADV 750","Barcelona","Cataluña","745",36
 "HONDA","ADV 750","Bizkaia","País Vasco","745",1
-"HONDA","ADV 750","Cádiz","Andalucía","745",14
+"HONDA","ADV 750","Cádiz","Andalucía","745",13
 "HONDA","ADV 750","Cantabria","Cantabria","745",5
 "HONDA","ADV 750","Castellón/Castelló","Comunidad Valenciana","745",1
 "HONDA","ADV 750","Ceuta","Ceuta","745",4
 "HONDA","ADV 750","Ciudad Real","Castilla-La Mancha","745",1
-"HONDA","ADV 750","Córdoba","Andalucía","745",8
+"HONDA","ADV 750","Córdoba","Andalucía","745",9
 "HONDA","ADV 750","Coruña (A)","Galicia","745",1
 "HONDA","ADV 750","Gipuzkoa","País Vasco","745",1
 "HONDA","ADV 750","Girona","Cataluña","745",9
@@ -1522,7 +1475,6 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "HONDA","CB750 Hornet","Valladolid","Castilla y León","755",3
 "HONDA","CB750 Hornet","Zaragoza","Aragón","755",3
 "HONDA","CBF 125","Alicante/Alacant","Comunidad Valenciana","125",5
-"HONDA","CBF 125","Asturias","Principado de Asturias","125",1
 "HONDA","CBF 125","Badajoz","Extremadura","125",1
 "HONDA","CBF 125","Barcelona","Cataluña","125",19
 "HONDA","CBF 125","Bizkaia","País Vasco","125",1
@@ -1530,9 +1482,11 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "HONDA","CBF 125","Gipuzkoa","País Vasco","125",1
 "HONDA","CBF 125","Girona","Cataluña","125",1
 "HONDA","CBF 125","Illes Balears","Illes Balears","125",3
+"HONDA","CBF 125","León","Castilla y León","125",1
 "HONDA","CBF 125","Lleida","Cataluña","125",1
 "HONDA","CBF 125","Madrid","Comunidad de Madrid","125",6
-"HONDA","CBF 125","Málaga","Andalucía","125",5
+"HONDA","CBF 125","Málaga","Andalucía","125",4
+"HONDA","CBF 125","Melilla","Melilla","125",1
 "HONDA","CBF 125","Murcia","Región de Murcia","125",2
 "HONDA","CBF 125","Navarra","Comunidad Foral de Navarra","125",1
 "HONDA","CBF 125","Palmas (Las)","Canarias","125",4
@@ -1545,7 +1499,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "HONDA","CBR 650 R","Álava/Araba","País Vasco","649",1
 "HONDA","CBR 650 R","Alicante/Alacant","Comunidad Valenciana","649",3
 "HONDA","CBR 650 R","Almería","Andalucía","649",4
-"HONDA","CBR 650 R","Barcelona","Cataluña","649",29
+"HONDA","CBR 650 R","Barcelona","Cataluña","649",28
 "HONDA","CBR 650 R","Cáceres","Extremadura","649",1
 "HONDA","CBR 650 R","Cádiz","Andalucía","649",2
 "HONDA","CBR 650 R","Castellón/Castelló","Comunidad Valenciana","649",2
@@ -1566,7 +1520,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "HONDA","CBR 650 R","Palmas (Las)","Canarias","649",3
 "HONDA","CBR 650 R","Pontevedra","Galicia","649",1
 "HONDA","CBR 650 R","Rioja (La)","La Rioja","649",2
-"HONDA","CBR 650 R","Santa Cruz de Tenerife","Canarias","649",3
+"HONDA","CBR 650 R","Santa Cruz de Tenerife","Canarias","649",4
 "HONDA","CBR 650 R","Sevilla","Andalucía","649",4
 "HONDA","CBR 650 R","Tarragona","Cataluña","649",3
 "HONDA","CBR 650 R","Teruel","Aragón","649",1
@@ -1772,7 +1726,6 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "HONDA","FORZA125","Zaragoza","Aragón","125",10
 "HONDA","GB350S","Alicante/Alacant","Comunidad Valenciana","348",2
 "HONDA","GB350S","Almería","Andalucía","348",2
-"HONDA","GB350S","Asturias","Principado de Asturias","348",1
 "HONDA","GB350S","Barcelona","Cataluña","348",15
 "HONDA","GB350S","Bizkaia","País Vasco","348",2
 "HONDA","GB350S","Cádiz","Andalucía","348",5
@@ -1792,7 +1745,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "HONDA","GB350S","Santa Cruz de Tenerife","Canarias","348",2
 "HONDA","GB350S","Sevilla","Andalucía","348",4
 "HONDA","GB350S","Tarragona","Cataluña","348",1
-"HONDA","GB350S","Valencia/València","Comunidad Valenciana","348",5
+"HONDA","GB350S","Valencia/València","Comunidad Valenciana","348",6
 "HONDA","GB350S","Valladolid","Castilla y León","348",1
 "HONDA","GB350S","Zaragoza","Aragón","348",1
 "HONDA","GL1800DA","Alicante/Alacant","Comunidad Valenciana","1833",1
@@ -1901,7 +1854,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "HONDA","PCX 125","Albacete","Castilla-La Mancha","125",8
 "HONDA","PCX 125","Alicante/Alacant","Comunidad Valenciana","125",47
 "HONDA","PCX 125","Almería","Andalucía","125",25
-"HONDA","PCX 125","Asturias","Principado de Asturias","125",14
+"HONDA","PCX 125","Asturias","Principado de Asturias","125",12
 "HONDA","PCX 125","Badajoz","Extremadura","125",7
 "HONDA","PCX 125","Barcelona","Cataluña","125",117
 "HONDA","PCX 125","Bizkaia","País Vasco","125",11
@@ -1924,7 +1877,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "HONDA","PCX 125","Lleida","Cataluña","125",4
 "HONDA","PCX 125","Lugo","Galicia","125",1
 "HONDA","PCX 125","Madrid","Comunidad de Madrid","125",134
-"HONDA","PCX 125","Málaga","Andalucía","125",95
+"HONDA","PCX 125","Málaga","Andalucía","125",97
 "HONDA","PCX 125","Melilla","Melilla","125",2
 "HONDA","PCX 125","Murcia","Región de Murcia","125",49
 "HONDA","PCX 125","Navarra","Comunidad Foral de Navarra","125",7
@@ -2026,7 +1979,6 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "HONDA","SH125i","Zaragoza","Aragón","125",4
 "HONDA","SH350i","Álava/Araba","País Vasco","330",1
 "HONDA","SH350i","Alicante/Alacant","Comunidad Valenciana","330",4
-"HONDA","SH350i","Asturias","Principado de Asturias","330",1
 "HONDA","SH350i","Barcelona","Cataluña","330",55
 "HONDA","SH350i","Ceuta","Ceuta","330",11
 "HONDA","SH350i","Córdoba","Andalucía","330",1
@@ -2034,7 +1986,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "HONDA","SH350i","Girona","Cataluña","330",9
 "HONDA","SH350i","Illes Balears","Illes Balears","330",5
 "HONDA","SH350i","León","Castilla y León","330",1
-"HONDA","SH350i","Madrid","Comunidad de Madrid","330",1
+"HONDA","SH350i","Madrid","Comunidad de Madrid","330",2
 "HONDA","SH350i","Málaga","Andalucía","330",12
 "HONDA","SH350i","Melilla","Melilla","330",1
 "HONDA","SH350i","Murcia","Región de Murcia","330",2
@@ -2138,9 +2090,9 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "HUSQVARNA","HUSQVARNA 801 VITPILEN","Barcelona","Cataluña","799",1
 "HUSQVARNA","HUSQVARNA 901 NORDEN","Alicante/Alacant","Comunidad Valenciana","889",1
 "HUSQVARNA","HUSQVARNA 901 NORDEN","Asturias","Principado de Asturias","889",1
+"HUSQVARNA","HUSQVARNA 901 NORDEN","Barcelona","Cataluña","889",1
 "HUSQVARNA","HUSQVARNA 901 NORDEN","Bizkaia","País Vasco","889",2
 "HUSQVARNA","HUSQVARNA 901 NORDEN","Cáceres","Extremadura","889",1
-"HUSQVARNA","HUSQVARNA 901 NORDEN","Girona","Cataluña","889",1
 "HUSQVARNA","HUSQVARNA 901 NORDEN","Madrid","Comunidad de Madrid","889",2
 "HUSQVARNA","HUSQVARNA 901 NORDEN","Pontevedra","Galicia","889",1
 "HUSQVARNA","HUSQVARNA 901 NORDEN","Teruel","Aragón","889",1
@@ -2276,10 +2228,10 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "KAWASAKI","KLE500","Lleida","Cataluña","451",1
 "KAWASAKI","KLE500","Madrid","Comunidad de Madrid","451",16
 "KAWASAKI","KLE500","Málaga","Andalucía","451",4
-"KAWASAKI","KLE500","Palmas (Las)","Canarias","451",2
+"KAWASAKI","KLE500","Palmas (Las)","Canarias","451",3
 "KAWASAKI","KLE500","Pontevedra","Galicia","451",3
 "KAWASAKI","KLE500","Salamanca","Castilla y León","451",1
-"KAWASAKI","KLE500","Santa Cruz de Tenerife","Canarias","451",2
+"KAWASAKI","KLE500","Santa Cruz de Tenerife","Canarias","451",1
 "KAWASAKI","KLE500","Sevilla","Andalucía","451",2
 "KAWASAKI","KLE500","Tarragona","Cataluña","451",3
 "KAWASAKI","KLE500","Toledo","Castilla-La Mancha","451",2
@@ -2358,7 +2310,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "KAWASAKI","NINJA ZX-4R","Burgos","Castilla y León","399",1
 "KAWASAKI","NINJA ZX-4R","Cádiz","Andalucía","399",2
 "KAWASAKI","NINJA ZX-4R","Cantabria","Cantabria","399",1
-"KAWASAKI","NINJA ZX-4R","Castellón/Castelló","Comunidad Valenciana","399",1
+"KAWASAKI","NINJA ZX-4R","Castellón/Castelló","Comunidad Valenciana","399",2
 "KAWASAKI","NINJA ZX-4R","Coruña (A)","Galicia","399",1
 "KAWASAKI","NINJA ZX-4R","Gipuzkoa","País Vasco","399",1
 "KAWASAKI","NINJA ZX-4R","Granada","Andalucía","399",3
@@ -2370,15 +2322,15 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "KAWASAKI","NINJA ZX-4R","Santa Cruz de Tenerife","Canarias","399",2
 "KAWASAKI","NINJA ZX-4R","Sevilla","Andalucía","399",2
 "KAWASAKI","NINJA ZX-4R","Toledo","Castilla-La Mancha","399",1
-"KAWASAKI","NINJA ZX-4R","Valencia/València","Comunidad Valenciana","399",3
+"KAWASAKI","NINJA ZX-4R","Valencia/València","Comunidad Valenciana","399",2
 "KAWASAKI","NINJA ZX-6R","Alicante/Alacant","Comunidad Valenciana","636",1
 "KAWASAKI","NINJA ZX-6R","Almería","Andalucía","636",2
-"KAWASAKI","NINJA ZX-6R","Barcelona","Cataluña","636",10
+"KAWASAKI","NINJA ZX-6R","Barcelona","Cataluña","636",12
 "KAWASAKI","NINJA ZX-6R","Bizkaia","País Vasco","636",2
 "KAWASAKI","NINJA ZX-6R","Cáceres","Extremadura","636",2
 "KAWASAKI","NINJA ZX-6R","Cádiz","Andalucía","636",2
 "KAWASAKI","NINJA ZX-6R","Córdoba","Andalucía","636",1
-"KAWASAKI","NINJA ZX-6R","Girona","Cataluña","636",3
+"KAWASAKI","NINJA ZX-6R","Girona","Cataluña","636",1
 "KAWASAKI","NINJA ZX-6R","Granada","Andalucía","636",1
 "KAWASAKI","NINJA ZX-6R","Guadalajara","Castilla-La Mancha","636",1
 "KAWASAKI","NINJA ZX-6R","Huelva","Andalucía","636",2
@@ -2412,12 +2364,11 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "KAWASAKI","VERSYS 1100","Valladolid","Castilla y León","1099",1
 "KAWASAKI","VERSYS 650","Alicante/Alacant","Comunidad Valenciana","649",2
 "KAWASAKI","VERSYS 650","Asturias","Principado de Asturias","649",2
-"KAWASAKI","VERSYS 650","Barcelona","Cataluña","649",3
+"KAWASAKI","VERSYS 650","Barcelona","Cataluña","649",4
 "KAWASAKI","VERSYS 650","Cádiz","Andalucía","649",1
 "KAWASAKI","VERSYS 650","Castellón/Castelló","Comunidad Valenciana","649",2
 "KAWASAKI","VERSYS 650","Córdoba","Andalucía","649",1
 "KAWASAKI","VERSYS 650","Gipuzkoa","País Vasco","649",2
-"KAWASAKI","VERSYS 650","Girona","Cataluña","649",1
 "KAWASAKI","VERSYS 650","Granada","Andalucía","649",2
 "KAWASAKI","VERSYS 650","Guadalajara","Castilla-La Mancha","649",2
 "KAWASAKI","VERSYS 650","Illes Balears","Illes Balears","649",1
@@ -2573,18 +2524,18 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "KAWASAKI","Z900","Asturias","Principado de Asturias","948",1
 "KAWASAKI","Z900","Ávila","Castilla y León","948",2
 "KAWASAKI","Z900","Badajoz","Extremadura","948",2
-"KAWASAKI","Z900","Barcelona","Cataluña","948",28
+"KAWASAKI","Z900","Barcelona","Cataluña","948",29
 "KAWASAKI","Z900","Bizkaia","País Vasco","948",3
 "KAWASAKI","Z900","Burgos","Castilla y León","948",1
 "KAWASAKI","Z900","Cáceres","Extremadura","948",2
 "KAWASAKI","Z900","Cádiz","Andalucía","948",10
 "KAWASAKI","Z900","Cantabria","Cantabria","948",3
-"KAWASAKI","Z900","Castellón/Castelló","Comunidad Valenciana","948",1
+"KAWASAKI","Z900","Castellón/Castelló","Comunidad Valenciana","948",2
 "KAWASAKI","Z900","Ciudad Real","Castilla-La Mancha","948",2
 "KAWASAKI","Z900","Córdoba","Andalucía","948",2
 "KAWASAKI","Z900","Coruña (A)","Galicia","948",3
 "KAWASAKI","Z900","Gipuzkoa","País Vasco","948",3
-"KAWASAKI","Z900","Girona","Cataluña","948",3
+"KAWASAKI","Z900","Girona","Cataluña","948",2
 "KAWASAKI","Z900","Granada","Andalucía","948",5
 "KAWASAKI","Z900","Guadalajara","Castilla-La Mancha","948",2
 "KAWASAKI","Z900","Huelva","Andalucía","948",1
@@ -2606,7 +2557,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "KAWASAKI","Z900","Tarragona","Cataluña","948",1
 "KAWASAKI","Z900","Teruel","Aragón","948",1
 "KAWASAKI","Z900","Toledo","Castilla-La Mancha","948",7
-"KAWASAKI","Z900","Valencia/València","Comunidad Valenciana","948",12
+"KAWASAKI","Z900","Valencia/València","Comunidad Valenciana","948",11
 "KAWASAKI","Z900","Valladolid","Castilla y León","948",3
 "KAWASAKI","Z900","Zamora","Castilla y León","948",1
 "KAWASAKI","Z900","Zaragoza","Aragón","948",3
@@ -2791,18 +2742,18 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "KOVE","KOVE 800 X PRO 2026","Bizkaia","País Vasco","799",1
 "KOVE","KOVE 800 X PRO 2026","Burgos","Castilla y León","799",1
 "KOVE","KOVE 800 X PRO 2026","Cádiz","Andalucía","799",4
-"KOVE","KOVE 800 X PRO 2026","Córdoba","Andalucía","799",5
+"KOVE","KOVE 800 X PRO 2026","Córdoba","Andalucía","799",3
 "KOVE","KOVE 800 X PRO 2026","Girona","Cataluña","799",7
 "KOVE","KOVE 800 X PRO 2026","Huelva","Andalucía","799",1
 "KOVE","KOVE 800 X PRO 2026","Huesca","Aragón","799",1
 "KOVE","KOVE 800 X PRO 2026","Illes Balears","Illes Balears","799",1
-"KOVE","KOVE 800 X PRO 2026","Jaén","Andalucía","799",1
+"KOVE","KOVE 800 X PRO 2026","Jaén","Andalucía","799",2
 "KOVE","KOVE 800 X PRO 2026","Madrid","Comunidad de Madrid","799",11
 "KOVE","KOVE 800 X PRO 2026","Málaga","Andalucía","799",3
 "KOVE","KOVE 800 X PRO 2026","Navarra","Comunidad Foral de Navarra","799",2
 "KOVE","KOVE 800 X PRO 2026","Ourense","Galicia","799",1
 "KOVE","KOVE 800 X PRO 2026","Pontevedra","Galicia","799",2
-"KOVE","KOVE 800 X PRO 2026","Sevilla","Andalucía","799",5
+"KOVE","KOVE 800 X PRO 2026","Sevilla","Andalucía","799",6
 "KOVE","KOVE 800 X PRO 2026","Tarragona","Cataluña","799",2
 "KOVE","KOVE 800 X PRO 2026","Teruel","Aragón","799",1
 "KOVE","KOVE 800 X PRO 2026","Toledo","Castilla-La Mancha","799",1
@@ -3189,10 +3140,10 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "KYMCO","AGILITY S","Málaga","Andalucía","125",33
 "KYMCO","AGILITY S","Murcia","Región de Murcia","125",16
 "KYMCO","AGILITY S","Navarra","Comunidad Foral de Navarra","125",2
-"KYMCO","AGILITY S","Palmas (Las)","Canarias","125",9
+"KYMCO","AGILITY S","Palmas (Las)","Canarias","125",8
 "KYMCO","AGILITY S","Pontevedra","Galicia","125",6
 "KYMCO","AGILITY S","Rioja (La)","La Rioja","125",2
-"KYMCO","AGILITY S","Santa Cruz de Tenerife","Canarias","125",5
+"KYMCO","AGILITY S","Santa Cruz de Tenerife","Canarias","125",6
 "KYMCO","AGILITY S","Segovia","Castilla y León","125",3
 "KYMCO","AGILITY S","Sevilla","Andalucía","125",13
 "KYMCO","AGILITY S","Tarragona","Cataluña","125",6
@@ -3203,44 +3154,51 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "KYMCO","AK 550","Barcelona","Cataluña","550",1
 "KYMCO","AK 550","Huelva","Andalucía","550",1
 "KYMCO","AK 550","Málaga","Andalucía","550",2
-"KYMCO","DTX","Albacete","Castilla-La Mancha","124",3
-"KYMCO","DTX","Alicante/Alacant","Comunidad Valenciana","124",1
-"KYMCO","DTX","Almería","Andalucía","124",1
-"KYMCO","DTX","Asturias","Principado de Asturias","124",3
-"KYMCO","DTX","Badajoz","Extremadura","124",1
-"KYMCO","DTX","Barcelona","Cataluña","124",21
-"KYMCO","DTX","Bizkaia","País Vasco","124",5
-"KYMCO","DTX","Cádiz","Andalucía","124",6
-"KYMCO","DTX","Cantabria","Cantabria","124",1
-"KYMCO","DTX","Córdoba","Andalucía","124",1
-"KYMCO","DTX","Coruña (A)","Galicia","124",1
-"KYMCO","DTX","Cuenca","Castilla-La Mancha","124",1
-"KYMCO","DTX","Girona","Cataluña","124",2
-"KYMCO","DTX","Granada","Andalucía","124",6
-"KYMCO","DTX","Huelva","Andalucía","124",5
-"KYMCO","DTX","Illes Balears","Illes Balears","124",5
-"KYMCO","DTX","Jaén","Andalucía","124",4
-"KYMCO","DTX","Lleida","Cataluña","124",1
-"KYMCO","DTX","Madrid","Comunidad de Madrid","124",7
-"KYMCO","DTX","Málaga","Andalucía","124",12
-"KYMCO","DTX","Murcia","Región de Murcia","124",8
-"KYMCO","DTX","Navarra","Comunidad Foral de Navarra","124",1
-"KYMCO","DTX","Palmas (Las)","Canarias","124",2
-"KYMCO","DTX","Pontevedra","Galicia","124",1
-"KYMCO","DTX","Santa Cruz de Tenerife","Canarias","124",7
-"KYMCO","DTX","Sevilla","Andalucía","124",6
-"KYMCO","DTX","Tarragona","Cataluña","124",6
-"KYMCO","DTX","Toledo","Castilla-La Mancha","124",1
-"KYMCO","DTX","Valencia/València","Comunidad Valenciana","124",7
-"KYMCO","DTX","Zamora","Castilla y León","124",1
-"KYMCO","DTX","Zaragoza","Aragón","124",1
 "KYMCO","DTX 125","Alicante/Alacant","Comunidad Valenciana","124",1
-"KYMCO","DTX 125","Almería","Andalucía","124",1
-"KYMCO","DTX 125","Madrid","Comunidad de Madrid","124",1
-"KYMCO","DTX 125","Málaga","Andalucía","124",1
-"KYMCO","DTX 125","Sevilla","Andalucía","124",1
-"KYMCO","DTX 125","Valencia/València","Comunidad Valenciana","124",1
-"KYMCO","DTX 350","Sevilla","Andalucía","321",1
+"KYMCO","DTX 125","Almería","Andalucía","124",2
+"KYMCO","DTX 125","Asturias","Principado de Asturias","124",2
+"KYMCO","DTX 125","Barcelona","Cataluña","124",15
+"KYMCO","DTX 125","Bizkaia","País Vasco","124",5
+"KYMCO","DTX 125","Cádiz","Andalucía","124",5
+"KYMCO","DTX 125","Cantabria","Cantabria","124",1
+"KYMCO","DTX 125","Córdoba","Andalucía","124",1
+"KYMCO","DTX 125","Girona","Cataluña","124",2
+"KYMCO","DTX 125","Granada","Andalucía","124",5
+"KYMCO","DTX 125","Huelva","Andalucía","124",5
+"KYMCO","DTX 125","Illes Balears","Illes Balears","124",3
+"KYMCO","DTX 125","Jaén","Andalucía","124",2
+"KYMCO","DTX 125","Lleida","Cataluña","124",1
+"KYMCO","DTX 125","Madrid","Comunidad de Madrid","124",2
+"KYMCO","DTX 125","Málaga","Andalucía","124",8
+"KYMCO","DTX 125","Murcia","Región de Murcia","124",6
+"KYMCO","DTX 125","Navarra","Comunidad Foral de Navarra","124",1
+"KYMCO","DTX 125","Palmas (Las)","Canarias","124",1
+"KYMCO","DTX 125","Pontevedra","Galicia","124",1
+"KYMCO","DTX 125","Santa Cruz de Tenerife","Canarias","124",6
+"KYMCO","DTX 125","Sevilla","Andalucía","124",6
+"KYMCO","DTX 125","Tarragona","Cataluña","124",4
+"KYMCO","DTX 125","Valencia/València","Comunidad Valenciana","124",8
+"KYMCO","DTX 125","Zamora","Castilla y León","124",1
+"KYMCO","DTX 125","Zaragoza","Aragón","124",1
+"KYMCO","DTX 350","Albacete","Castilla-La Mancha","321",3
+"KYMCO","DTX 350","Alicante/Alacant","Comunidad Valenciana","321",1
+"KYMCO","DTX 350","Asturias","Principado de Asturias","321",1
+"KYMCO","DTX 350","Badajoz","Extremadura","321",1
+"KYMCO","DTX 350","Barcelona","Cataluña","321",6
+"KYMCO","DTX 350","Cádiz","Andalucía","321",1
+"KYMCO","DTX 350","Coruña (A)","Galicia","321",1
+"KYMCO","DTX 350","Cuenca","Castilla-La Mancha","321",1
+"KYMCO","DTX 350","Granada","Andalucía","321",1
+"KYMCO","DTX 350","Illes Balears","Illes Balears","321",2
+"KYMCO","DTX 350","Jaén","Andalucía","321",2
+"KYMCO","DTX 350","Madrid","Comunidad de Madrid","321",6
+"KYMCO","DTX 350","Málaga","Andalucía","321",5
+"KYMCO","DTX 350","Murcia","Región de Murcia","321",2
+"KYMCO","DTX 350","Palmas (Las)","Canarias","321",1
+"KYMCO","DTX 350","Santa Cruz de Tenerife","Canarias","321",1
+"KYMCO","DTX 350","Sevilla","Andalucía","321",2
+"KYMCO","DTX 350","Tarragona","Cataluña","321",2
+"KYMCO","DTX 350","Toledo","Castilla-La Mancha","321",1
 "KYMCO","PEOPLE S 125 E5+","Albacete","Castilla-La Mancha","125",1
 "KYMCO","PEOPLE S 125 E5+","Alicante/Alacant","Comunidad Valenciana","125",3
 "KYMCO","PEOPLE S 125 E5+","Barcelona","Cataluña","125",29
@@ -3299,7 +3257,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "KYMCO","SKYTOWN 125","Valencia/València","Comunidad Valenciana","125",21
 "KYMCO","SKYTOWN 125","Valladolid","Castilla y León","125",2
 "KYMCO","SKYTOWN 125","Zaragoza","Aragón","125",8
-"KYMCO","SUPER DINK GT","Alicante/Alacant","Comunidad Valenciana","321",4
+"KYMCO","SUPER DINK GT","Alicante/Alacant","Comunidad Valenciana","321",5
 "KYMCO","SUPER DINK GT","Almería","Andalucía","321",2
 "KYMCO","SUPER DINK GT","Asturias","Principado de Asturias","321",3
 "KYMCO","SUPER DINK GT","Barcelona","Cataluña","321",8
@@ -3314,7 +3272,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "KYMCO","SUPER DINK GT","Jaén","Andalucía","321",2
 "KYMCO","SUPER DINK GT","Madrid","Comunidad de Madrid","321",9
 "KYMCO","SUPER DINK GT","Málaga","Andalucía","321",3
-"KYMCO","SUPER DINK GT","Murcia","Región de Murcia","321",4
+"KYMCO","SUPER DINK GT","Murcia","Región de Murcia","321",3
 "KYMCO","SUPER DINK GT","Navarra","Comunidad Foral de Navarra","321",1
 "KYMCO","SUPER DINK GT","Palmas (Las)","Canarias","321",2
 "KYMCO","SUPER DINK GT","Sevilla","Andalucía","321",1
@@ -3354,7 +3312,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "KYMCO","SUPER DINK GT 125 E5+","Valencia/València","Comunidad Valenciana","124",4
 "KYMCO","SUPER DINK GT 125 E5+","Zaragoza","Aragón","124",5
 "KYMCO","X-TOWN CT 125","Palmas (Las)","Canarias","125",1
-"KYMCO","X-TOWN CT 300","Madrid","Comunidad de Madrid","276",1
+"KYMCO","X-TOWN CT 300","Santa Cruz de Tenerife","Canarias","276",1
 "KYMCO","XCITING VS 400","Alicante/Alacant","Comunidad Valenciana","400",1
 "KYMCO","XCITING VS 400","Almería","Andalucía","400",1
 "KYMCO","XCITING VS 400","Barcelona","Cataluña","400",2
@@ -3696,8 +3654,8 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "MITT","K750","Almería","Andalucía","730",1
 "MITT","K750","Girona","Cataluña","730",1
 "MITT","KYLIN 750","Girona","Cataluña","730",1
+"MITT","MITT 555TT","Guadalajara","Castilla-La Mancha","471",1
 "MITT","MITT 555TT","Huelva","Andalucía","471",1
-"MITT","MITT 555TT","Madrid","Comunidad de Madrid","471",1
 "MITT","MITT SUPPER","Badajoz","Extremadura","125",1
 "MITT","OGAR LEGEND","Alicante/Alacant","Comunidad Valenciana","125",1
 "MITT","OGAR LEGEND","Málaga","Andalucía","125",1
@@ -3761,16 +3719,17 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "MORBIDELLI","F125","Coruña (A)","Galicia","125",2
 "MORBIDELLI","F125","Girona","Cataluña","125",2
 "MORBIDELLI","F125","Jaén","Andalucía","125",1
-"MORBIDELLI","F125","Madrid","Comunidad de Madrid","125",2
+"MORBIDELLI","F125","Madrid","Comunidad de Madrid","125",1
 "MORBIDELLI","F125","Palmas (Las)","Canarias","125",1
 "MORBIDELLI","F125","Sevilla","Andalucía","125",1
 "MORBIDELLI","F125","Tarragona","Cataluña","125",1
+"MORBIDELLI","F125","Toledo","Castilla-La Mancha","125",1
 "MORBIDELLI","F125","Zaragoza","Aragón","125",1
 "MORBIDELLI","F352","Alicante/Alacant","Comunidad Valenciana","349",1
 "MORBIDELLI","F352","Barcelona","Cataluña","349",1
 "MORBIDELLI","F352","Cáceres","Extremadura","349",1
-"MORBIDELLI","NR125X","Asturias","Principado de Asturias","125",1
 "MORBIDELLI","NR125X","Coruña (A)","Galicia","125",1
+"MORBIDELLI","NR125X","Valladolid","Castilla y León","125",1
 "MORBIDELLI","SC 125","Barcelona","Cataluña","125",1
 "MORBIDELLI","SC 125","Cantabria","Cantabria","125",3
 "MORBIDELLI","SC 125","Huelva","Andalucía","125",1
@@ -3839,7 +3798,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "MOTO GUZZI","STELVIO","Huelva","Andalucía","1042",1
 "MOTO GUZZI","STELVIO","Pontevedra","Galicia","1042",1
 "MOTO GUZZI","STELVIO","Tarragona","Cataluña","1042",1
-"MOTO GUZZI","V100 MANDELLO","Barcelona","Cataluña","1042",1
+"MOTO GUZZI","V100 MANDELLO","Navarra","Comunidad Foral de Navarra","1042",1
 "MOTO GUZZI","V100 MANDELLO S","Cádiz","Andalucía","1042",1
 "MOTO GUZZI","V100 MANDELLO S","Madrid","Comunidad de Madrid","1042",2
 "MOTO GUZZI","V100 MANDELLO S","Pontevedra","Galicia","1042",1
@@ -3853,9 +3812,10 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "MOTO GUZZI","V85 STRADA","Navarra","Comunidad Foral de Navarra","853",1
 "MOTO GUZZI","V85 STRADA","Tarragona","Cataluña","853",1
 "MOTO GUZZI","V85 TT","Albacete","Castilla-La Mancha","853",1
-"MOTO GUZZI","V85 TT","Barcelona","Cataluña","853",2
+"MOTO GUZZI","V85 TT","Barcelona","Cataluña","853",1
 "MOTO GUZZI","V85 TT","Bizkaia","País Vasco","853",1
 "MOTO GUZZI","V85 TT","Madrid","Comunidad de Madrid","853",1
+"MOTO GUZZI","V85 TT","Valladolid","Castilla y León","853",1
 "MOTO GUZZI","V85 TT TRAVEL","Coruña (A)","Galicia","853",1
 "MOTO GUZZI","V85 TT TRAVEL","Sevilla","Andalucía","853",1
 "MOTO GUZZI","V85 TT TRAVEL","Zaragoza","Aragón","853",1
@@ -4061,13 +4021,13 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "PIAGGIO","LIBERTY 125 ABS","Jaén","Andalucía","124",2
 "PIAGGIO","LIBERTY 125 ABS","Lleida","Cataluña","124",1
 "PIAGGIO","LIBERTY 125 ABS","Madrid","Comunidad de Madrid","124",14
-"PIAGGIO","LIBERTY 125 ABS","Málaga","Andalucía","124",7
+"PIAGGIO","LIBERTY 125 ABS","Málaga","Andalucía","124",8
 "PIAGGIO","LIBERTY 125 ABS","Melilla","Melilla","124",2
 "PIAGGIO","LIBERTY 125 ABS","Murcia","Región de Murcia","124",4
 "PIAGGIO","LIBERTY 125 ABS","Navarra","Comunidad Foral de Navarra","124",1
 "PIAGGIO","LIBERTY 125 ABS","Pontevedra","Galicia","124",11
 "PIAGGIO","LIBERTY 125 ABS","Santa Cruz de Tenerife","Canarias","124",3
-"PIAGGIO","LIBERTY 125 ABS","Sevilla","Andalucía","124",19
+"PIAGGIO","LIBERTY 125 ABS","Sevilla","Andalucía","124",18
 "PIAGGIO","LIBERTY 125 ABS","Tarragona","Cataluña","124",1
 "PIAGGIO","LIBERTY 125 ABS","Valencia/València","Comunidad Valenciana","124",4
 "PIAGGIO","LIBERTY 125 ABS","Valladolid","Castilla y León","124",1
@@ -4113,11 +4073,10 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "PIAGGIO","VESPA GTS 125","Asturias","Principado de Asturias","125",1
 "PIAGGIO","VESPA GTS 125","Barcelona","Cataluña","125",3
 "PIAGGIO","VESPA GTS 125","Bizkaia","País Vasco","125",1
-"PIAGGIO","VESPA GTS 125","Cádiz","Andalucía","125",2
+"PIAGGIO","VESPA GTS 125","Cádiz","Andalucía","125",3
 "PIAGGIO","VESPA GTS 125","Castellón/Castelló","Comunidad Valenciana","125",1
 "PIAGGIO","VESPA GTS 125","Ciudad Real","Castilla-La Mancha","125",1
 "PIAGGIO","VESPA GTS 125","Córdoba","Andalucía","125",2
-"PIAGGIO","VESPA GTS 125","Huelva","Andalucía","125",1
 "PIAGGIO","VESPA GTS 125","Illes Balears","Illes Balears","125",2
 "PIAGGIO","VESPA GTS 125","Lleida","Cataluña","125",1
 "PIAGGIO","VESPA GTS 125","Madrid","Comunidad de Madrid","125",3
@@ -4389,7 +4348,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "QJMOTOR","SRT 700 X E5+","Burgos","Castilla y León","698",1
 "QJMOTOR","SRT 700 X E5+","Cáceres","Extremadura","698",1
 "QJMOTOR","SRT 700 X E5+","Cádiz","Andalucía","698",3
-"QJMOTOR","SRT 700 X E5+","Córdoba","Andalucía","698",2
+"QJMOTOR","SRT 700 X E5+","Córdoba","Andalucía","698",1
 "QJMOTOR","SRT 700 X E5+","Gipuzkoa","País Vasco","698",1
 "QJMOTOR","SRT 700 X E5+","Granada","Andalucía","698",2
 "QJMOTOR","SRT 700 X E5+","Guadalajara","Castilla-La Mancha","698",1
@@ -4404,13 +4363,14 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "QJMOTOR","SRT 700 X E5+","Palmas (Las)","Canarias","698",2
 "QJMOTOR","SRT 700 X E5+","Salamanca","Castilla y León","698",1
 "QJMOTOR","SRT 700 X E5+","Santa Cruz de Tenerife","Canarias","698",1
-"QJMOTOR","SRT 700 X E5+","Sevilla","Andalucía","698",4
+"QJMOTOR","SRT 700 X E5+","Sevilla","Andalucía","698",5
 "QJMOTOR","SRT 700 X E5+","Tarragona","Cataluña","698",1
 "QJMOTOR","SRT 700 X E5+","Teruel","Aragón","698",1
 "QJMOTOR","SRT 700 X E5+","Toledo","Castilla-La Mancha","698",3
 "QJMOTOR","SRT 700 X E5+","Valencia/València","Comunidad Valenciana","698",2
-"QJMOTOR","SRT 800","Madrid","Comunidad de Madrid","754",1
-"QJMOTOR","SRT 800 X","Madrid","Comunidad de Madrid","754",2
+"QJMOTOR","SRT 800","Barcelona","Cataluña","754",1
+"QJMOTOR","SRT 800 X","Barcelona","Cataluña","754",1
+"QJMOTOR","SRT 800 X","Madrid","Comunidad de Madrid","754",1
 "QJMOTOR","SRT 900 S","Asturias","Principado de Asturias","904",3
 "QJMOTOR","SRT 900 S","Barcelona","Cataluña","904",5
 "QJMOTOR","SRT 900 S","Cáceres","Extremadura","904",1
@@ -4480,12 +4440,6 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "QJMOTOR","TRX 125 E5+","Barcelona","Cataluña","125",2
 "QJMOTOR","TRX 125 E5+","Palmas (Las)","Canarias","125",1
 "QJMOTOR","TRX 125 E5+","Santa Cruz de Tenerife","Canarias","125",1
-"REDMOTO","---","Alicante/Alacant","Comunidad Valenciana","296",1
-"REDMOTO","---","Almería","Andalucía","296",1
-"REDMOTO","---","Asturias","Principado de Asturias","296",1
-"REDMOTO","---","Gipuzkoa","País Vasco","296",1
-"REDMOTO","---","León","Castilla y León","296",1
-"REDMOTO","---","Madrid","Comunidad de Madrid","296",4
 "RIEJU","AVENTURA 500","Barcelona","Cataluña","471",1
 "RIEJU","AVENTURA 500","Madrid","Comunidad de Madrid","471",1
 "RIEJU","AVENTURA 500","Valencia/València","Comunidad Valenciana","471",1
@@ -4496,37 +4450,6 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "RIEJU","CENTURY125","Granada","Andalucía","124",1
 "RIEJU","CENTURY125","Huesca","Aragón","124",1
 "RIEJU","CENTURY125","Palmas (Las)","Canarias","124",1
-"RIEJU","N/A","Almería","Andalucía","125",2
-"RIEJU","N/A","Asturias","Principado de Asturias","125",2
-"RIEJU","N/A","Ávila","Castilla y León","125",1
-"RIEJU","N/A","Badajoz","Extremadura","125",2
-"RIEJU","N/A","Barcelona","Cataluña","125",5
-"RIEJU","N/A","Burgos","Castilla y León","125",1
-"RIEJU","N/A","Cáceres","Extremadura","125",4
-"RIEJU","N/A","Cádiz","Andalucía","125",3
-"RIEJU","N/A","Castellón/Castelló","Comunidad Valenciana","125",1
-"RIEJU","N/A","Ciudad Real","Castilla-La Mancha","125",1
-"RIEJU","N/A","Córdoba","Andalucía","125",2
-"RIEJU","N/A","Coruña (A)","Galicia","125",1
-"RIEJU","N/A","Cuenca","Castilla-La Mancha","125",1
-"RIEJU","N/A","Girona","Cataluña","125",7
-"RIEJU","N/A","Huelva","Andalucía","125",4
-"RIEJU","N/A","Huesca","Aragón","125",2
-"RIEJU","N/A","Illes Balears","Illes Balears","125",1
-"RIEJU","N/A","Jaén","Andalucía","125",1
-"RIEJU","N/A","León","Castilla y León","125",3
-"RIEJU","N/A","Lleida","Cataluña","125",2
-"RIEJU","N/A","Madrid","Comunidad de Madrid","125",4
-"RIEJU","N/A","Málaga","Andalucía","125",3
-"RIEJU","N/A","Murcia","Región de Murcia","125",2
-"RIEJU","N/A","Navarra","Comunidad Foral de Navarra","125",1
-"RIEJU","N/A","Palencia","Castilla y León","125",1
-"RIEJU","N/A","Pontevedra","Galicia","125",1
-"RIEJU","N/A","Rioja (La)","La Rioja","125",1
-"RIEJU","N/A","Sevilla","Andalucía","125",2
-"RIEJU","N/A","Toledo","Castilla-La Mancha","125",2
-"RIEJU","N/A","Valencia/València","Comunidad Valenciana","125",6
-"RIEJU","N/A","Valladolid","Castilla y León","125",1
 "RIEJU","NKD 125","Albacete","Castilla-La Mancha","124",1
 "RIEJU","NKD 125","Almería","Andalucía","124",1
 "RIEJU","NKD 125","Asturias","Principado de Asturias","124",1
@@ -4595,7 +4518,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "RIEJU","RALLY 307","Asturias","Principado de Asturias","292",2
 "RIEJU","RALLY 307","Ávila","Castilla y León","292",1
 "RIEJU","RALLY 307","Badajoz","Extremadura","292",6
-"RIEJU","RALLY 307","Barcelona","Cataluña","292",76
+"RIEJU","RALLY 307","Barcelona","Cataluña","292",74
 "RIEJU","RALLY 307","Bizkaia","País Vasco","292",7
 "RIEJU","RALLY 307","Burgos","Castilla y León","292",5
 "RIEJU","RALLY 307","Cáceres","Extremadura","292",2
@@ -4606,7 +4529,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "RIEJU","RALLY 307","Córdoba","Andalucía","292",3
 "RIEJU","RALLY 307","Coruña (A)","Galicia","292",3
 "RIEJU","RALLY 307","Gipuzkoa","País Vasco","292",10
-"RIEJU","RALLY 307","Girona","Cataluña","292",18
+"RIEJU","RALLY 307","Girona","Cataluña","292",20
 "RIEJU","RALLY 307","Granada","Andalucía","292",8
 "RIEJU","RALLY 307","Huelva","Andalucía","292",3
 "RIEJU","RALLY 307","Huesca","Aragón","292",9
@@ -4753,10 +4676,10 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "SHERCO","125 SE-R","Granada","Andalucía","125",2
 "SHERCO","125 SE-R","Huelva","Andalucía","125",1
 "SHERCO","125 SE-R","Illes Balears","Illes Balears","125",1
-"SHERCO","125 SE-R","Madrid","Comunidad de Madrid","125",1
 "SHERCO","125 SE-R","Málaga","Andalucía","125",2
 "SHERCO","125 SE-R","Ourense","Galicia","125",1
 "SHERCO","125 SE-R","Santa Cruz de Tenerife","Canarias","125",1
+"SHERCO","125 SE-R","Segovia","Castilla y León","125",1
 "SHERCO","125 SE-R","Tarragona","Cataluña","125",1
 "SHERCO","125 SE-R","Valencia/València","Comunidad Valenciana","125",1
 "SHERCO","250 SE-R","Albacete","Castilla-La Mancha","249",1
@@ -4947,8 +4870,8 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "SUZUKI","V-Strom 800","Gipuzkoa","País Vasco","776",2
 "SUZUKI","V-Strom 800","Girona","Cataluña","776",1
 "SUZUKI","V-Strom 800","Granada","Andalucía","776",1
-"SUZUKI","V-Strom 800","Guadalajara","Castilla-La Mancha","776",1
-"SUZUKI","V-Strom 800","Madrid","Comunidad de Madrid","776",10
+"SUZUKI","V-Strom 800","Guadalajara","Castilla-La Mancha","776",2
+"SUZUKI","V-Strom 800","Madrid","Comunidad de Madrid","776",9
 "SUZUKI","V-Strom 800","Málaga","Andalucía","776",3
 "SUZUKI","V-Strom 800","Murcia","Región de Murcia","776",2
 "SUZUKI","V-Strom 800","Palmas (Las)","Canarias","776",2
@@ -5025,7 +4948,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "SYM","CRUISYM 125 TCS E5+","Sevilla","Andalucía","124",4
 "SYM","CRUISYM 125 TCS E5+","Tarragona","Cataluña","124",1
 "SYM","CRUISYM 125 TCS E5+","Valencia/València","Comunidad Valenciana","124",3
-"SYM","CRUISYM 125I ABS E5","Madrid","Comunidad de Madrid","124",1
+"SYM","CRUISYM 125I ABS E5","Guadalajara","Castilla-La Mancha","124",1
 "SYM","FIDDLE 125 E5","Almería","Andalucía","125",1
 "SYM","FIDDLE 125 E5","Barcelona","Cataluña","125",1
 "SYM","FUGUE 125 ABS TOP CASE","Alicante/Alacant","Comunidad Valenciana","124",2
@@ -5049,7 +4972,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "SYM","JET 14","Cádiz","Andalucía","125",24
 "SYM","JET 14","Cantabria","Cantabria","125",4
 "SYM","JET 14","Castellón/Castelló","Comunidad Valenciana","125",4
-"SYM","JET 14","Córdoba","Andalucía","125",13
+"SYM","JET 14","Córdoba","Andalucía","125",12
 "SYM","JET 14","Gipuzkoa","País Vasco","125",2
 "SYM","JET 14","Girona","Cataluña","125",20
 "SYM","JET 14","Granada","Andalucía","125",9
@@ -5069,7 +4992,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "SYM","JET 14","Santa Cruz de Tenerife","Canarias","125",6
 "SYM","JET 14","Sevilla","Andalucía","125",33
 "SYM","JET 14","Tarragona","Cataluña","125",7
-"SYM","JET 14","Valencia/València","Comunidad Valenciana","125",9
+"SYM","JET 14","Valencia/València","Comunidad Valenciana","125",10
 "SYM","JET 14","Zaragoza","Aragón","125",2
 "SYM","JET X","Albacete","Castilla-La Mancha","125",2
 "SYM","JET X","Alicante/Alacant","Comunidad Valenciana","125",13
@@ -5105,7 +5028,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "SYM","JET X","Zamora","Castilla y León","125",1
 "SYM","JET X","Zaragoza","Aragón","125",3
 "SYM","JOYMAX Z 125 E5","Girona","Cataluña","124",1
-"SYM","JOYMAX Z 125 E5","Madrid","Comunidad de Madrid","124",1
+"SYM","JOYMAX Z 125 E5","Valencia/València","Comunidad Valenciana","124",1
 "SYM","JOYMAX Z 300 E5+","Alicante/Alacant","Comunidad Valenciana","278",2
 "SYM","JOYMAX Z 300 E5+","Barcelona","Cataluña","278",5
 "SYM","JOYMAX Z 300 E5+","Gipuzkoa","País Vasco","278",1
@@ -5164,9 +5087,6 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "SYM","SYMPHONY 125","Valencia/València","Comunidad Valenciana","125",7
 "SYM","SYMPHONY 125","Zamora","Castilla y León","125",1
 "SYM","SYMPHONY 125","Zaragoza","Aragón","125",1
-"TM MOTO","---","Almería","Andalucía","293",1
-"TM MOTO","---","Granada","Andalucía","293",1
-"TM MOTO","---","Murcia","Región de Murcia","293",2
 "TRIUMPH","BONNEVILLE BOBBER","Alicante/Alacant","Comunidad Valenciana","1200",1
 "TRIUMPH","BONNEVILLE BOBBER  (E5","Alicante/Alacant","Comunidad Valenciana","1200",1
 "TRIUMPH","BONNEVILLE BOBBER  (E5","Madrid","Comunidad de Madrid","1200",1
@@ -5204,16 +5124,16 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "TRIUMPH","SCRAMBLER 1200 XE","Alicante/Alacant","Comunidad Valenciana","1200",1
 "TRIUMPH","SCRAMBLER 1200 XE","Cádiz","Andalucía","1200",2
 "TRIUMPH","SCRAMBLER 1200 XE","Cantabria","Cantabria","1200",1
+"TRIUMPH","SCRAMBLER 1200 XE","Coruña (A)","Galicia","1200",1
 "TRIUMPH","SCRAMBLER 1200 XE","Illes Balears","Illes Balears","1200",1
 "TRIUMPH","SCRAMBLER 1200 XE","Madrid","Comunidad de Madrid","1200",1
-"TRIUMPH","SCRAMBLER 1200 XE","Pontevedra","Galicia","1200",1
 "TRIUMPH","SCRAMBLER 1200 XE","Santa Cruz de Tenerife","Canarias","1200",1
-"TRIUMPH","SCRAMBLER 400 X","Barcelona","Cataluña","398",3
+"TRIUMPH","SCRAMBLER 400 X","Barcelona","Cataluña","398",4
 "TRIUMPH","SCRAMBLER 400 X","Cádiz","Andalucía","398",2
 "TRIUMPH","SCRAMBLER 400 X","Cuenca","Castilla-La Mancha","398",1
 "TRIUMPH","SCRAMBLER 400 X","Girona","Cataluña","398",2
 "TRIUMPH","SCRAMBLER 400 X","Granada","Andalucía","398",1
-"TRIUMPH","SCRAMBLER 400 X","Lleida","Cataluña","398",2
+"TRIUMPH","SCRAMBLER 400 X","Lleida","Cataluña","398",1
 "TRIUMPH","SCRAMBLER 400 X","Madrid","Comunidad de Madrid","398",6
 "TRIUMPH","SCRAMBLER 400 X","Málaga","Andalucía","398",1
 "TRIUMPH","SCRAMBLER 400 X","Pontevedra","Galicia","398",1
@@ -5309,22 +5229,22 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "TRIUMPH","TIGER 900 ALPINE EDITI","Sevilla","Andalucía","888",1
 "TRIUMPH","TIGER 900 DESERT EDITI","Madrid","Comunidad de Madrid","888",2
 "TRIUMPH","TIGER 900 GT","Coruña (A)","Galicia","888",1
-"TRIUMPH","TIGER 900 GT","Pontevedra","Galicia","888",1
+"TRIUMPH","TIGER 900 GT","Toledo","Castilla-La Mancha","888",1
 "TRIUMPH","TIGER 900 GT","Zaragoza","Aragón","888",1
 "TRIUMPH","TIGER 900 GT PRO","Álava/Araba","País Vasco","888",2
 "TRIUMPH","TIGER 900 GT PRO","Albacete","Castilla-La Mancha","888",1
 "TRIUMPH","TIGER 900 GT PRO","Barcelona","Cataluña","888",4
-"TRIUMPH","TIGER 900 GT PRO","Bizkaia","País Vasco","888",1
+"TRIUMPH","TIGER 900 GT PRO","Bizkaia","País Vasco","888",2
 "TRIUMPH","TIGER 900 GT PRO","Cádiz","Andalucía","888",1
 "TRIUMPH","TIGER 900 GT PRO","Cantabria","Cantabria","888",1
 "TRIUMPH","TIGER 900 GT PRO","Huelva","Andalucía","888",2
-"TRIUMPH","TIGER 900 GT PRO","Illes Balears","Illes Balears","888",2
+"TRIUMPH","TIGER 900 GT PRO","Illes Balears","Illes Balears","888",3
 "TRIUMPH","TIGER 900 GT PRO","Madrid","Comunidad de Madrid","888",2
-"TRIUMPH","TIGER 900 GT PRO","Málaga","Andalucía","888",2
+"TRIUMPH","TIGER 900 GT PRO","Málaga","Andalucía","888",1
 "TRIUMPH","TIGER 900 GT PRO","Palmas (Las)","Canarias","888",1
 "TRIUMPH","TIGER 900 GT PRO","Rioja (La)","La Rioja","888",1
+"TRIUMPH","TIGER 900 GT PRO","Soria","Castilla y León","888",1
 "TRIUMPH","TIGER 900 GT PRO","Valencia/València","Comunidad Valenciana","888",1
-"TRIUMPH","TIGER 900 GT PRO","Zaragoza","Aragón","888",2
 "TRIUMPH","TIGER 900 RALLY PRO","Badajoz","Extremadura","888",1
 "TRIUMPH","TIGER 900 RALLY PRO","Barcelona","Cataluña","888",3
 "TRIUMPH","TIGER 900 RALLY PRO","Cuenca","Castilla-La Mancha","888",1
@@ -5352,10 +5272,9 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "TRIUMPH","TIGER SPORT 800","Bizkaia","País Vasco","798",1
 "TRIUMPH","TIGER SPORT 800","Cádiz","Andalucía","798",2
 "TRIUMPH","TIGER SPORT 800","Gipuzkoa","País Vasco","798",1
-"TRIUMPH","TIGER SPORT 800","Madrid","Comunidad de Madrid","798",4
+"TRIUMPH","TIGER SPORT 800","Madrid","Comunidad de Madrid","798",5
 "TRIUMPH","TIGER SPORT 800","Málaga","Andalucía","798",1
 "TRIUMPH","TIGER SPORT 800","Murcia","Región de Murcia","798",1
-"TRIUMPH","TIGER SPORT 800","Zaragoza","Aragón","798",1
 "TRIUMPH","TIGER SPORT 800 TOURIN","Albacete","Castilla-La Mancha","798",1
 "TRIUMPH","TIGER SPORT 800 TOURIN","Barcelona","Cataluña","798",1
 "TRIUMPH","TIGER SPORT 800 TOURIN","Granada","Andalucía","798",1
@@ -5381,16 +5300,16 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "TRIUMPH","TRIDENT 660 - TRIPLE T","Madrid","Comunidad de Madrid","660",1
 "TRIUMPH","TRIDENT 660 - TRIPLE T","Ourense","Galicia","660",1
 "TRIUMPH","TRIDENT 660 - TRIPLE T","Sevilla","Andalucía","660",1
-"TRIUMPH","TRIDENT 660 TRIPLE TRI","Pontevedra","Galicia","660",1
+"TRIUMPH","TRIDENT 660 TRIPLE TRI","Coruña (A)","Galicia","660",1
 "TRIUMPH","TRIDENT 800","Asturias","Principado de Asturias","798",1
 "TRIUMPH","TRIDENT 800","Barcelona","Cataluña","798",2
 "TRIUMPH","TRIDENT 800","Cádiz","Andalucía","798",1
 "TRIUMPH","TRIDENT 800","Girona","Cataluña","798",1
 "TRIUMPH","TRIDENT 800","Granada","Andalucía","798",1
 "TRIUMPH","TRIDENT 800","Huelva","Andalucía","798",1
+"TRIUMPH","TRIDENT 800","Illes Balears","Illes Balears","798",1
 "TRIUMPH","TRIDENT 800","Madrid","Comunidad de Madrid","798",2
 "TRIUMPH","TRIDENT 800","Navarra","Comunidad Foral de Navarra","798",1
-"TRIUMPH","TRIDENT 800","Zaragoza","Aragón","798",1
 "TRS","TR1 250","Navarra","Comunidad Foral de Navarra","248",1
 "TRS","TR1 250","Valladolid","Castilla y León","248",1
 "TRS","TR1 250I","Gipuzkoa","País Vasco","248",1
@@ -5405,10 +5324,10 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "TRS","TR1 300","Teruel","Aragón","294",1
 "TRS","TR1 300","Valladolid","Castilla y León","294",1
 "TRS","TR1 300I","Álava/Araba","País Vasco","294",1
-"TRS","TR1 300I","Barcelona","Cataluña","294",1
 "TRS","TR1 300I","Lleida","Cataluña","294",1
 "TRS","TR1 300I","Málaga","Andalucía","294",2
 "TRS","TR1 300I","Navarra","Comunidad Foral de Navarra","294",1
+"TRS","TR1 300I","Valencia/València","Comunidad Valenciana","294",1
 "UM","CHILL 125","Zamora","Castilla y León","125",1
 "UM","DSR ADVENTURE","Pontevedra","Galicia","124",1
 "UM","DSR EX 125","Burgos","Castilla y León","124",1
@@ -5419,12 +5338,6 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "UM","RENEGADE FREEDOM 125","Cantabria","Cantabria","124",1
 "UM","RENEGADE SPORT Z 125","Sevilla","Andalucía","125",1
 "UM","RENEGADE VEGAS 125","Valencia/València","Comunidad Valenciana","124",1
-"VENT S.R.L.","---","Badajoz","Extremadura","249",1
-"VENT S.R.L.","---","Barcelona","Cataluña","249",6
-"VENT S.R.L.","---","Castellón/Castelló","Comunidad Valenciana","249",1
-"VENT S.R.L.","---","Jaén","Andalucía","249",1
-"VENT S.R.L.","---","Málaga","Andalucía","249",1
-"VENT S.R.L.","---","Teruel","Aragón","249",1
 "VERTIGO MOTORS","COMBAT 250","León","Castilla y León","247",1
 "VOGE","300RALLY","Alicante/Alacant","Comunidad Valenciana","292",1
 "VOGE","300RALLY","Almería","Andalucía","292",2
@@ -5460,7 +5373,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "VOGE","300RALLY","Valladolid","Castilla y León","292",2
 "VOGE","300RALLY","Zaragoza","Aragón","292",2
 "VOGE","625DSX","Alicante/Alacant","Comunidad Valenciana","581",8
-"VOGE","625DSX","Almería","Andalucía","581",1
+"VOGE","625DSX","Almería","Andalucía","581",2
 "VOGE","625DSX","Asturias","Principado de Asturias","581",3
 "VOGE","625DSX","Ávila","Castilla y León","581",2
 "VOGE","625DSX","Badajoz","Extremadura","581",3
@@ -5479,7 +5392,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "VOGE","625DSX","Huelva","Andalucía","581",1
 "VOGE","625DSX","Huesca","Aragón","581",2
 "VOGE","625DSX","Illes Balears","Illes Balears","581",6
-"VOGE","625DSX","Jaén","Andalucía","581",4
+"VOGE","625DSX","Jaén","Andalucía","581",3
 "VOGE","625DSX","León","Castilla y León","581",2
 "VOGE","625DSX","Lleida","Cataluña","581",4
 "VOGE","625DSX","Lugo","Galicia","581",1
@@ -5583,12 +5496,12 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "VOGE","DS800X RALLY","Gipuzkoa","País Vasco","798",12
 "VOGE","DS800X RALLY","Girona","Cataluña","798",16
 "VOGE","DS800X RALLY","Granada","Andalucía","798",22
-"VOGE","DS800X RALLY","Guadalajara","Castilla-La Mancha","798",8
+"VOGE","DS800X RALLY","Guadalajara","Castilla-La Mancha","798",7
 "VOGE","DS800X RALLY","Huelva","Andalucía","798",11
 "VOGE","DS800X RALLY","Huesca","Aragón","798",4
 "VOGE","DS800X RALLY","Illes Balears","Illes Balears","798",17
 "VOGE","DS800X RALLY","Jaén","Andalucía","798",16
-"VOGE","DS800X RALLY","León","Castilla y León","798",9
+"VOGE","DS800X RALLY","León","Castilla y León","798",10
 "VOGE","DS800X RALLY","Lleida","Cataluña","798",5
 "VOGE","DS800X RALLY","Lugo","Galicia","798",5
 "VOGE","DS800X RALLY","Madrid","Comunidad de Madrid","798",100
@@ -5599,7 +5512,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "VOGE","DS800X RALLY","Palencia","Castilla y León","798",2
 "VOGE","DS800X RALLY","Palmas (Las)","Canarias","798",16
 "VOGE","DS800X RALLY","Pontevedra","Galicia","798",25
-"VOGE","DS800X RALLY","Rioja (La)","La Rioja","798",1
+"VOGE","DS800X RALLY","Rioja (La)","La Rioja","798",2
 "VOGE","DS800X RALLY","Salamanca","Castilla y León","798",3
 "VOGE","DS800X RALLY","Santa Cruz de Tenerife","Canarias","798",21
 "VOGE","DS800X RALLY","Segovia","Castilla y León","798",5
@@ -5610,7 +5523,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "VOGE","DS800X RALLY","Toledo","Castilla-La Mancha","798",10
 "VOGE","DS800X RALLY","Valencia/València","Comunidad Valenciana","798",57
 "VOGE","DS800X RALLY","Valladolid","Castilla y León","798",5
-"VOGE","DS800X RALLY","Zamora","Castilla y León","798",8
+"VOGE","DS800X RALLY","Zamora","Castilla y León","798",7
 "VOGE","DS800X RALLY","Zaragoza","Aragón","798",15
 "VOGE","DS900X","Albacete","Castilla-La Mancha","895",1
 "VOGE","DS900X","Alicante/Alacant","Comunidad Valenciana","895",10
@@ -5676,11 +5589,11 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "VOGE","R125","Granada","Andalucía","125",2
 "VOGE","R125","Guadalajara","Castilla-La Mancha","125",1
 "VOGE","R125","Illes Balears","Illes Balears","125",5
-"VOGE","R125","Jaén","Andalucía","125",3
+"VOGE","R125","Jaén","Andalucía","125",4
 "VOGE","R125","León","Castilla y León","125",2
 "VOGE","R125","Lleida","Cataluña","125",1
 "VOGE","R125","Madrid","Comunidad de Madrid","125",21
-"VOGE","R125","Málaga","Andalucía","125",9
+"VOGE","R125","Málaga","Andalucía","125",8
 "VOGE","R125","Melilla","Melilla","125",2
 "VOGE","R125","Murcia","Región de Murcia","125",4
 "VOGE","R125","Ourense","Galicia","125",1
@@ -5881,10 +5794,10 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "YAMAHA","MT-07","Alicante/Alacant","Comunidad Valenciana","689",10
 "YAMAHA","MT-07","Almería","Andalucía","689",3
 "YAMAHA","MT-07","Asturias","Principado de Asturias","689",5
-"YAMAHA","MT-07","Ávila","Castilla y León","689",2
+"YAMAHA","MT-07","Ávila","Castilla y León","689",1
 "YAMAHA","MT-07","Badajoz","Extremadura","689",3
 "YAMAHA","MT-07","Barcelona","Cataluña","689",61
-"YAMAHA","MT-07","Bizkaia","País Vasco","689",10
+"YAMAHA","MT-07","Bizkaia","País Vasco","689",9
 "YAMAHA","MT-07","Burgos","Castilla y León","689",1
 "YAMAHA","MT-07","Cáceres","Extremadura","689",2
 "YAMAHA","MT-07","Cádiz","Andalucía","689",9
@@ -5893,17 +5806,17 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "YAMAHA","MT-07","Ceuta","Ceuta","689",1
 "YAMAHA","MT-07","Ciudad Real","Castilla-La Mancha","689",1
 "YAMAHA","MT-07","Córdoba","Andalucía","689",2
-"YAMAHA","MT-07","Gipuzkoa","País Vasco","689",3
+"YAMAHA","MT-07","Gipuzkoa","País Vasco","689",4
 "YAMAHA","MT-07","Girona","Cataluña","689",9
 "YAMAHA","MT-07","Granada","Andalucía","689",4
 "YAMAHA","MT-07","Guadalajara","Castilla-La Mancha","689",3
 "YAMAHA","MT-07","Huelva","Andalucía","689",1
-"YAMAHA","MT-07","Huesca","Aragón","689",2
+"YAMAHA","MT-07","Huesca","Aragón","689",1
 "YAMAHA","MT-07","Illes Balears","Illes Balears","689",6
 "YAMAHA","MT-07","Jaén","Andalucía","689",2
 "YAMAHA","MT-07","Lleida","Cataluña","689",1
 "YAMAHA","MT-07","Lugo","Galicia","689",1
-"YAMAHA","MT-07","Madrid","Comunidad de Madrid","689",27
+"YAMAHA","MT-07","Madrid","Comunidad de Madrid","689",28
 "YAMAHA","MT-07","Málaga","Andalucía","689",11
 "YAMAHA","MT-07","Murcia","Región de Murcia","689",9
 "YAMAHA","MT-07","Navarra","Comunidad Foral de Navarra","689",2
@@ -5919,16 +5832,16 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "YAMAHA","MT-07","Toledo","Castilla-La Mancha","689",3
 "YAMAHA","MT-07","Valencia/València","Comunidad Valenciana","689",9
 "YAMAHA","MT-07","Valladolid","Castilla y León","689",3
-"YAMAHA","MT-07","Zaragoza","Aragón","689",2
+"YAMAHA","MT-07","Zaragoza","Aragón","689",3
 "YAMAHA","MT-09","Alicante/Alacant","Comunidad Valenciana","890",3
 "YAMAHA","MT-09","Almería","Andalucía","890",4
 "YAMAHA","MT-09","Asturias","Principado de Asturias","890",1
 "YAMAHA","MT-09","Badajoz","Extremadura","890",2
 "YAMAHA","MT-09","Barcelona","Cataluña","890",29
-"YAMAHA","MT-09","Bizkaia","País Vasco","890",5
+"YAMAHA","MT-09","Bizkaia","País Vasco","890",4
 "YAMAHA","MT-09","Cáceres","Extremadura","890",1
 "YAMAHA","MT-09","Cádiz","Andalucía","890",2
-"YAMAHA","MT-09","Cantabria","Cantabria","890",1
+"YAMAHA","MT-09","Cantabria","Cantabria","890",2
 "YAMAHA","MT-09","Castellón/Castelló","Comunidad Valenciana","890",1
 "YAMAHA","MT-09","Girona","Cataluña","890",4
 "YAMAHA","MT-09","Granada","Andalucía","890",1
@@ -5952,20 +5865,21 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "YAMAHA","MT-10","Málaga","Andalucía","998",1
 "YAMAHA","MT-10","Santa Cruz de Tenerife","Canarias","998",1
 "YAMAHA","MT-10","Tarragona","Cataluña","998",1
-"YAMAHA","MT-125","Albacete","Castilla-La Mancha","125",2
+"YAMAHA","MT-125","Albacete","Castilla-La Mancha","125",1
 "YAMAHA","MT-125","Alicante/Alacant","Comunidad Valenciana","125",4
 "YAMAHA","MT-125","Almería","Andalucía","125",1
-"YAMAHA","MT-125","Asturias","Principado de Asturias","125",3
+"YAMAHA","MT-125","Asturias","Principado de Asturias","125",2
 "YAMAHA","MT-125","Ávila","Castilla y León","125",1
 "YAMAHA","MT-125","Badajoz","Extremadura","125",1
-"YAMAHA","MT-125","Barcelona","Cataluña","125",22
-"YAMAHA","MT-125","Bizkaia","País Vasco","125",5
+"YAMAHA","MT-125","Barcelona","Cataluña","125",23
+"YAMAHA","MT-125","Bizkaia","País Vasco","125",4
 "YAMAHA","MT-125","Cádiz","Andalucía","125",3
-"YAMAHA","MT-125","Cantabria","Cantabria","125",3
+"YAMAHA","MT-125","Cantabria","Cantabria","125",4
 "YAMAHA","MT-125","Castellón/Castelló","Comunidad Valenciana","125",3
+"YAMAHA","MT-125","Ciudad Real","Castilla-La Mancha","125",1
 "YAMAHA","MT-125","Córdoba","Andalucía","125",5
 "YAMAHA","MT-125","Coruña (A)","Galicia","125",4
-"YAMAHA","MT-125","Gipuzkoa","País Vasco","125",1
+"YAMAHA","MT-125","Gipuzkoa","País Vasco","125",2
 "YAMAHA","MT-125","Girona","Cataluña","125",8
 "YAMAHA","MT-125","Granada","Andalucía","125",2
 "YAMAHA","MT-125","Huelva","Andalucía","125",1
@@ -5988,7 +5902,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "YAMAHA","MT-125","Toledo","Castilla-La Mancha","125",1
 "YAMAHA","MT-125","Valencia/València","Comunidad Valenciana","125",9
 "YAMAHA","MT-125","Valladolid","Castilla y León","125",2
-"YAMAHA","MT-125","Zaragoza","Aragón","125",4
+"YAMAHA","MT-125","Zaragoza","Aragón","125",3
 "YAMAHA","NIKEN GT","Barcelona","Cataluña","890",1
 "YAMAHA","NIKEN GT","Valencia/València","Comunidad Valenciana","890",1
 "YAMAHA","NMAX 125","Álava/Araba","País Vasco","125",1
@@ -5997,12 +5911,12 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "YAMAHA","NMAX 125","Almería","Andalucía","125",17
 "YAMAHA","NMAX 125","Asturias","Principado de Asturias","125",4
 "YAMAHA","NMAX 125","Badajoz","Extremadura","125",19
-"YAMAHA","NMAX 125","Barcelona","Cataluña","125",130
-"YAMAHA","NMAX 125","Bizkaia","País Vasco","125",21
+"YAMAHA","NMAX 125","Barcelona","Cataluña","125",131
+"YAMAHA","NMAX 125","Bizkaia","País Vasco","125",20
 "YAMAHA","NMAX 125","Burgos","Castilla y León","125",1
-"YAMAHA","NMAX 125","Cáceres","Extremadura","125",6
+"YAMAHA","NMAX 125","Cáceres","Extremadura","125",7
 "YAMAHA","NMAX 125","Cádiz","Andalucía","125",103
-"YAMAHA","NMAX 125","Cantabria","Cantabria","125",14
+"YAMAHA","NMAX 125","Cantabria","Cantabria","125",15
 "YAMAHA","NMAX 125","Castellón/Castelló","Comunidad Valenciana","125",6
 "YAMAHA","NMAX 125","Ceuta","Ceuta","125",2
 "YAMAHA","NMAX 125","Ciudad Real","Castilla-La Mancha","125",1
@@ -6014,7 +5928,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "YAMAHA","NMAX 125","Granada","Andalucía","125",23
 "YAMAHA","NMAX 125","Guadalajara","Castilla-La Mancha","125",2
 "YAMAHA","NMAX 125","Huelva","Andalucía","125",19
-"YAMAHA","NMAX 125","Huesca","Aragón","125",2
+"YAMAHA","NMAX 125","Huesca","Aragón","125",1
 "YAMAHA","NMAX 125","Illes Balears","Illes Balears","125",72
 "YAMAHA","NMAX 125","Jaén","Andalucía","125",12
 "YAMAHA","NMAX 125","León","Castilla y León","125",9
@@ -6025,10 +5939,11 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "YAMAHA","NMAX 125","Melilla","Melilla","125",8
 "YAMAHA","NMAX 125","Murcia","Región de Murcia","125",18
 "YAMAHA","NMAX 125","Navarra","Comunidad Foral de Navarra","125",10
-"YAMAHA","NMAX 125","Ourense","Galicia","125",3
+"YAMAHA","NMAX 125","Ourense","Galicia","125",4
+"YAMAHA","NMAX 125","Palencia","Castilla y León","125",2
 "YAMAHA","NMAX 125","Palmas (Las)","Canarias","125",22
-"YAMAHA","NMAX 125","Pontevedra","Galicia","125",20
-"YAMAHA","NMAX 125","Rioja (La)","La Rioja","125",8
+"YAMAHA","NMAX 125","Pontevedra","Galicia","125",19
+"YAMAHA","NMAX 125","Rioja (La)","La Rioja","125",9
 "YAMAHA","NMAX 125","Salamanca","Castilla y León","125",2
 "YAMAHA","NMAX 125","Santa Cruz de Tenerife","Canarias","125",9
 "YAMAHA","NMAX 125","Segovia","Castilla y León","125",2
@@ -6036,12 +5951,13 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "YAMAHA","NMAX 125","Tarragona","Cataluña","125",15
 "YAMAHA","NMAX 125","Teruel","Aragón","125",2
 "YAMAHA","NMAX 125","Toledo","Castilla-La Mancha","125",4
-"YAMAHA","NMAX 125","Valencia/València","Comunidad Valenciana","125",67
-"YAMAHA","NMAX 125","Valladolid","Castilla y León","125",10
-"YAMAHA","NMAX 125","Zaragoza","Aragón","125",15
-"YAMAHA","R125","Alicante/Alacant","Comunidad Valenciana","125",3
+"YAMAHA","NMAX 125","Valencia/València","Comunidad Valenciana","125",66
+"YAMAHA","NMAX 125","Valladolid","Castilla y León","125",6
+"YAMAHA","NMAX 125","Zamora","Castilla y León","125",2
+"YAMAHA","NMAX 125","Zaragoza","Aragón","125",14
+"YAMAHA","R125","Alicante/Alacant","Comunidad Valenciana","125",4
 "YAMAHA","R125","Almería","Andalucía","125",2
-"YAMAHA","R125","Asturias","Principado de Asturias","125",2
+"YAMAHA","R125","Asturias","Principado de Asturias","125",1
 "YAMAHA","R125","Badajoz","Extremadura","125",1
 "YAMAHA","R125","Barcelona","Cataluña","125",8
 "YAMAHA","R125","Burgos","Castilla y León","125",1
@@ -6069,7 +5985,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "YAMAHA","RayZR 125","Albacete","Castilla-La Mancha","125",2
 "YAMAHA","RayZR 125","Alicante/Alacant","Comunidad Valenciana","125",12
 "YAMAHA","RayZR 125","Almería","Andalucía","125",6
-"YAMAHA","RayZR 125","Asturias","Principado de Asturias","125",2
+"YAMAHA","RayZR 125","Asturias","Principado de Asturias","125",1
 "YAMAHA","RayZR 125","Barcelona","Cataluña","125",16
 "YAMAHA","RayZR 125","Burgos","Castilla y León","125",1
 "YAMAHA","RayZR 125","Cáceres","Extremadura","125",1
@@ -6080,25 +5996,26 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "YAMAHA","RayZR 125","Coruña (A)","Galicia","125",3
 "YAMAHA","RayZR 125","Gipuzkoa","País Vasco","125",4
 "YAMAHA","RayZR 125","Girona","Cataluña","125",9
-"YAMAHA","RayZR 125","Granada","Andalucía","125",7
+"YAMAHA","RayZR 125","Granada","Andalucía","125",6
 "YAMAHA","RayZR 125","Guadalajara","Castilla-La Mancha","125",2
 "YAMAHA","RayZR 125","Huelva","Andalucía","125",3
 "YAMAHA","RayZR 125","Illes Balears","Illes Balears","125",11
 "YAMAHA","RayZR 125","León","Castilla y León","125",3
 "YAMAHA","RayZR 125","Lleida","Cataluña","125",1
 "YAMAHA","RayZR 125","Madrid","Comunidad de Madrid","125",23
-"YAMAHA","RayZR 125","Málaga","Andalucía","125",24
+"YAMAHA","RayZR 125","Málaga","Andalucía","125",25
 "YAMAHA","RayZR 125","Murcia","Región de Murcia","125",8
 "YAMAHA","RayZR 125","Navarra","Comunidad Foral de Navarra","125",1
 "YAMAHA","RayZR 125","Pontevedra","Galicia","125",4
 "YAMAHA","RayZR 125","Salamanca","Castilla y León","125",2
-"YAMAHA","RayZR 125","Santa Cruz de Tenerife","Canarias","125",2
+"YAMAHA","RayZR 125","Santa Cruz de Tenerife","Canarias","125",3
 "YAMAHA","RayZR 125","Segovia","Castilla y León","125",2
 "YAMAHA","RayZR 125","Sevilla","Andalucía","125",9
 "YAMAHA","RayZR 125","Tarragona","Cataluña","125",3
 "YAMAHA","RayZR 125","Valencia/València","Comunidad Valenciana","125",12
 "YAMAHA","RayZR 125","Valladolid","Castilla y León","125",1
 "YAMAHA","RayZR 125","Zaragoza","Aragón","125",2
+"YAMAHA","TMAX 560","Álava/Araba","País Vasco","562",1
 "YAMAHA","TMAX 560","Alicante/Alacant","Comunidad Valenciana","562",7
 "YAMAHA","TMAX 560","Almería","Andalucía","562",3
 "YAMAHA","TMAX 560","Asturias","Principado de Asturias","562",2
@@ -6127,7 +6044,6 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "YAMAHA","TMAX 560","Murcia","Región de Murcia","562",2
 "YAMAHA","TMAX 560","Navarra","Comunidad Foral de Navarra","562",2
 "YAMAHA","TMAX 560","Pontevedra","Galicia","562",4
-"YAMAHA","TMAX 560","Rioja (La)","La Rioja","562",1
 "YAMAHA","TMAX 560","Salamanca","Castilla y León","562",1
 "YAMAHA","TMAX 560","Santa Cruz de Tenerife","Canarias","562",5
 "YAMAHA","TMAX 560","Sevilla","Andalucía","562",6
@@ -6135,6 +6051,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "YAMAHA","TMAX 560","Toledo","Castilla-La Mancha","562",2
 "YAMAHA","TMAX 560","Valencia/València","Comunidad Valenciana","562",20
 "YAMAHA","TMAX 560","Zaragoza","Aragón","562",2
+"YAMAHA","TRACER 700","Álava/Araba","País Vasco","689",1
 "YAMAHA","TRACER 700","Alicante/Alacant","Comunidad Valenciana","689",5
 "YAMAHA","TRACER 700","Almería","Andalucía","689",1
 "YAMAHA","TRACER 700","Asturias","Principado de Asturias","689",2
@@ -6150,30 +6067,30 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "YAMAHA","TRACER 700","Granada","Andalucía","689",1
 "YAMAHA","TRACER 700","Guadalajara","Castilla-La Mancha","689",1
 "YAMAHA","TRACER 700","Huelva","Andalucía","689",2
-"YAMAHA","TRACER 700","Huesca","Aragón","689",1
 "YAMAHA","TRACER 700","Illes Balears","Illes Balears","689",7
 "YAMAHA","TRACER 700","León","Castilla y León","689",1
 "YAMAHA","TRACER 700","Lugo","Galicia","689",1
 "YAMAHA","TRACER 700","Madrid","Comunidad de Madrid","689",8
 "YAMAHA","TRACER 700","Málaga","Andalucía","689",2
 "YAMAHA","TRACER 700","Palmas (Las)","Canarias","689",1
-"YAMAHA","TRACER 700","Rioja (La)","La Rioja","689",1
 "YAMAHA","TRACER 700","Sevilla","Andalucía","689",5
 "YAMAHA","TRACER 700","Tarragona","Cataluña","689",4
 "YAMAHA","TRACER 700","Valencia/València","Comunidad Valenciana","689",3
+"YAMAHA","TRACER 700","Zaragoza","Aragón","689",1
 "YAMAHA","Tracer 9 GT","Alicante/Alacant","Comunidad Valenciana","890",1
 "YAMAHA","Tracer 9 GT","Almería","Andalucía","890",1
 "YAMAHA","Tracer 9 GT","Asturias","Principado de Asturias","890",2
-"YAMAHA","Tracer 9 GT","Barcelona","Cataluña","890",24
-"YAMAHA","Tracer 9 GT","Bizkaia","País Vasco","890",3
+"YAMAHA","Tracer 9 GT","Barcelona","Cataluña","890",25
+"YAMAHA","Tracer 9 GT","Bizkaia","País Vasco","890",5
+"YAMAHA","Tracer 9 GT","Burgos","Castilla y León","890",1
 "YAMAHA","Tracer 9 GT","Cádiz","Andalucía","890",2
-"YAMAHA","Tracer 9 GT","Cantabria","Cantabria","890",3
+"YAMAHA","Tracer 9 GT","Cantabria","Cantabria","890",1
 "YAMAHA","Tracer 9 GT","Castellón/Castelló","Comunidad Valenciana","890",1
 "YAMAHA","Tracer 9 GT","Ceuta","Ceuta","890",1
 "YAMAHA","Tracer 9 GT","Coruña (A)","Galicia","890",2
 "YAMAHA","Tracer 9 GT","Cuenca","Castilla-La Mancha","890",1
 "YAMAHA","Tracer 9 GT","Girona","Cataluña","890",2
-"YAMAHA","Tracer 9 GT","Granada","Andalucía","890",4
+"YAMAHA","Tracer 9 GT","Granada","Andalucía","890",2
 "YAMAHA","Tracer 9 GT","Huelva","Andalucía","890",1
 "YAMAHA","Tracer 9 GT","Illes Balears","Illes Balears","890",3
 "YAMAHA","Tracer 9 GT","Lleida","Cataluña","890",1
@@ -6181,12 +6098,13 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "YAMAHA","Tracer 9 GT","Málaga","Andalucía","890",6
 "YAMAHA","Tracer 9 GT","Murcia","Región de Murcia","890",2
 "YAMAHA","Tracer 9 GT","Navarra","Comunidad Foral de Navarra","890",1
+"YAMAHA","Tracer 9 GT","Palencia","Castilla y León","890",1
 "YAMAHA","Tracer 9 GT","Pontevedra","Galicia","890",3
-"YAMAHA","Tracer 9 GT","Rioja (La)","La Rioja","890",2
+"YAMAHA","Tracer 9 GT","Rioja (La)","La Rioja","890",1
 "YAMAHA","Tracer 9 GT","Santa Cruz de Tenerife","Canarias","890",2
-"YAMAHA","Tracer 9 GT","Toledo","Castilla-La Mancha","890",2
+"YAMAHA","Tracer 9 GT","Toledo","Castilla-La Mancha","890",3
 "YAMAHA","Tracer 9 GT","Valencia/València","Comunidad Valenciana","890",4
-"YAMAHA","Tracer 9 GT","Valladolid","Castilla y León","890",3
+"YAMAHA","Tracer 9 GT","Valladolid","Castilla y León","890",2
 "YAMAHA","Tracer 9 GT","Zaragoza","Aragón","890",2
 "YAMAHA","TRICITY 125","Alicante/Alacant","Comunidad Valenciana","125",2
 "YAMAHA","TRICITY 125","Almería","Andalucía","125",2
@@ -6247,7 +6165,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "YAMAHA","XMAX 125","Cuenca","Castilla-La Mancha","125",1
 "YAMAHA","XMAX 125","Gipuzkoa","País Vasco","125",1
 "YAMAHA","XMAX 125","Girona","Cataluña","125",8
-"YAMAHA","XMAX 125","Granada","Andalucía","125",11
+"YAMAHA","XMAX 125","Granada","Andalucía","125",10
 "YAMAHA","XMAX 125","Huelva","Andalucía","125",5
 "YAMAHA","XMAX 125","Huesca","Aragón","125",2
 "YAMAHA","XMAX 125","Illes Balears","Illes Balears","125",18
@@ -6256,9 +6174,10 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "YAMAHA","XMAX 125","Lleida","Cataluña","125",2
 "YAMAHA","XMAX 125","Lugo","Galicia","125",1
 "YAMAHA","XMAX 125","Madrid","Comunidad de Madrid","125",40
-"YAMAHA","XMAX 125","Málaga","Andalucía","125",22
+"YAMAHA","XMAX 125","Málaga","Andalucía","125",23
 "YAMAHA","XMAX 125","Murcia","Región de Murcia","125",5
 "YAMAHA","XMAX 125","Navarra","Comunidad Foral de Navarra","125",1
+"YAMAHA","XMAX 125","Palencia","Castilla y León","125",1
 "YAMAHA","XMAX 125","Palmas (Las)","Canarias","125",5
 "YAMAHA","XMAX 125","Pontevedra","Galicia","125",6
 "YAMAHA","XMAX 125","Rioja (La)","La Rioja","125",1
@@ -6267,7 +6186,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "YAMAHA","XMAX 125","Tarragona","Cataluña","125",4
 "YAMAHA","XMAX 125","Teruel","Aragón","125",2
 "YAMAHA","XMAX 125","Valencia/València","Comunidad Valenciana","125",28
-"YAMAHA","XMAX 125","Valladolid","Castilla y León","125",2
+"YAMAHA","XMAX 125","Valladolid","Castilla y León","125",1
 "YAMAHA","XMAX 125","Zaragoza","Aragón","125",6
 "YAMAHA","XMAX 300","Alicante/Alacant","Comunidad Valenciana","292",9
 "YAMAHA","XMAX 300","Almería","Andalucía","292",1
@@ -6290,8 +6209,9 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "YAMAHA","XMAX 300","Madrid","Comunidad de Madrid","292",36
 "YAMAHA","XMAX 300","Málaga","Andalucía","292",10
 "YAMAHA","XMAX 300","Murcia","Región de Murcia","292",2
+"YAMAHA","XMAX 300","Ourense","Galicia","292",1
 "YAMAHA","XMAX 300","Palmas (Las)","Canarias","292",3
-"YAMAHA","XMAX 300","Pontevedra","Galicia","292",4
+"YAMAHA","XMAX 300","Pontevedra","Galicia","292",3
 "YAMAHA","XMAX 300","Rioja (La)","La Rioja","292",1
 "YAMAHA","XMAX 300","Santa Cruz de Tenerife","Canarias","292",3
 "YAMAHA","XMAX 300","Sevilla","Andalucía","292",10
@@ -6340,33 +6260,34 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "YAMAHA","XTZ 700 Tenere","Albacete","Castilla-La Mancha","689",1
 "YAMAHA","XTZ 700 Tenere","Alicante/Alacant","Comunidad Valenciana","689",2
 "YAMAHA","XTZ 700 Tenere","Almería","Andalucía","689",4
-"YAMAHA","XTZ 700 Tenere","Asturias","Principado de Asturias","689",2
+"YAMAHA","XTZ 700 Tenere","Asturias","Principado de Asturias","689",3
 "YAMAHA","XTZ 700 Tenere","Badajoz","Extremadura","689",4
 "YAMAHA","XTZ 700 Tenere","Barcelona","Cataluña","689",33
 "YAMAHA","XTZ 700 Tenere","Bizkaia","País Vasco","689",2
 "YAMAHA","XTZ 700 Tenere","Burgos","Castilla y León","689",1
 "YAMAHA","XTZ 700 Tenere","Cáceres","Extremadura","689",1
-"YAMAHA","XTZ 700 Tenere","Cádiz","Andalucía","689",19
+"YAMAHA","XTZ 700 Tenere","Cádiz","Andalucía","689",20
 "YAMAHA","XTZ 700 Tenere","Cantabria","Cantabria","689",4
 "YAMAHA","XTZ 700 Tenere","Castellón/Castelló","Comunidad Valenciana","689",2
 "YAMAHA","XTZ 700 Tenere","Córdoba","Andalucía","689",6
-"YAMAHA","XTZ 700 Tenere","Coruña (A)","Galicia","689",4
+"YAMAHA","XTZ 700 Tenere","Coruña (A)","Galicia","689",3
 "YAMAHA","XTZ 700 Tenere","Girona","Cataluña","689",15
-"YAMAHA","XTZ 700 Tenere","Granada","Andalucía","689",9
+"YAMAHA","XTZ 700 Tenere","Granada","Andalucía","689",8
 "YAMAHA","XTZ 700 Tenere","Huelva","Andalucía","689",7
-"YAMAHA","XTZ 700 Tenere","Huesca","Aragón","689",1
+"YAMAHA","XTZ 700 Tenere","Huesca","Aragón","689",2
 "YAMAHA","XTZ 700 Tenere","Illes Balears","Illes Balears","689",10
 "YAMAHA","XTZ 700 Tenere","Jaén","Andalucía","689",1
 "YAMAHA","XTZ 700 Tenere","León","Castilla y León","689",2
 "YAMAHA","XTZ 700 Tenere","Lleida","Cataluña","689",3
-"YAMAHA","XTZ 700 Tenere","Lugo","Galicia","689",1
+"YAMAHA","XTZ 700 Tenere","Lugo","Galicia","689",2
 "YAMAHA","XTZ 700 Tenere","Madrid","Comunidad de Madrid","689",20
 "YAMAHA","XTZ 700 Tenere","Málaga","Andalucía","689",16
 "YAMAHA","XTZ 700 Tenere","Melilla","Melilla","689",2
 "YAMAHA","XTZ 700 Tenere","Murcia","Región de Murcia","689",6
 "YAMAHA","XTZ 700 Tenere","Navarra","Comunidad Foral de Navarra","689",2
+"YAMAHA","XTZ 700 Tenere","Ourense","Galicia","689",1
 "YAMAHA","XTZ 700 Tenere","Palmas (Las)","Canarias","689",4
-"YAMAHA","XTZ 700 Tenere","Pontevedra","Galicia","689",5
+"YAMAHA","XTZ 700 Tenere","Pontevedra","Galicia","689",4
 "YAMAHA","XTZ 700 Tenere","Rioja (La)","La Rioja","689",4
 "YAMAHA","XTZ 700 Tenere","Salamanca","Castilla y León","689",1
 "YAMAHA","XTZ 700 Tenere","Santa Cruz de Tenerife","Canarias","689",7
@@ -6374,8 +6295,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "YAMAHA","XTZ 700 Tenere","Tarragona","Cataluña","689",1
 "YAMAHA","XTZ 700 Tenere","Toledo","Castilla-La Mancha","689",1
 "YAMAHA","XTZ 700 Tenere","Valencia/València","Comunidad Valenciana","689",9
-"YAMAHA","XTZ 700 Tenere","Valladolid","Castilla y León","689",1
-"YAMAHA","XTZ 700 Tenere","Zaragoza","Aragón","689",3
+"YAMAHA","XTZ 700 Tenere","Zaragoza","Aragón","689",2
 "YAMAHA","YZF-R3","Asturias","Principado de Asturias","321",1
 "YAMAHA","YZF-R3","Barcelona","Cataluña","321",6
 "YAMAHA","YZF-R3","Cantabria","Cantabria","321",1
@@ -6446,14 +6366,14 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "ZONTES","125D","Alicante/Alacant","Comunidad Valenciana","125",4
 "ZONTES","125D","Almería","Andalucía","125",2
 "ZONTES","125D","Ávila","Castilla y León","125",1
-"ZONTES","125D","Barcelona","Cataluña","125",25
+"ZONTES","125D","Barcelona","Cataluña","125",26
 "ZONTES","125D","Cáceres","Extremadura","125",1
 "ZONTES","125D","Cádiz","Andalucía","125",2
 "ZONTES","125D","Castellón/Castelló","Comunidad Valenciana","125",1
 "ZONTES","125D","Ceuta","Ceuta","125",3
 "ZONTES","125D","Córdoba","Andalucía","125",1
 "ZONTES","125D","Coruña (A)","Galicia","125",1
-"ZONTES","125D","Girona","Cataluña","125",2
+"ZONTES","125D","Girona","Cataluña","125",1
 "ZONTES","125D","Granada","Andalucía","125",1
 "ZONTES","125D","Huelva","Andalucía","125",2
 "ZONTES","125D","Illes Balears","Illes Balears","125",4
@@ -6493,10 +6413,9 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "ZONTES","125E","Illes Balears","Illes Balears","125",2
 "ZONTES","125E","Jaén","Andalucía","125",2
 "ZONTES","125E","Lleida","Cataluña","125",1
-"ZONTES","125E","Madrid","Comunidad de Madrid","125",17
+"ZONTES","125E","Madrid","Comunidad de Madrid","125",18
 "ZONTES","125E","Málaga","Andalucía","125",6
 "ZONTES","125E","Murcia","Región de Murcia","125",3
-"ZONTES","125E","Ourense","Galicia","125",1
 "ZONTES","125E","Palmas (Las)","Canarias","125",7
 "ZONTES","125E","Pontevedra","Galicia","125",4
 "ZONTES","125E","Santa Cruz de Tenerife","Canarias","125",3
@@ -6588,13 +6507,12 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "ZONTES","368E","Illes Balears","Illes Balears","368",5
 "ZONTES","368E","Jaén","Andalucía","368",1
 "ZONTES","368E","Lleida","Cataluña","368",1
-"ZONTES","368E","Madrid","Comunidad de Madrid","368",12
+"ZONTES","368E","Madrid","Comunidad de Madrid","368",13
 "ZONTES","368E","Málaga","Andalucía","368",5
 "ZONTES","368E","Murcia","Región de Murcia","368",6
 "ZONTES","368E","Navarra","Comunidad Foral de Navarra","368",2
 "ZONTES","368E","Palmas (Las)","Canarias","368",1
 "ZONTES","368E","Pontevedra","Galicia","368",6
-"ZONTES","368E","Segovia","Castilla y León","368",1
 "ZONTES","368E","Sevilla","Andalucía","368",5
 "ZONTES","368E","Tarragona","Cataluña","368",1
 "ZONTES","368E","Valencia/València","Comunidad Valenciana","368",6
@@ -6605,7 +6523,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "ZONTES","368G","Almería","Andalucía","368",12
 "ZONTES","368G","Asturias","Principado de Asturias","368",15
 "ZONTES","368G","Badajoz","Extremadura","368",5
-"ZONTES","368G","Barcelona","Cataluña","368",152
+"ZONTES","368G","Barcelona","Cataluña","368",155
 "ZONTES","368G","Bizkaia","País Vasco","368",9
 "ZONTES","368G","Burgos","Castilla y León","368",3
 "ZONTES","368G","Cáceres","Extremadura","368",2
@@ -6618,7 +6536,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "ZONTES","368G","Coruña (A)","Galicia","368",7
 "ZONTES","368G","Cuenca","Castilla-La Mancha","368",1
 "ZONTES","368G","Gipuzkoa","País Vasco","368",4
-"ZONTES","368G","Girona","Cataluña","368",15
+"ZONTES","368G","Girona","Cataluña","368",12
 "ZONTES","368G","Granada","Andalucía","368",24
 "ZONTES","368G","Guadalajara","Castilla-La Mancha","368",7
 "ZONTES","368G","Huelva","Andalucía","368",8
@@ -6631,7 +6549,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "ZONTES","368G","Málaga","Andalucía","368",75
 "ZONTES","368G","Melilla","Melilla","368",5
 "ZONTES","368G","Murcia","Región de Murcia","368",21
-"ZONTES","368G","Navarra","Comunidad Foral de Navarra","368",2
+"ZONTES","368G","Navarra","Comunidad Foral de Navarra","368",3
 "ZONTES","368G","Palencia","Castilla y León","368",1
 "ZONTES","368G","Palmas (Las)","Canarias","368",19
 "ZONTES","368G","Pontevedra","Galicia","368",6
@@ -6639,7 +6557,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "ZONTES","368G","Salamanca","Castilla y León","368",5
 "ZONTES","368G","Santa Cruz de Tenerife","Canarias","368",28
 "ZONTES","368G","Segovia","Castilla y León","368",2
-"ZONTES","368G","Sevilla","Andalucía","368",35
+"ZONTES","368G","Sevilla","Andalucía","368",34
 "ZONTES","368G","Tarragona","Cataluña","368",21
 "ZONTES","368G","Teruel","Aragón","368",1
 "ZONTES","368G","Toledo","Castilla-La Mancha","368",7
@@ -6649,18 +6567,19 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "ZONTES","368G","Zaragoza","Aragón","368",11
 "ZONTES","368K","Alicante/Alacant","Comunidad Valenciana","368",1
 "ZONTES","368K","Asturias","Principado de Asturias","368",1
-"ZONTES","368K","Barcelona","Cataluña","368",9
+"ZONTES","368K","Barcelona","Cataluña","368",10
 "ZONTES","368K","Bizkaia","País Vasco","368",1
 "ZONTES","368K","Cádiz","Andalucía","368",2
 "ZONTES","368K","Cantabria","Cantabria","368",1
 "ZONTES","368K","Ciudad Real","Castilla-La Mancha","368",1
 "ZONTES","368K","Gipuzkoa","País Vasco","368",2
-"ZONTES","368K","Girona","Cataluña","368",2
+"ZONTES","368K","Girona","Cataluña","368",1
 "ZONTES","368K","Granada","Andalucía","368",3
+"ZONTES","368K","Guadalajara","Castilla-La Mancha","368",1
 "ZONTES","368K","Huelva","Andalucía","368",1
 "ZONTES","368K","Illes Balears","Illes Balears","368",7
 "ZONTES","368K","Jaén","Andalucía","368",1
-"ZONTES","368K","Madrid","Comunidad de Madrid","368",16
+"ZONTES","368K","Madrid","Comunidad de Madrid","368",15
 "ZONTES","368K","Málaga","Andalucía","368",3
 "ZONTES","368K","Ourense","Galicia","368",1
 "ZONTES","368K","Palmas (Las)","Canarias","368",1
@@ -6672,12 +6591,10 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "ZONTES","368K","Toledo","Castilla-La Mancha","368",1
 "ZONTES","368K","Valencia/València","Comunidad Valenciana","368",11
 "ZONTES","368K","Zaragoza","Aragón","368",2
-"ZONTES","368M","Alicante/Alacant","Comunidad Valenciana","368",1
 "ZONTES","368M","Almería","Andalucía","368",1
 "ZONTES","368M","Barcelona","Cataluña","368",10
 "ZONTES","368M","Cádiz","Andalucía","368",1
 "ZONTES","368M","Córdoba","Andalucía","368",1
-"ZONTES","368M","Girona","Cataluña","368",1
 "ZONTES","368M","Granada","Andalucía","368",1
 "ZONTES","368M","Huelva","Andalucía","368",1
 "ZONTES","368M","Illes Balears","Illes Balears","368",3
@@ -6685,20 +6602,21 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "ZONTES","368M","Madrid","Comunidad de Madrid","368",2
 "ZONTES","368M","Málaga","Andalucía","368",1
 "ZONTES","368M","Murcia","Región de Murcia","368",1
+"ZONTES","368M","Ourense","Galicia","368",1
 "ZONTES","368M","Palmas (Las)","Canarias","368",1
 "ZONTES","368M","Rioja (La)","La Rioja","368",1
 "ZONTES","368M","Santa Cruz de Tenerife","Canarias","368",1
 "ZONTES","368M","Sevilla","Andalucía","368",2
 "ZONTES","368M","Tarragona","Cataluña","368",1
 "ZONTES","368M","Toledo","Castilla-La Mancha","368",1
-"ZONTES","368M","Valencia/València","Comunidad Valenciana","368",7
+"ZONTES","368M","Valencia/València","Comunidad Valenciana","368",8
 "ZONTES","703F","Álava/Araba","País Vasco","699",1
 "ZONTES","703F","Albacete","Castilla-La Mancha","699",3
 "ZONTES","703F","Alicante/Alacant","Comunidad Valenciana","699",9
 "ZONTES","703F","Almería","Andalucía","699",3
 "ZONTES","703F","Asturias","Principado de Asturias","699",8
 "ZONTES","703F","Badajoz","Extremadura","699",3
-"ZONTES","703F","Barcelona","Cataluña","699",17
+"ZONTES","703F","Barcelona","Cataluña","699",18
 "ZONTES","703F","Bizkaia","País Vasco","699",2
 "ZONTES","703F","Cáceres","Extremadura","699",1
 "ZONTES","703F","Cádiz","Andalucía","699",8
@@ -6709,7 +6627,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "ZONTES","703F","Coruña (A)","Galicia","699",3
 "ZONTES","703F","Cuenca","Castilla-La Mancha","699",1
 "ZONTES","703F","Gipuzkoa","País Vasco","699",1
-"ZONTES","703F","Girona","Cataluña","699",8
+"ZONTES","703F","Girona","Cataluña","699",7
 "ZONTES","703F","Granada","Andalucía","699",3
 "ZONTES","703F","Guadalajara","Castilla-La Mancha","699",4
 "ZONTES","703F","Huelva","Andalucía","699",1
@@ -6717,8 +6635,9 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "ZONTES","703F","Jaén","Andalucía","699",3
 "ZONTES","703F","León","Castilla y León","699",1
 "ZONTES","703F","Lleida","Cataluña","699",2
-"ZONTES","703F","Madrid","Comunidad de Madrid","699",15
+"ZONTES","703F","Madrid","Comunidad de Madrid","699",14
 "ZONTES","703F","Málaga","Andalucía","699",9
+"ZONTES","703F","Melilla","Melilla","699",1
 "ZONTES","703F","Murcia","Región de Murcia","699",12
 "ZONTES","703F","Ourense","Galicia","699",1
 "ZONTES","703F","Palencia","Castilla y León","699",2
@@ -6822,7 +6741,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "ZONTES","ZT125-U","Asturias","Principado de Asturias","125",1
 "ZONTES","ZT125-U","Barcelona","Cataluña","125",10
 "ZONTES","ZT125-U","Bizkaia","País Vasco","125",1
-"ZONTES","ZT125-U","Cádiz","Andalucía","125",4
+"ZONTES","ZT125-U","Cádiz","Andalucía","125",5
 "ZONTES","ZT125-U","Cantabria","Cantabria","125",1
 "ZONTES","ZT125-U","Córdoba","Andalucía","125",1
 "ZONTES","ZT125-U","Granada","Andalucía","125",1
@@ -6832,7 +6751,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "ZONTES","ZT125-U","Málaga","Andalucía","125",4
 "ZONTES","ZT125-U","Murcia","Región de Murcia","125",2
 "ZONTES","ZT125-U","Salamanca","Castilla y León","125",1
-"ZONTES","ZT125-U","Sevilla","Andalucía","125",4
+"ZONTES","ZT125-U","Sevilla","Andalucía","125",3
 "ZONTES","ZT125-U","Tarragona","Cataluña","125",2
 "ZONTES","ZT125-U","Valencia/València","Comunidad Valenciana","125",2
 "ZONTES","ZT125-U","Valladolid","Castilla y León","125",3
