@@ -8198,67 +8198,52 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "KEEWAY","ZAHARA 125","Badajoz","Extremadura","125",1
 "KEEWAY","ZAHARA 125","Gipuzkoa","País Vasco","125",1
 "KEEWAY","ZAHARA 125","Madrid","Comunidad de Madrid","125",2
-"KOVE","450 RALLY","Alicante/Alacant","Comunidad Valenciana","449",1
-"KOVE","450 RALLY","Barcelona","Cataluña","449",3
-"KOVE","450 RALLY","Bizkaia","País Vasco","449",1
-"KOVE","450 RALLY","Ceuta","Ceuta","449",1
-"KOVE","450 RALLY","Ciudad Real","Castilla-La Mancha","449",1
-"KOVE","450 RALLY","Lleida","Cataluña","449",1
-"KOVE","450 RALLY","Santa Cruz de Tenerife","Canarias","449",1
-"KOVE","450 RALLY 2026","Álava/Araba","País Vasco","449",7
-"KOVE","450 RALLY 2026","Albacete","Castilla-La Mancha","449",1
-"KOVE","450 RALLY 2026","Alicante/Alacant","Comunidad Valenciana","449",10
-"KOVE","450 RALLY 2026","Almería","Andalucía","449",7
-"KOVE","450 RALLY 2026","Asturias","Principado de Asturias","449",4
-"KOVE","450 RALLY 2026","Ávila","Castilla y León","449",1
-"KOVE","450 RALLY 2026","Badajoz","Extremadura","449",3
-"KOVE","450 RALLY 2026","Barcelona","Cataluña","449",53
-"KOVE","450 RALLY 2026","Bizkaia","País Vasco","449",9
-"KOVE","450 RALLY 2026","Burgos","Castilla y León","449",4
-"KOVE","450 RALLY 2026","Cáceres","Extremadura","449",2
-"KOVE","450 RALLY 2026","Cádiz","Andalucía","449",13
-"KOVE","450 RALLY 2026","Cantabria","Cantabria","449",5
-"KOVE","450 RALLY 2026","Castellón/Castelló","Comunidad Valenciana","449",5
-"KOVE","450 RALLY 2026","Ceuta","Ceuta","449",2
-"KOVE","450 RALLY 2026","Ciudad Real","Castilla-La Mancha","449",1
-"KOVE","450 RALLY 2026","Córdoba","Andalucía","449",9
-"KOVE","450 RALLY 2026","Coruña (A)","Galicia","449",2
-"KOVE","450 RALLY 2026","Gipuzkoa","País Vasco","449",5
-"KOVE","450 RALLY 2026","Girona","Cataluña","449",5
-"KOVE","450 RALLY 2026","Granada","Andalucía","449",13
-"KOVE","450 RALLY 2026","Guadalajara","Castilla-La Mancha","449",3
-"KOVE","450 RALLY 2026","Huelva","Andalucía","449",2
-"KOVE","450 RALLY 2026","Huesca","Aragón","449",5
-"KOVE","450 RALLY 2026","Illes Balears","Illes Balears","449",7
-"KOVE","450 RALLY 2026","Jaén","Andalucía","449",1
-"KOVE","450 RALLY 2026","León","Castilla y León","449",1
-"KOVE","450 RALLY 2026","Lleida","Cataluña","449",3
-"KOVE","450 RALLY 2026","Lugo","Galicia","449",1
-"KOVE","450 RALLY 2026","Madrid","Comunidad de Madrid","449",37
-"KOVE","450 RALLY 2026","Málaga","Andalucía","449",20
-"KOVE","450 RALLY 2026","Melilla","Melilla","449",1
-"KOVE","450 RALLY 2026","Murcia","Región de Murcia","449",7
-"KOVE","450 RALLY 2026","Navarra","Comunidad Foral de Navarra","449",4
-"KOVE","450 RALLY 2026","Pontevedra","Galicia","449",2
-"KOVE","450 RALLY 2026","Rioja (La)","La Rioja","449",2
-"KOVE","450 RALLY 2026","Santa Cruz de Tenerife","Canarias","449",1
-"KOVE","450 RALLY 2026","Segovia","Castilla y León","449",1
-"KOVE","450 RALLY 2026","Sevilla","Andalucía","449",13
-"KOVE","450 RALLY 2026","Soria","Castilla y León","449",2
-"KOVE","450 RALLY 2026","Tarragona","Cataluña","449",11
-"KOVE","450 RALLY 2026","Toledo","Castilla-La Mancha","449",3
-"KOVE","450 RALLY 2026","Valencia/València","Comunidad Valenciana","449",7
-"KOVE","450 RALLY 2026","Valladolid","Castilla y León","449",1
-"KOVE","450 RALLY 2026","Zamora","Castilla y León","449",2
-"KOVE","450 RALLY 2026","Zaragoza","Aragón","449",3
-"KOVE","450 RALLY E5+","Badajoz","Extremadura","449",1
-"KOVE","450 RALLY E5+","Barcelona","Cataluña","449",3
-"KOVE","450 RALLY E5+","Bizkaia","País Vasco","449",1
-"KOVE","450 RALLY E5+","Burgos","Castilla y León","449",1
-"KOVE","450 RALLY E5+","Cádiz","Andalucía","449",1
-"KOVE","450 RALLY E5+","Madrid","Comunidad de Madrid","449",2
-"KOVE","450 RALLY E5+","Málaga","Andalucía","449",1
-"KOVE","800RALLY","Madrid","Comunidad de Madrid","799",1
+"KOVE","450 RALLY","Álava/Araba","País Vasco","449",7
+"KOVE","450 RALLY","Albacete","Castilla-La Mancha","449",1
+"KOVE","450 RALLY","Alicante/Alacant","Comunidad Valenciana","449",11
+"KOVE","450 RALLY","Almería","Andalucía","449",7
+"KOVE","450 RALLY","Asturias","Principado de Asturias","449",4
+"KOVE","450 RALLY","Ávila","Castilla y León","449",1
+"KOVE","450 RALLY","Badajoz","Extremadura","449",4
+"KOVE","450 RALLY","Barcelona","Cataluña","449",59
+"KOVE","450 RALLY","Bizkaia","País Vasco","449",11
+"KOVE","450 RALLY","Burgos","Castilla y León","449",5
+"KOVE","450 RALLY","Cáceres","Extremadura","449",2
+"KOVE","450 RALLY","Cádiz","Andalucía","449",14
+"KOVE","450 RALLY","Cantabria","Cantabria","449",5
+"KOVE","450 RALLY","Castellón/Castelló","Comunidad Valenciana","449",5
+"KOVE","450 RALLY","Ceuta","Ceuta","449",3
+"KOVE","450 RALLY","Ciudad Real","Castilla-La Mancha","449",2
+"KOVE","450 RALLY","Córdoba","Andalucía","449",9
+"KOVE","450 RALLY","Coruña (A)","Galicia","449",2
+"KOVE","450 RALLY","Gipuzkoa","País Vasco","449",5
+"KOVE","450 RALLY","Girona","Cataluña","449",5
+"KOVE","450 RALLY","Granada","Andalucía","449",13
+"KOVE","450 RALLY","Guadalajara","Castilla-La Mancha","449",3
+"KOVE","450 RALLY","Huelva","Andalucía","449",2
+"KOVE","450 RALLY","Huesca","Aragón","449",5
+"KOVE","450 RALLY","Illes Balears","Illes Balears","449",7
+"KOVE","450 RALLY","Jaén","Andalucía","449",1
+"KOVE","450 RALLY","León","Castilla y León","449",1
+"KOVE","450 RALLY","Lleida","Cataluña","449",4
+"KOVE","450 RALLY","Lugo","Galicia","449",1
+"KOVE","450 RALLY","Madrid","Comunidad de Madrid","449",39
+"KOVE","450 RALLY","Málaga","Andalucía","449",21
+"KOVE","450 RALLY","Melilla","Melilla","449",1
+"KOVE","450 RALLY","Murcia","Región de Murcia","449",7
+"KOVE","450 RALLY","Navarra","Comunidad Foral de Navarra","449",4
+"KOVE","450 RALLY","Pontevedra","Galicia","449",2
+"KOVE","450 RALLY","Rioja (La)","La Rioja","449",2
+"KOVE","450 RALLY","Santa Cruz de Tenerife","Canarias","449",2
+"KOVE","450 RALLY","Segovia","Castilla y León","449",1
+"KOVE","450 RALLY","Sevilla","Andalucía","449",13
+"KOVE","450 RALLY","Soria","Castilla y León","449",2
+"KOVE","450 RALLY","Tarragona","Cataluña","449",11
+"KOVE","450 RALLY","Toledo","Castilla-La Mancha","449",3
+"KOVE","450 RALLY","Valencia/València","Comunidad Valenciana","449",7
+"KOVE","450 RALLY","Valladolid","Castilla y León","449",1
+"KOVE","450 RALLY","Zamora","Castilla y León","449",2
+"KOVE","450 RALLY","Zaragoza","Aragón","449",3
 "KOVE","KOVE 350 RR","Almería","Andalucía","344",3
 "KOVE","KOVE 350 RR","Asturias","Principado de Asturias","344",2
 "KOVE","KOVE 350 RR","Ávila","Castilla y León","344",1
@@ -8424,99 +8409,57 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "KOVE","KOVE 800 X GT","Valladolid","Castilla y León","799",2
 "KOVE","KOVE 800 X GT","Zamora","Castilla y León","799",3
 "KOVE","KOVE 800 X GT","Zaragoza","Aragón","799",16
-"KOVE","KOVE 800 X PRO","Álava/Araba","País Vasco","799",1
-"KOVE","KOVE 800 X PRO","Albacete","Castilla-La Mancha","799",2
-"KOVE","KOVE 800 X PRO","Alicante/Alacant","Comunidad Valenciana","799",8
-"KOVE","KOVE 800 X PRO","Almería","Andalucía","799",10
-"KOVE","KOVE 800 X PRO","Asturias","Principado de Asturias","799",3
-"KOVE","KOVE 800 X PRO","Ávila","Castilla y León","799",1
-"KOVE","KOVE 800 X PRO","Badajoz","Extremadura","799",2
-"KOVE","KOVE 800 X PRO","Barcelona","Cataluña","799",51
-"KOVE","KOVE 800 X PRO","Bizkaia","País Vasco","799",5
-"KOVE","KOVE 800 X PRO","Burgos","Castilla y León","799",7
-"KOVE","KOVE 800 X PRO","Cádiz","Andalucía","799",9
-"KOVE","KOVE 800 X PRO","Cantabria","Cantabria","799",4
-"KOVE","KOVE 800 X PRO","Castellón/Castelló","Comunidad Valenciana","799",2
-"KOVE","KOVE 800 X PRO","Ceuta","Ceuta","799",2
-"KOVE","KOVE 800 X PRO","Ciudad Real","Castilla-La Mancha","799",1
-"KOVE","KOVE 800 X PRO","Córdoba","Andalucía","799",5
-"KOVE","KOVE 800 X PRO","Coruña (A)","Galicia","799",1
+"KOVE","KOVE 800 X PRO","Álava/Araba","País Vasco","799",4
+"KOVE","KOVE 800 X PRO","Albacete","Castilla-La Mancha","799",7
+"KOVE","KOVE 800 X PRO","Alicante/Alacant","Comunidad Valenciana","799",49
+"KOVE","KOVE 800 X PRO","Almería","Andalucía","799",23
+"KOVE","KOVE 800 X PRO","Asturias","Principado de Asturias","799",26
+"KOVE","KOVE 800 X PRO","Ávila","Castilla y León","799",3
+"KOVE","KOVE 800 X PRO","Badajoz","Extremadura","799",7
+"KOVE","KOVE 800 X PRO","Barcelona","Cataluña","799",259
+"KOVE","KOVE 800 X PRO","Bizkaia","País Vasco","799",24
+"KOVE","KOVE 800 X PRO","Burgos","Castilla y León","799",22
+"KOVE","KOVE 800 X PRO","Cáceres","Extremadura","799",2
+"KOVE","KOVE 800 X PRO","Cádiz","Andalucía","799",42
+"KOVE","KOVE 800 X PRO","Cantabria","Cantabria","799",20
+"KOVE","KOVE 800 X PRO","Castellón/Castelló","Comunidad Valenciana","799",13
+"KOVE","KOVE 800 X PRO","Ceuta","Ceuta","799",6
+"KOVE","KOVE 800 X PRO","Ciudad Real","Castilla-La Mancha","799",8
+"KOVE","KOVE 800 X PRO","Córdoba","Andalucía","799",20
+"KOVE","KOVE 800 X PRO","Coruña (A)","Galicia","799",13
 "KOVE","KOVE 800 X PRO","Cuenca","Castilla-La Mancha","799",1
-"KOVE","KOVE 800 X PRO","Gipuzkoa","País Vasco","799",7
-"KOVE","KOVE 800 X PRO","Girona","Cataluña","799",2
-"KOVE","KOVE 800 X PRO","Granada","Andalucía","799",15
-"KOVE","KOVE 800 X PRO","Guadalajara","Castilla-La Mancha","799",6
-"KOVE","KOVE 800 X PRO","Huelva","Andalucía","799",5
-"KOVE","KOVE 800 X PRO","Illes Balears","Illes Balears","799",3
-"KOVE","KOVE 800 X PRO","Jaén","Andalucía","799",3
-"KOVE","KOVE 800 X PRO","León","Castilla y León","799",1
-"KOVE","KOVE 800 X PRO","Lleida","Cataluña","799",6
-"KOVE","KOVE 800 X PRO","Madrid","Comunidad de Madrid","799",30
-"KOVE","KOVE 800 X PRO","Málaga","Andalucía","799",20
+"KOVE","KOVE 800 X PRO","Gipuzkoa","País Vasco","799",38
+"KOVE","KOVE 800 X PRO","Girona","Cataluña","799",47
+"KOVE","KOVE 800 X PRO","Granada","Andalucía","799",65
+"KOVE","KOVE 800 X PRO","Guadalajara","Castilla-La Mancha","799",11
+"KOVE","KOVE 800 X PRO","Huelva","Andalucía","799",18
+"KOVE","KOVE 800 X PRO","Huesca","Aragón","799",11
+"KOVE","KOVE 800 X PRO","Illes Balears","Illes Balears","799",43
+"KOVE","KOVE 800 X PRO","Jaén","Andalucía","799",15
+"KOVE","KOVE 800 X PRO","León","Castilla y León","799",9
+"KOVE","KOVE 800 X PRO","Lleida","Cataluña","799",21
+"KOVE","KOVE 800 X PRO","Lugo","Galicia","799",4
+"KOVE","KOVE 800 X PRO","Madrid","Comunidad de Madrid","799",128
+"KOVE","KOVE 800 X PRO","Málaga","Andalucía","799",63
 "KOVE","KOVE 800 X PRO","Melilla","Melilla","799",1
-"KOVE","KOVE 800 X PRO","Murcia","Región de Murcia","799",5
-"KOVE","KOVE 800 X PRO","Navarra","Comunidad Foral de Navarra","799",3
-"KOVE","KOVE 800 X PRO","Ourense","Galicia","799",1
-"KOVE","KOVE 800 X PRO","Palmas (Las)","Canarias","799",4
-"KOVE","KOVE 800 X PRO","Pontevedra","Galicia","799",3
-"KOVE","KOVE 800 X PRO","Santa Cruz de Tenerife","Canarias","799",7
-"KOVE","KOVE 800 X PRO","Segovia","Castilla y León","799",1
-"KOVE","KOVE 800 X PRO","Sevilla","Andalucía","799",13
-"KOVE","KOVE 800 X PRO","Soria","Castilla y León","799",2
-"KOVE","KOVE 800 X PRO","Tarragona","Cataluña","799",3
-"KOVE","KOVE 800 X PRO","Toledo","Castilla-La Mancha","799",2
-"KOVE","KOVE 800 X PRO","Valencia/València","Comunidad Valenciana","799",5
-"KOVE","KOVE 800 X PRO","Valladolid","Castilla y León","799",1
-"KOVE","KOVE 800 X PRO","Zaragoza","Aragón","799",8
-"KOVE","KOVE 800 X PRO 2026","Álava/Araba","País Vasco","799",3
-"KOVE","KOVE 800 X PRO 2026","Albacete","Castilla-La Mancha","799",5
-"KOVE","KOVE 800 X PRO 2026","Alicante/Alacant","Comunidad Valenciana","799",41
-"KOVE","KOVE 800 X PRO 2026","Almería","Andalucía","799",13
-"KOVE","KOVE 800 X PRO 2026","Asturias","Principado de Asturias","799",23
-"KOVE","KOVE 800 X PRO 2026","Ávila","Castilla y León","799",2
-"KOVE","KOVE 800 X PRO 2026","Badajoz","Extremadura","799",5
-"KOVE","KOVE 800 X PRO 2026","Barcelona","Cataluña","799",208
-"KOVE","KOVE 800 X PRO 2026","Bizkaia","País Vasco","799",19
-"KOVE","KOVE 800 X PRO 2026","Burgos","Castilla y León","799",15
-"KOVE","KOVE 800 X PRO 2026","Cáceres","Extremadura","799",2
-"KOVE","KOVE 800 X PRO 2026","Cádiz","Andalucía","799",33
-"KOVE","KOVE 800 X PRO 2026","Cantabria","Cantabria","799",16
-"KOVE","KOVE 800 X PRO 2026","Castellón/Castelló","Comunidad Valenciana","799",11
-"KOVE","KOVE 800 X PRO 2026","Ceuta","Ceuta","799",4
-"KOVE","KOVE 800 X PRO 2026","Ciudad Real","Castilla-La Mancha","799",7
-"KOVE","KOVE 800 X PRO 2026","Córdoba","Andalucía","799",15
-"KOVE","KOVE 800 X PRO 2026","Coruña (A)","Galicia","799",12
-"KOVE","KOVE 800 X PRO 2026","Gipuzkoa","País Vasco","799",31
-"KOVE","KOVE 800 X PRO 2026","Girona","Cataluña","799",45
-"KOVE","KOVE 800 X PRO 2026","Granada","Andalucía","799",50
-"KOVE","KOVE 800 X PRO 2026","Guadalajara","Castilla-La Mancha","799",5
-"KOVE","KOVE 800 X PRO 2026","Huelva","Andalucía","799",13
-"KOVE","KOVE 800 X PRO 2026","Huesca","Aragón","799",11
-"KOVE","KOVE 800 X PRO 2026","Illes Balears","Illes Balears","799",40
-"KOVE","KOVE 800 X PRO 2026","Jaén","Andalucía","799",12
-"KOVE","KOVE 800 X PRO 2026","León","Castilla y León","799",8
-"KOVE","KOVE 800 X PRO 2026","Lleida","Cataluña","799",15
-"KOVE","KOVE 800 X PRO 2026","Lugo","Galicia","799",4
-"KOVE","KOVE 800 X PRO 2026","Madrid","Comunidad de Madrid","799",98
-"KOVE","KOVE 800 X PRO 2026","Málaga","Andalucía","799",43
-"KOVE","KOVE 800 X PRO 2026","Murcia","Región de Murcia","799",19
-"KOVE","KOVE 800 X PRO 2026","Navarra","Comunidad Foral de Navarra","799",20
-"KOVE","KOVE 800 X PRO 2026","Ourense","Galicia","799",3
-"KOVE","KOVE 800 X PRO 2026","Palencia","Castilla y León","799",2
-"KOVE","KOVE 800 X PRO 2026","Palmas (Las)","Canarias","799",8
-"KOVE","KOVE 800 X PRO 2026","Pontevedra","Galicia","799",11
-"KOVE","KOVE 800 X PRO 2026","Rioja (La)","La Rioja","799",9
-"KOVE","KOVE 800 X PRO 2026","Santa Cruz de Tenerife","Canarias","799",10
-"KOVE","KOVE 800 X PRO 2026","Segovia","Castilla y León","799",1
-"KOVE","KOVE 800 X PRO 2026","Sevilla","Andalucía","799",29
-"KOVE","KOVE 800 X PRO 2026","Soria","Castilla y León","799",3
-"KOVE","KOVE 800 X PRO 2026","Tarragona","Cataluña","799",26
-"KOVE","KOVE 800 X PRO 2026","Teruel","Aragón","799",4
-"KOVE","KOVE 800 X PRO 2026","Toledo","Castilla-La Mancha","799",9
-"KOVE","KOVE 800 X PRO 2026","Valencia/València","Comunidad Valenciana","799",44
-"KOVE","KOVE 800 X PRO 2026","Valladolid","Castilla y León","799",10
-"KOVE","KOVE 800 X PRO 2026","Zamora","Castilla y León","799",5
-"KOVE","KOVE 800 X PRO 2026","Zaragoza","Aragón","799",15
+"KOVE","KOVE 800 X PRO","Murcia","Región de Murcia","799",24
+"KOVE","KOVE 800 X PRO","Navarra","Comunidad Foral de Navarra","799",23
+"KOVE","KOVE 800 X PRO","Ourense","Galicia","799",4
+"KOVE","KOVE 800 X PRO","Palencia","Castilla y León","799",2
+"KOVE","KOVE 800 X PRO","Palmas (Las)","Canarias","799",12
+"KOVE","KOVE 800 X PRO","Pontevedra","Galicia","799",14
+"KOVE","KOVE 800 X PRO","Rioja (La)","La Rioja","799",9
+"KOVE","KOVE 800 X PRO","Santa Cruz de Tenerife","Canarias","799",17
+"KOVE","KOVE 800 X PRO","Segovia","Castilla y León","799",2
+"KOVE","KOVE 800 X PRO","Sevilla","Andalucía","799",42
+"KOVE","KOVE 800 X PRO","Soria","Castilla y León","799",5
+"KOVE","KOVE 800 X PRO","Tarragona","Cataluña","799",29
+"KOVE","KOVE 800 X PRO","Teruel","Aragón","799",4
+"KOVE","KOVE 800 X PRO","Toledo","Castilla-La Mancha","799",11
+"KOVE","KOVE 800 X PRO","Valencia/València","Comunidad Valenciana","799",49
+"KOVE","KOVE 800 X PRO","Valladolid","Castilla y León","799",11
+"KOVE","KOVE 800 X PRO","Zamora","Castilla y León","799",5
+"KOVE","KOVE 800 X PRO","Zaragoza","Aragón","799",23
 "KOVE","KOVE 800 X RALLY","Álava/Araba","País Vasco","799",2
 "KOVE","KOVE 800 X RALLY","Albacete","Castilla-La Mancha","799",1
 "KOVE","KOVE 800 X RALLY","Alicante/Alacant","Comunidad Valenciana","799",13
@@ -8540,7 +8483,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "KOVE","KOVE 800 X RALLY","Illes Balears","Illes Balears","799",3
 "KOVE","KOVE 800 X RALLY","Jaén","Andalucía","799",5
 "KOVE","KOVE 800 X RALLY","Lleida","Cataluña","799",7
-"KOVE","KOVE 800 X RALLY","Madrid","Comunidad de Madrid","799",31
+"KOVE","KOVE 800 X RALLY","Madrid","Comunidad de Madrid","799",32
 "KOVE","KOVE 800 X RALLY","Málaga","Andalucía","799",12
 "KOVE","KOVE 800 X RALLY","Melilla","Melilla","799",1
 "KOVE","KOVE 800 X RALLY","Murcia","Región de Murcia","799",4

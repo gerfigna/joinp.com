@@ -2049,12 +2049,10 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "KEEWAY","XDV 125 EVO PRO","Valladolid","Castilla y León","125",1
 "KEEWAY","ZAHARA 125","Madrid","Comunidad de Madrid","125",1
 "KOVE","450 RALLY","Alicante/Alacant","Comunidad Valenciana","449",1
-"KOVE","450 RALLY","Barcelona","Cataluña","449",3
+"KOVE","450 RALLY","Barcelona","Cataluña","449",4
 "KOVE","450 RALLY","Bizkaia","País Vasco","449",1
 "KOVE","450 RALLY","Ciudad Real","Castilla-La Mancha","449",1
 "KOVE","450 RALLY","Lleida","Cataluña","449",1
-"KOVE","450 RALLY E5+","Barcelona","Cataluña","449",1
-"KOVE","800RALLY","Madrid","Comunidad de Madrid","799",1
 "KOVE","KOVE 800 X GT","Barcelona","Cataluña","799",9
 "KOVE","KOVE 800 X PRO","Alicante/Alacant","Comunidad Valenciana","799",5
 "KOVE","KOVE 800 X PRO","Almería","Andalucía","799",6
@@ -2101,7 +2099,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "KOVE","KOVE 800 X RALLY","Granada","Andalucía","799",5
 "KOVE","KOVE 800 X RALLY","Jaén","Andalucía","799",1
 "KOVE","KOVE 800 X RALLY","Lleida","Cataluña","799",1
-"KOVE","KOVE 800 X RALLY","Madrid","Comunidad de Madrid","799",4
+"KOVE","KOVE 800 X RALLY","Madrid","Comunidad de Madrid","799",5
 "KOVE","KOVE 800 X RALLY","Málaga","Andalucía","799",1
 "KOVE","KOVE 800 X RALLY","Murcia","Región de Murcia","799",2
 "KOVE","KOVE 800 X RALLY","Santa Cruz de Tenerife","Canarias","799",1

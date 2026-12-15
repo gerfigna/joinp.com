@@ -2886,10 +2886,10 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "KEEWAY","XDV 125 EVO PRO","Santa Cruz de Tenerife","Canarias","125",1
 "KEEWAY","XDV 125 EVO PRO","Tarragona","Cataluña","125",1
 "KEEWAY","ZAHARA 125","Madrid","Comunidad de Madrid","125",1
-"KOVE","450 RALLY 2026","Castellón/Castelló","Comunidad Valenciana","449",1
-"KOVE","450 RALLY 2026","Madrid","Comunidad de Madrid","449",1
-"KOVE","450 RALLY 2026","Málaga","Andalucía","449",2
-"KOVE","450 RALLY 2026","Toledo","Castilla-La Mancha","449",1
+"KOVE","450 RALLY","Castellón/Castelló","Comunidad Valenciana","449",1
+"KOVE","450 RALLY","Madrid","Comunidad de Madrid","449",1
+"KOVE","450 RALLY","Málaga","Andalucía","449",2
+"KOVE","450 RALLY","Toledo","Castilla-La Mancha","449",1
 "KOVE","KOVE 350 RR","Murcia","Región de Murcia","344",1
 "KOVE","KOVE 800 X GT","Alicante/Alacant","Comunidad Valenciana","799",4
 "KOVE","KOVE 800 X GT","Almería","Andalucía","799",1
@@ -2919,18 +2919,18 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "KOVE","KOVE 800 X GT","Valladolid","Castilla y León","799",1
 "KOVE","KOVE 800 X GT","Zamora","Castilla y León","799",1
 "KOVE","KOVE 800 X GT","Zaragoza","Aragón","799",1
+"KOVE","KOVE 800 X PRO","Almería","Andalucía","799",3
+"KOVE","KOVE 800 X PRO","Asturias","Principado de Asturias","799",1
+"KOVE","KOVE 800 X PRO","Castellón/Castelló","Comunidad Valenciana","799",1
 "KOVE","KOVE 800 X PRO","Gipuzkoa","País Vasco","799",1
 "KOVE","KOVE 800 X PRO","Granada","Andalucía","799",1
 "KOVE","KOVE 800 X PRO","Guadalajara","Castilla-La Mancha","799",1
+"KOVE","KOVE 800 X PRO","Madrid","Comunidad de Madrid","799",6
+"KOVE","KOVE 800 X PRO","Málaga","Andalucía","799",1
 "KOVE","KOVE 800 X PRO","Palmas (Las)","Canarias","799",2
+"KOVE","KOVE 800 X PRO","Santa Cruz de Tenerife","Canarias","799",3
 "KOVE","KOVE 800 X PRO","Sevilla","Andalucía","799",1
-"KOVE","KOVE 800 X PRO 2026","Almería","Andalucía","799",3
-"KOVE","KOVE 800 X PRO 2026","Asturias","Principado de Asturias","799",1
-"KOVE","KOVE 800 X PRO 2026","Castellón/Castelló","Comunidad Valenciana","799",1
-"KOVE","KOVE 800 X PRO 2026","Madrid","Comunidad de Madrid","799",6
-"KOVE","KOVE 800 X PRO 2026","Málaga","Andalucía","799",1
-"KOVE","KOVE 800 X PRO 2026","Santa Cruz de Tenerife","Canarias","799",3
-"KOVE","KOVE 800 X PRO 2026","Valencia/València","Comunidad Valenciana","799",2
+"KOVE","KOVE 800 X PRO","Valencia/València","Comunidad Valenciana","799",2
 "KOVE","KOVE 800 X RALLY","Alicante/Alacant","Comunidad Valenciana","799",1
 "KOVE","KOVE 800 X RALLY","Asturias","Principado de Asturias","799",1
 "KOVE","KOVE 800 X RALLY","Barcelona","Cataluña","799",6

@@ -2175,13 +2175,12 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "KEEWAY","XDV 125 EVO PRO","Palmas (Las)","Canarias","125",8
 "KEEWAY","XDV 125 EVO PRO","Sevilla","Andalucía","125",1
 "KEEWAY","XDV 125 EVO PRO","Valencia/València","Comunidad Valenciana","125",3
-"KOVE","450 RALLY 2026","Barcelona","Cataluña","449",1
-"KOVE","450 RALLY E5+","Badajoz","Extremadura","449",1
-"KOVE","450 RALLY E5+","Barcelona","Cataluña","449",1
-"KOVE","450 RALLY E5+","Bizkaia","País Vasco","449",1
-"KOVE","450 RALLY E5+","Burgos","Castilla y León","449",1
-"KOVE","450 RALLY E5+","Cádiz","Andalucía","449",1
-"KOVE","450 RALLY E5+","Madrid","Comunidad de Madrid","449",1
+"KOVE","450 RALLY","Badajoz","Extremadura","449",1
+"KOVE","450 RALLY","Barcelona","Cataluña","449",2
+"KOVE","450 RALLY","Bizkaia","País Vasco","449",1
+"KOVE","450 RALLY","Burgos","Castilla y León","449",1
+"KOVE","450 RALLY","Cádiz","Andalucía","449",1
+"KOVE","450 RALLY","Madrid","Comunidad de Madrid","449",1
 "KOVE","KOVE 800 X GT","Barcelona","Cataluña","799",6
 "KOVE","KOVE 800 X PRO","Álava/Araba","País Vasco","799",1
 "KOVE","KOVE 800 X PRO","Albacete","Castilla-La Mancha","799",2

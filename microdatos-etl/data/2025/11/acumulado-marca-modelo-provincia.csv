@@ -2180,7 +2180,7 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "KOVE","450 RALLY","Bizkaia","País Vasco","449",1
 "KOVE","450 RALLY","Castellón/Castelló","Comunidad Valenciana","449",1
 "KOVE","450 RALLY","Ciudad Real","Castilla-La Mancha","449",1
-"KOVE","450 RALLY","Girona","Cataluña","449",1
+"KOVE","450 RALLY","Girona","Cataluña","449",2
 "KOVE","450 RALLY","Granada","Andalucía","449",3
 "KOVE","450 RALLY","Lleida","Cataluña","449",1
 "KOVE","450 RALLY","Madrid","Comunidad de Madrid","449",3
@@ -2189,7 +2189,6 @@ MARCA_ITV,MODELO_ITV,PROVINCIA_VEH,COMUNIDAD_AUTONOMA,CILINDRADA_ITV,COUNT
 "KOVE","450 RALLY","Rioja (La)","La Rioja","449",1
 "KOVE","450 RALLY","Segovia","Castilla y León","449",1
 "KOVE","450 RALLY","Tarragona","Cataluña","449",1
-"KOVE","450 RALLY E5+","Girona","Cataluña","449",1
 "KOVE","KOVE 800 X PRO","Alicante/Alacant","Comunidad Valenciana","799",1
 "KOVE","KOVE 800 X PRO","Almería","Andalucía","799",4
 "KOVE","KOVE 800 X PRO","Asturias","Principado de Asturias","799",1

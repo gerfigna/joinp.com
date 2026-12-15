@@ -79,6 +79,14 @@ const BRAND_EXACT = {
         'DL1050': 'V-Strom 1050',
         'AN400': 'BURGMAN 400'
     },
+    // Model-year / homologation suffixes of the same bike. 800X GT is a
+    // different model (road-oriented, 19" front wheel) and stays separate.
+    KOVE: {
+        'KOVE 800 X PRO 2026': 'KOVE 800 X PRO',
+        '800RALLY': 'KOVE 800 X RALLY',
+        '450 RALLY 2026': '450 RALLY',
+        '450 RALLY E5+': '450 RALLY',
+    },
 };
 
 // Same brand/model name reused across very different displacements (DGT often
