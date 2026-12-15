@@ -1,0 +1,40 @@
+fila,nombre,detalle,uds
+anio,2026,,559
+anio,2025,,462
+anio,2023,,346
+anio,2024,,267
+modelo_2026,BMW R 1300 RT,,243
+modelo_2026,Honda FORZA 350,,67
+modelo_2026,Honda NC 750 X,,46
+modelo_2026,Yamaha XMAX 300,,45
+modelo_2026,BMW C 400 GT,,23
+modelo_2026,BMW F 800 GS,,17
+municipio_2026,Madrid,,210
+municipio_2026,Barcelona,,89
+municipio_2026,Palma,,61
+municipio_2026,Murcia,,26
+municipio_2026,Brunete,,20
+municipio_2026,Santa Cruz de Tenerife,,15
+oficial,2026,todas,574
+oficial,2025,todas,472
+oficial,2023,todas,351
+oficial,2025,bmw,338
+oficial,2026,bmw,286
+oficial,2024,todas,280
+oficial,2023,bmw,160
+oficial,2024,bmw,91
+oficial_bmw_2026,BMW R 1300 RT,,243
+oficial_bmw_2026,BMW C 400 GT,,23
+oficial_bmw_2026,BMW F 800 GS,,17
+oficial_bmw_2026,BMW C 400 X,,3
+rt_municipio,Madrid,"2025-11: 310, 2025-12: 28, 2026-10: 90, 2026-11: 110",538
+rt_municipio,Barcelona,2026-05: 20,20
+rt_municipio,Brunete,2026-05: 20,20
+rt_municipio,Pamplona/Iruña,2025-12: 7,7
+rt_municipio,Arrecife,2026-06: 3,3
+rt_total,2026,todas,959
+rt_total,2025,año completo,914
+rt_total,2025,todas,783
+rt_total,2025,año completo policia,345
+rt_total,2025,policia,310
+rt_total,2026,policia,243
