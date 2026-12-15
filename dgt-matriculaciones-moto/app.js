@@ -666,43 +666,121 @@
       }));
     }
 
+    const MONTH_ABBR = ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+
+    // Absolute mode uses a linear x axis so the current year can show the real
+    // year-to-date point at its position within the year (e.g. end of November
+    // ≈ prevYear + 11/12) and a dotted segment to the year-end projection.
     function buildBrandsChartData(topBrands, mode) {
       const currentYear = new Date().getFullYear();
-      const lastIdx = evolutionData.length - 1;
+      const hasCurrent = evolutionData.some(d => d.year === currentYear);
+      const showYtd = mode === 'absolute' && hasCurrent && lastCompleteMonth > 0 && lastCompleteMonth < 12;
       const color = i => BRAND_COLORS[i % BRAND_COLORS.length];
-      return topBrands.map((brand, i) => ({
-        label: brand,
-        borderColor: color(i),
-        backgroundColor: color(i),
-        fill: false,
-        tension: 0.3,
-        pointRadius: evolutionData.map((_, j) =>
-          mode === 'absolute' && j === lastIdx ? 5 : 3
-        ),
-        pointBackgroundColor: evolutionData.map((_, j) =>
-          mode === 'absolute' && j === lastIdx ? 'transparent' : color(i)
-        ),
-        ...(mode === 'absolute' ? {
-          segment: {
-            borderDash: ctx => ctx.p0DataIndex === lastIdx - 1 ? [6, 4] : undefined
-          }
-        } : {}),
-        ...(i >= 15 ? { hidden: true } : {}),
-        data: evolutionData.map(({ year, brands }) => {
-          if (mode === 'absolute' && year === currentYear) return projectBrand(brand);
+      return topBrands.map((brand, i) => {
+        const data = [];
+        evolutionData.forEach(({ year, brands }) => {
           const row = brands.find(r => r.MARCA_ITV === brand);
           const val = row ? row.COUNT : 0;
           if (mode === 'percent') {
             const total = brands.reduce((s, r) => s + r.COUNT, 0);
-            return total ? Math.round(val / total * 1000) / 10 : 0;
+            data.push({ x: year, y: total ? Math.round(val / total * 1000) / 10 : 0 });
+            return;
           }
-          return val;
-        })
-      }));
+          if (year === currentYear && hasCurrent && lastCompleteMonth < 12) {
+            if (showYtd) data.push({ x: year - 1 + lastCompleteMonth / 12, y: val, kind: 'ytd' });
+            data.push({ x: year, y: projectBrand(brand), kind: 'proj' });
+            return;
+          }
+          data.push({ x: year, y: val });
+        });
+        const lastIdx = data.length - 1;
+        const projected = data[lastIdx]?.kind === 'proj';
+        return {
+          label: brand,
+          borderColor: color(i),
+          backgroundColor: color(i),
+          fill: false,
+          tension: 0.3,
+          pointRadius: data.map(d => d.kind === 'proj' ? 5 : d.kind === 'ytd' ? 4 : 3),
+          pointBackgroundColor: data.map(d => d.kind === 'proj' ? 'transparent' : color(i)),
+          ...(projected ? {
+            segment: {
+              borderDash: ctx => ctx.p1DataIndex === lastIdx ? [6, 4] : undefined
+            }
+          } : {}),
+          ...(i >= 15 ? { hidden: true } : {}),
+          data
+        };
+      });
     }
 
-    function brandYears() {
-      return evolutionData.map(d => d.year);
+    function brandTooltip(mode) {
+      const fmtYear = raw => {
+        if (raw.kind === 'ytd') return `${Math.ceil(raw.x)} (ene–${MONTH_ABBR[lastCompleteMonth - 1]}, real)`;
+        if (raw.kind === 'proj') return `${raw.x} (estimado año completo)`;
+        return String(raw.x);
+      };
+      return {
+        callbacks: {
+          title: items => items.length ? fmtYear(items[0].raw) : '',
+          label: ctx => {
+            const y = ctx.parsed.y;
+            const val = y !== null && y !== undefined
+              ? (mode === 'percent' ? `${y.toLocaleString('es')} %` : y.toLocaleString('es'))
+              : '—';
+            return ctx.raw.kind === 'proj'
+              ? `${ctx.dataset.label}: ~${val} (proyección)`
+              : `${ctx.dataset.label}: ${val}`;
+          }
+        }
+      };
+    }
+
+    function renderBrandChart(mode, topBrands) {
+      if (brandChart) brandChart.destroy();
+      const years = evolutionData.map(d => d.year);
+      brandChart = new Chart(document.getElementById('brandChart'), {
+        type: 'line',
+        data: { datasets: buildBrandsChartData(topBrands, mode) },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: {
+              position: 'bottom',
+              labels: {
+                color: '#94a3b8',
+                font: { size: 11 },
+                boxWidth: 12,
+                padding: 10,
+              }
+            },
+            tooltip: brandTooltip(mode)
+          },
+          scales: {
+            x: {
+              type: 'linear',
+              min: Math.min(...years),
+              max: Math.max(...years),
+              ticks: {
+                color: '#94a3b8',
+                stepSize: 1,
+                callback: v => Number.isInteger(v) ? String(v) : ''
+              },
+              grid: { color: '#1e293b' }
+            },
+            y: {
+              ticks: { color: '#94a3b8' },
+              grid: { color: '#1e293b' },
+              title: {
+                display: true,
+                text: mode === 'percent' ? '%' : 'Matrículas',
+                color: '#94a3b8'
+              }
+            }
+          }
+        }
+      });
     }
 
     function renderEvolutionCharts() {
@@ -711,7 +789,6 @@
       const brandMode = document.querySelector('input[name="brand-mode"]:checked').value;
 
       if (powerChart) powerChart.destroy();
-      if (brandChart) brandChart.destroy();
 
       const topBrands = getTopBrands(30);
 
@@ -748,61 +825,13 @@
         }
       });
 
-      const lineOptions = (mode) => ({
-        responsive: true,
-        maintainAspectRatio: false,
-        plugins: {
-          legend: {
-            position: 'bottom',
-            labels: {
-              color: '#94a3b8',
-              font: { size: 11 },
-              boxWidth: 12,
-              padding: 10,
-            }
-          },
-          ...(mode === 'absolute' ? {
-            tooltip: {
-              callbacks: {
-                label: ctx => {
-                  const isProjected = ctx.dataIndex === ctx.chart.data.labels.length - 1;
-                  const val = ctx.parsed.y !== null && ctx.parsed.y !== undefined ? ctx.parsed.y.toLocaleString('es') : '—';
-                  return isProjected
-                    ? `${ctx.dataset.label}: ~${val} (proyección)`
-                    : `${ctx.dataset.label}: ${val}`;
-                }
-              }
-            }
-          } : {})
-        },
-        scales: {
-          x: {
-            ticks: { color: '#94a3b8' },
-            grid: { color: '#1e293b' }
-          },
-          y: {
-            ticks: { color: '#94a3b8' },
-            grid: { color: '#1e293b' },
-            title: {
-              display: true,
-              text: mode === 'percent' ? '%' : 'Matrículas',
-              color: '#94a3b8'
-            }
-          }
-        }
-      });
-
       powerChart = new Chart(document.getElementById('powerChart'), {
         type: 'bar',
         data: { labels: years, datasets: buildPowerChartData(powerMode) },
         options: stackedOptions(powerMode)
       });
 
-      brandChart = new Chart(document.getElementById('brandChart'), {
-        type: 'line',
-        data: { labels: brandYears(brandMode), datasets: buildBrandsChartData(topBrands, brandMode) },
-        options: lineOptions(brandMode)
-      });
+      renderBrandChart(brandMode, topBrands);
     }
 
     // Mode toggle listeners
@@ -819,23 +848,8 @@
     document.querySelectorAll('input[name="brand-mode"]').forEach(r => {
       r.addEventListener('change', () => {
         if (!evolutionData) return;
-        const topBrands = getTopBrands(30);
         const mode = document.querySelector('input[name="brand-mode"]:checked').value;
-        brandChart.data.labels = brandYears(mode);
-        brandChart.data.datasets = buildBrandsChartData(topBrands, mode);
-        brandChart.options.scales.y.title.text = mode === 'percent' ? '%' : 'Matrículas';
-        brandChart.options.plugins.tooltip = mode === 'absolute' ? {
-          callbacks: {
-            label: ctx => {
-              const isProjected = ctx.dataIndex === ctx.chart.data.labels.length - 1;
-              const val = ctx.parsed.y !== null && ctx.parsed.y !== undefined ? ctx.parsed.y.toLocaleString('es') : '—';
-              return isProjected
-                ? `${ctx.dataset.label}: ~${val} (proyección)`
-                : `${ctx.dataset.label}: ${val}`;
-            }
-          }
-        } : {};
-        brandChart.update();
+        renderBrandChart(mode, getTopBrands(30));
       });
     });
 
