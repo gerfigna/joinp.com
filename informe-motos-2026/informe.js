@@ -151,8 +151,8 @@
     var etiquetasFin = g.series.map(function (s) { return s.nombre + "  " + fmt(s.valores[ultimo]); });
     var anchoFin = Math.max.apply(null, etiquetasFin.map(function (t) { return anchoTexto(svg, t, "valor"); })) + 14;
     var conEtiquetas = W >= 560;
-    var der = conEtiquetas ? anchoFin : 12;
-    var arr = 10, abj = 28;
+    var der = conEtiquetas ? anchoFin + 6 : 16;
+    var arr = 12, abj = 30;
     var x0 = izq, x1 = W - der, y0 = arr, y1 = H - abj;
     function X(i) { return x0 + (x1 - x0) * (g.x.length === 1 ? 0.5 : i / ultimo); }
     function Y(v) { return y1 - (y1 - y0) * (v - min) / (max - min); }
@@ -186,18 +186,20 @@
     var fin = g.series.map(function (s, k) { return { s: s, y: Y(s.valores[ultimo]), k: k }; })
       .sort(function (a, b) { return a.y - b.y; });
     fin.forEach(function (f, j) {
+      el("circle", { "class": "punto-halo " + f.s.clase, cx: X(ultimo), cy: f.y, r: 8.5 }, svg);
       el("circle", { "class": "punto " + f.s.clase, cx: X(ultimo), cy: f.y, r: 4.5 }, svg);
       if (!conEtiquetas) return;
       var choca = (j > 0 && f.y - fin[j - 1].y < 16) || (j < fin.length - 1 && fin[j + 1].y - f.y < 16);
       if (choca && j > 0) return;
-      var t = texto(svg, X(ultimo) + 10, f.y + 4, "", {});
+      var t = texto(svg, X(ultimo) + 11, f.y + 4, "", {});
       var a = el("tspan", { "class": "valor" }, t); a.textContent = fmt(f.s.valores[ultimo]);
       var b = el("tspan", { dx: 6 }, t); b.textContent = f.s.nombre;
     });
 
     // hover: crosshair snapped to the nearest x, one tooltip with every series
     var cruz = el("line", { "class": "cruz", y1: y0, y2: y1, visibility: "hidden" }, svg);
-    var marcas = g.series.map(function (s) { return el("circle", { "class": "punto " + s.clase, r: 4.5, visibility: "hidden" }, svg); });
+    var halos = g.series.map(function (s) { return el("circle", { "class": "punto-halo " + s.clase, r: 9, visibility: "hidden" }, svg); });
+    var marcas = g.series.map(function (s) { return el("circle", { "class": "punto " + s.clase, r: 5, visibility: "hidden" }, svg); });
     var capa = el("rect", { x: x0 - 6, y: 0, width: x1 - x0 + 12, height: H, fill: "transparent" }, svg);
     function mover(ev) {
       var r = svg.getBoundingClientRect();
@@ -207,7 +209,12 @@
       var filas = [g.x_titulo ? g.x_titulo + ": " + g.x[i] : g.x[i]];
       g.series.forEach(function (s, k) {
         var v = s.valores[i];
-        if (v === null) { marcas[k].setAttribute("visibility", "hidden"); return; }
+        if (v === null) {
+          halos[k].setAttribute("visibility", "hidden");
+          marcas[k].setAttribute("visibility", "hidden");
+          return;
+        }
+        halos[k].setAttribute("cx", X(i)); halos[k].setAttribute("cy", Y(v)); halos[k].setAttribute("visibility", "visible");
         marcas[k].setAttribute("cx", X(i)); marcas[k].setAttribute("cy", Y(v)); marcas[k].setAttribute("visibility", "visible");
         filas.push({ clase: s.clase, valor: fmt(v), nombre: s.nombre + (s.antes ? " (" + fmt(s.antes[i]) + " en " + g.antes + ")" : "") });
       });
@@ -217,6 +224,7 @@
     capa.addEventListener("pointerdown", mover);
     capa.addEventListener("pointerleave", function () {
       cruz.setAttribute("visibility", "hidden");
+      halos.forEach(function (h) { h.setAttribute("visibility", "hidden"); });
       marcas.forEach(function (m) { m.setAttribute("visibility", "hidden"); });
       ocultarTip();
     });
@@ -237,9 +245,9 @@
     var svg = el("svg", { viewBox: "0 0 10 10" }, cont);
     var encima = W < 480;
     var izq = encima ? 0 : Math.max.apply(null, g.filas.map(function (f) { return anchoTexto(svg, f.etiqueta, "etiqueta-fila"); })) + 12;
-    var finTexto = Math.max.apply(null, g.filas.map(function (f) { return anchoTexto(svg, fmt(f.valor), "valor") + (f.nota ? anchoTexto(svg, f.nota) + 8 : 0); })) + 10;
+    var finTexto = Math.max.apply(null, g.filas.map(function (f) { return anchoTexto(svg, fmt(f.valor), "valor") + (f.nota ? anchoTexto(svg, f.nota) + 10 : 0); })) + 16;
     var alto = encima ? 44 : 30, grosor = encima ? 14 : 16;
-    var H = g.filas.length * alto + 4;
+    var H = g.filas.length * alto + 8;
     svg.setAttribute("viewBox", "0 0 " + W + " " + H);
     var max = Math.max.apply(null, g.filas.map(function (f) { return f.valor; }));
     var x1 = W - finTexto;
@@ -269,7 +277,7 @@
     var min = ticks[0], max = ticks[ticks.length - 1];
     var ejeFmt = EJE[g.formato];
     var izq = Math.max.apply(null, ticks.map(function (t) { return anchoTexto(svg, ejeFmt(t)); })) + 10;
-    var x0 = izq, x1 = W - 4, y0 = 18, y1 = H - 26;
+    var x0 = izq, x1 = W - 10, y0 = 20, y1 = H - 28;
     function Y(v) { return y1 - (y1 - y0) * (v - min) / (max - min); }
     ticks.forEach(function (t) {
       el("line", { "class": t === 0 ? "base" : "rejilla", x1: x0, x2: x1, y1: Y(t), y2: Y(t) }, svg);
@@ -304,11 +312,11 @@
     var izq = encima ? 0 : Math.max.apply(null, g.grupos.map(function (x) { return anchoTexto(svg, x.etiqueta, "etiqueta-fila"); })) + 12;
     var grosor = 14, gap = 2, n = g.grupos[0].valores.length;
     var alto = n * (grosor + gap) + (encima ? 34 : 18);
-    var H = g.grupos.length * alto;
+    var H = g.grupos.length * alto + 6;
     svg.setAttribute("viewBox", "0 0 " + W + " " + H);
     var max = 0;
     g.grupos.forEach(function (x) { x.valores.forEach(function (v) { max = Math.max(max, v.valor); }); });
-    var x1 = W - anchoTexto(svg, fmt(max), "valor") - 12;
+    var x1 = W - anchoTexto(svg, fmt(max), "valor") - 18;
     function X(v) { return izq + (x1 - izq) * v / max; }
     g.grupos.forEach(function (gr, i) {
       var top = i * alto + (encima ? 22 : 9);
@@ -333,9 +341,9 @@
     var encima = W < 560;
     var izq = encima ? 0 : Math.max.apply(null, g.filas.map(function (f) { return anchoTexto(svg, f.etiqueta, "etiqueta-fila"); })) + 12;
     var grosor = 22, alto = encima ? 50 : 34;
-    var H = g.filas.length * alto;
+    var H = g.filas.length * alto + 4;
     svg.setAttribute("viewBox", "0 0 " + W + " " + H);
-    var x1 = W - 2;
+    var x1 = W - 8;
     g.filas.forEach(function (f, i) {
       var y = i * alto + (encima ? 22 : (alto - grosor) / 2);
       var total = f.partes.reduce(function (a, p) { return a + p.valor; }, 0);
@@ -411,4 +419,58 @@
       });
     });
   });
+
+  /* --- the route: reading progress and the current stop in the index --------- */
+
+  var ruta = document.querySelector(".indice-nav");
+  if (ruta) {
+    var barra = ruta.querySelector(".progreso-lectura");
+    var enlaces = Array.prototype.slice.call(ruta.querySelectorAll('a[href^="#"]'));
+    var paradas = enlaces.map(function (a) {
+      var id = a.getAttribute("href").slice(1);
+      return { a: a, el: id === "top" ? document.body : document.getElementById(id) };
+    }).filter(function (p) { return p.el; });
+    var pendiente = false;
+    var actualizar = function () {
+      pendiente = false;
+      var doc = document.documentElement;
+      var total = doc.scrollHeight - window.innerHeight;
+      if (barra) barra.style.setProperty("--progreso", total > 0 ? Math.min(1, window.scrollY / total).toFixed(4) : "0");
+      // the current stop is the last one whose top has passed a third of the viewport
+      var linea = window.innerHeight / 3, k = 0;
+      var tops = paradas.map(function (p) { return p.el === document.body ? -Infinity : p.el.getBoundingClientRect().top; });
+      tops.forEach(function (t, i) { if (t <= linea) k = i; });
+      var actual = paradas[k];
+      // vertical route: the travelled part reaches the current stop and runs on towards the next one
+      if (barra) {
+        var base = barra.getBoundingClientRect().top;
+        var centro = function (p) { var r = p.a.getBoundingClientRect(); return r.top + r.height / 2 - base; };
+        var y = centro(actual);
+        if (k + 1 < paradas.length && isFinite(tops[k])) {
+          var f = (linea - tops[k]) / Math.max(1, tops[k + 1] - tops[k]);
+          y += Math.max(0, Math.min(1, f)) * (centro(paradas[k + 1]) - y);
+        }
+        barra.style.setProperty("--recorrido", Math.max(0, y).toFixed(1) + "px");
+      }
+      var visto = true;
+      paradas.forEach(function (p) {
+        var es = p === actual;
+        if (es) visto = false;
+        p.a.classList.toggle("activo", es);
+        p.a.classList.toggle("pasado", visto && !es);
+        if (es) p.a.setAttribute("aria-current", "location"); else p.a.removeAttribute("aria-current");
+      });
+      // in the top bar layout the index scrolls sideways: keep the current stop in view
+      var nav = ruta;
+      if (nav.scrollWidth > nav.clientWidth + 1) {
+        var r = actual.a.getBoundingClientRect(), n = nav.getBoundingClientRect();
+        if (r.left < n.left || r.right > n.right) nav.scrollLeft += r.left - n.left - 24;
+      }
+    };
+    window.addEventListener("scroll", function () {
+      if (!pendiente) { pendiente = true; window.requestAnimationFrame(actualizar); }
+    }, { passive: true });
+    window.addEventListener("resize", actualizar);
+    actualizar();
+  }
 })();
