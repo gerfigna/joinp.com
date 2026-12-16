@@ -293,7 +293,7 @@ a:hover { text-decoration-thickness: 2px; }
   text-transform: uppercase;
 }
 .kicker { color: var(--senal); }
-.kicker a { color: inherit; text-transform: none; letter-spacing: 0.04em; text-decoration-thickness: 1.5px; }
+.kicker a, .kicker-canal { color: inherit; text-transform: none; letter-spacing: 0.04em; text-decoration-thickness: 1.5px; }
 .kicker a:hover { text-decoration-thickness: 2.5px; }
 .dossier-periodo { color: var(--tinta-2); }
 
@@ -890,6 +890,7 @@ details.datos table { font-size: 0.9rem; }
 .glosario dt:first-of-type, .glosario dd:first-of-type { border-top: 0; padding-top: 0; }
 .glosario dt { font-family: var(--titular); font-weight: 700; font-size: 1.08rem; padding-right: 1rem; }
 .glosario dd { margin: 0; }
+.glosario-nota { margin: 0.6rem 0 0.4rem; padding-top: 0.6rem; border-top: 1px solid var(--linea); font-size: 0.88rem; color: var(--tinta-2); }
 
 /* the spend equation: motorcycles × mean price = spend */
 .ecuacion {
@@ -936,9 +937,6 @@ table caption {
 }
 .resumen-dinero th[scope="row"] { font-weight: 500; }
 .resumen-dinero td.num { white-space: nowrap; }
-.tabla-eurkw thead tr:first-child th { border-bottom: 1px solid var(--linea); }
-.tabla-eurkw th[scope="colgroup"] { text-align: center; }
-.tabla-eurkw .unidades th { text-transform: none; letter-spacing: 0.02em; font-size: 0.95rem; }
 .fila-total th, .fila-total td { font-weight: 700; border-top: 1.5px solid var(--tinta); }
 
 /* --- limits & method --------------------------------------------------------- */
