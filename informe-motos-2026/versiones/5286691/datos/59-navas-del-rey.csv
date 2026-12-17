@@ -1,0 +1,61 @@
+fila,nombre,v2022,v2023,v2024,v2025,v2026
+navas,acumulado,6,24,1036,1195,875
+navas,todas,6,35,1161,1213,875
+navas,X,1,30,1155,1204,861
+navas,B00,6,35,410,730,528
+navas,A01,0,0,751,482,339
+navas_cc,<=125 cc / con cc (2024-2026),,,,2380,3249
+navas_dia,2025-04-30,,,,57,
+navas_kisbee,Kisbee M 2025-2026 (Navas / España),,,,202,2143
+navas_marca,Yamaha,,,,1104,34.0
+navas_marca,Peugeot,,,,414,12.7
+navas_marca,Kawasaki,,,,379,11.7
+navas_marca,KTM,,,,348,10.7
+navas_marca,Kymco,,,,257,7.9
+navas_marca,Piaggio,,,,252,7.8
+navas_marca,SYM,,,,163,5.0
+navas_marca,Husqvarna,,,,89,2.7
+navas_marca,Triumph,,,,74,2.3
+navas_marca,CFMoto,,,,49,1.5
+navas_marca,Suzuki,,,,29,0.9
+navas_marca,Honda,,,,21,0.6
+navas_marca,UM,,,,16,0.5
+navas_marca,BMW,,,,12,0.4
+navas_marca,Aprilia,,,,11,0.3
+navas_marca,Ducati,,,,8,0.2
+navas_marca,Keeway,,,,5,0.2
+navas_marca,Kove,,,,3,0.1
+navas_marca,Royal Enfield,,,,3,0.1
+navas_marca,Voge,,,,2,0.1
+navas_marca,Zontes,,,,4,0.1
+navas_marca,Benelli,,,,1,0.0
+navas_marca,Brixton,,,,1,0.0
+navas_marca,Cyclone,,,,1,0.0
+navas_marca,Macbor,,,,1,0.0
+navas_marca,Mitt,,,,1,0.0
+navas_marca,Moto Morini,,,,1,0.0
+navas_mes,febrero-julio,3,6,614,935,645
+navas_mes,abril,2,0,171,246,157
+navas_nmax,NMAX 125 2024-2026,,,,,464
+navas_pct,por 1.000 hab. (ene-nov),1.8,7.0,302.9,349.4,255.8
+navas_pct,% X,16.7,85.7,99.5,99.3,98.4
+navas_pct,% B00,100.0,100.0,35.3,60.2,60.3
+navas_pct,% A01,0.0,0.0,64.7,39.7,38.7
+navas_pct,% del A01 nacional,0.0,0.0,15.7,17.8,15.3
+navas_pct,% del X-B00 nacional,0.0,0.2,1.5,3.7,2.6
+navas_pct,% de las motos nacionales (ene-nov),0.00,0.01,0.53,0.55,0.34
+navas_pct,habitantes,,,,3420,
+pueblo,Venturada (2622 hab.),291,205,175,190,264
+pueblo,"Hiruela, La (88 hab.)",,,68,19,150
+pueblo,Rajadell (597 hab.),705,19,212,64,72
+pueblo,Villamanrique de Tajo (859 hab.),28,42,35,25,57
+pueblo_marcas,Venturada,,,,,20
+pueblo_marcas,Rajadell,,,,,10
+pueblo_marcas,"Hiruela, La",,,,,9
+pueblo_marcas,Villamanrique de Tajo,,,,,3
+pueblo_x_pct,"Hiruela, La",,,,,100.0
+pueblo_x_pct,Navas del Rey,,,,,98.4
+pueblo_x_pct,Villamanrique de Tajo,,,,,98.2
+pueblo_x_pct,Venturada,,,,,93.2
+pueblo_x_pct,Rajadell,,,,,90.3
+segundo,Paiporta,,,,15.4,

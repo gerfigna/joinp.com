@@ -1,0 +1,30 @@
+fila,nombre,v2025,v2026
+cc,126-400,5928,5762
+cc,401-700,8246,8132
+cc,<=125,3494,3428
+cc,>700,13456,12688
+cobertura,Todas,90.7,92.4
+marca,Aprilia,5515,5002
+marca,BMW,17367,17074
+marca,CFMoto,6167,6944
+marca,Ducati,18447,18300
+marca,Honda,6684,6242
+marca,KTM,8305,9217
+marca,Kawasaki,9531,9438
+marca,Keeway,2745,2683
+marca,Kove,8608,8341
+marca,Kymco,3093,3165
+marca,Mitt,3221,3315
+marca,Peugeot,1873,2197
+marca,Piaggio,4024,4048
+marca,QJMotor,4155,4329
+marca,Rieju,4041,4055
+marca,SYM,2675,2759
+marca,Suzuki,7486,6493
+marca,Triumph,10397,10435
+marca,Voge,6125,6197
+marca,Yamaha,6282,6256
+marca,Zontes,4647,3974
+modelo,Zontes 125V,,3290
+modelo,Zontes 125X,,2688
+total,Todas,6477,6015

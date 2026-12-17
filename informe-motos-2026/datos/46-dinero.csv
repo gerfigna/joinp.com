@@ -1,20 +1,20 @@
 fila,clave,orden,v2024,v2025,v2026
-resumen,motos,1,195091,217119,256770
-resumen,con_precio,2,159377,196973,237173
-resumen,cobertura,3,81.7,90.7,92.4
-resumen,gasto_m,4,1022.4,1275.8,1426.6
-resumen,gasto_est_m,5,1251.5,1406.3,1544.5
-resumen,precio_medio,6,6415,6477,6015
+resumen,motos,1,203479,225216,265312
+resumen,con_precio,2,165914,204423,244679
+resumen,cobertura,3,81.5,90.8,92.2
+resumen,gasto_m,4,1066.1,1327.0,1472.0
+resumen,gasto_est_m,5,1307.5,1462.0,1596.1
+resumen,precio_medio,6,6426,6491,6016
 resumen,precio_mediana,7,5392,4888,4499
-resumen,kw_medio,8,26.6,28.9,27.3
-resumen,eur_kw,9,241,224,220
+resumen,kw_medio,8,26.6,29.1,27.3
+resumen,eur_kw,9,242,223,220
 tramo,Menos de 3.000 €,1,19.1,18.3,20.6
-tramo,3.000-4.999 €,2,28.3,32.5,36.3
-tramo,5.000-7.999 €,3,26.4,24.5,23.8
-tramo,8.000-11.999 €,4,15.6,13.4,10.8
-tramo,12.000-19.999 €,5,8.6,8.7,6.3
-tramo,20.000 € o más,6,1.9,2.6,2.3
-origen,cn_motos,1,14.7,24.8,34.1
-origen,cn_gasto,2,10.6,19.3,27.2
-origen,cn_precio,3,4603,5029,4799
-origen,resto_precio,4,6728,6955,6643
+tramo,3.000-4.999 €,2,28.4,32.3,36.2
+tramo,5.000-7.999 €,3,26.2,24.6,23.9
+tramo,8.000-11.999 €,4,15.8,13.5,10.8
+tramo,12.000-19.999 €,5,8.6,8.6,6.3
+tramo,20.000 € o más,6,1.9,2.7,2.2
+origen,cn_motos,1,14.8,25.0,34.2
+origen,cn_gasto,2,10.6,19.5,27.3
+origen,cn_precio,3,4607,5050,4799
+origen,resto_precio,4,6743,6973,6649

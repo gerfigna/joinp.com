@@ -1,2 +1,2 @@
-anio,mes_fin,fin,mes_final_ini,mes_cerrado,etq_acum,etq_s2,etq_final,ultimo_dia
-2026,11,2026-11-01,10,11,Ene-nov,Jul-nov,Oct-nov,2026-12-14
+anio,mes_fin,fin,dia_fin,corte,mes_final_ini,mes_cerrado,etq_acum,etq_s2,etq_final,ultimo_dia
+2026,12,2026-12-01,15,2026-12-15,11,11,Ene-15 dic,Jul-15 dic,Nov-15 dic,2026-12-15

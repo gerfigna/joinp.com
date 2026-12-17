@@ -1,23 +1,23 @@
 fila,mercado,periodo,nombre,uds_25,uds_26,var,var_s1,var_s2,cuota_25,cuota_26,primera,o
-anio,Moto,2023,,80979,,,,,,45.3,,2023
-anio,Moto,2024,,91870,,13.4,,,,47.1,,2024
-anio,Moto,2025,,95271,,3.7,,,,43.9,,2025
-anio,Moto,2026,,111013,,16.5,,,,43.2,,2026
-anio,Scooter,2023,,95237,,,,,,53.3,,2023
-anio,Scooter,2024,,100102,,5.1,,,,51.3,,2024
-anio,Scooter,2025,,118175,,18.1,,,,54.4,,2025
-anio,Scooter,2026,,140394,,18.8,,,,54.7,,2026
-anio,Sin modelo,2023,,2524,,,,,,1.4,,2023
-anio,Sin modelo,2024,,3119,,23.6,,,,1.6,,2024
-anio,Sin modelo,2025,,3673,,17.8,,,,1.7,,2025
-anio,Sin modelo,2026,,5363,,46.0,,,,2.1,,2026
-indicador,Moto,Acumulado,precio_medio,,,,,,9330,8562,,1
-indicador,Moto,Acumulado,kw_medio,,,,,,49.3,46.4,,2
-indicador,Moto,Acumulado,pct_china,,,,,,32.1,37.9,,3
-indicador,Moto,Acumulado,pct_empresa,,,,,,10.5,9.7,,4
+anio,Moto,2023,,83810,,,,,,45.5,,2023
+anio,Moto,2024,,96191,,14.8,,,,47.3,,2024
+anio,Moto,2025,,99534,,3.5,,,,44.2,,2025
+anio,Moto,2026,,114952,,15.5,,,,43.3,,2026
+anio,Scooter,2023,,97725,,,,,,53.1,,2023
+anio,Scooter,2024,,103972,,6.4,,,,51.1,,2024
+anio,Scooter,2025,,121860,,17.2,,,,54.1,,2025
+anio,Scooter,2026,,144599,,18.7,,,,54.5,,2026
+anio,Sin modelo,2023,,2596,,,,,,1.4,,2023
+anio,Sin modelo,2024,,3316,,27.7,,,,1.6,,2024
+anio,Sin modelo,2025,,3822,,15.3,,,,1.7,,2025
+anio,Sin modelo,2026,,5761,,50.7,,,,2.2,,2026
+indicador,Moto,Acumulado,precio_medio,,,,,,9320,8551,,1
+indicador,Moto,Acumulado,kw_medio,,,,,,49.3,46.3,,2
+indicador,Moto,Acumulado,pct_china,,,,,,32.4,38.1,,3
+indicador,Moto,Acumulado,pct_empresa,,,,,,10.4,9.7,,4
 indicador,Moto,Acumulado,top3_marcas,,,,,,40.2,36.7,,5
-indicador,Moto,Acumulado,top10_modelos,,,,,,23.4,22.2,,6
-indicador,Moto,Acumulado,modelos_100,,,,,,178,217,,7
+indicador,Moto,Acumulado,top10_modelos,,,,,,23.3,22.0,,6
+indicador,Moto,Acumulado,modelos_100,,,,,,179,221,,7
 indicador,Moto,S1,precio_medio,,,,,,9602,8595,,11
 indicador,Moto,S1,kw_medio,,,,,,50.3,47.2,,12
 indicador,Moto,S1,pct_china,,,,,,27.8,37.1,,13
@@ -25,19 +25,19 @@ indicador,Moto,S1,pct_empresa,,,,,,11.8,10.2,,14
 indicador,Moto,S1,top3_marcas,,,,,,40.8,38.6,,15
 indicador,Moto,S1,top10_modelos,,,,,,25.0,24.9,,16
 indicador,Moto,S1,modelos_100,,,,,,113,152,,17
-indicador,Moto,S2,precio_medio,,,,,,9065,8515,,21
-indicador,Moto,S2,kw_medio,,,,,,48.4,45.4,,22
-indicador,Moto,S2,pct_china,,,,,,36.6,39.1,,23
-indicador,Moto,S2,pct_empresa,,,,,,9.2,9.1,,24
-indicador,Moto,S2,top3_marcas,,,,,,41.8,34.1,,25
-indicador,Moto,S2,top10_modelos,,,,,,24.0,19.6,,26
-indicador,Moto,S2,modelos_100,,,,,,110,129,,27
-indicador,Scooter,Acumulado,precio_medio,,,,,,4448,4186,,1
+indicador,Moto,S2,precio_medio,,,,,,9069,8493,,21
+indicador,Moto,S2,kw_medio,,,,,,48.4,45.1,,22
+indicador,Moto,S2,pct_china,,,,,,36.7,39.4,,23
+indicador,Moto,S2,pct_empresa,,,,,,9.1,9.0,,24
+indicador,Moto,S2,top3_marcas,,,,,,41.7,34.2,,25
+indicador,Moto,S2,top10_modelos,,,,,,24.1,19.7,,26
+indicador,Moto,S2,modelos_100,,,,,,115,138,,27
+indicador,Scooter,Acumulado,precio_medio,,,,,,4449,4188,,1
 indicador,Scooter,Acumulado,kw_medio,,,,,,13.7,13.5,,2
-indicador,Scooter,Acumulado,pct_china,,,,,,20.0,30.4,,3
-indicador,Scooter,Acumulado,pct_empresa,,,,,,9.4,8.0,,4
-indicador,Scooter,Acumulado,top3_marcas,,,,,,59.7,62.6,,5
-indicador,Scooter,Acumulado,top10_modelos,,,,,,50.1,50.1,,6
+indicador,Scooter,Acumulado,pct_china,,,,,,20.1,30.6,,3
+indicador,Scooter,Acumulado,pct_empresa,,,,,,9.3,8.0,,4
+indicador,Scooter,Acumulado,top3_marcas,,,,,,59.6,62.5,,5
+indicador,Scooter,Acumulado,top10_modelos,,,,,,50.0,49.9,,6
 indicador,Scooter,Acumulado,modelos_100,,,,,,89,99,,7
 indicador,Scooter,S1,precio_medio,,,,,,4582,4354,,11
 indicador,Scooter,S1,kw_medio,,,,,,14.1,13.8,,12
@@ -46,20 +46,20 @@ indicador,Scooter,S1,pct_empresa,,,,,,11.1,9.6,,14
 indicador,Scooter,S1,top3_marcas,,,,,,61.7,60.0,,15
 indicador,Scooter,S1,top10_modelos,,,,,,51.0,49.1,,16
 indicador,Scooter,S1,modelos_100,,,,,,63,80,,17
-indicador,Scooter,S2,precio_medio,,,,,,4315,4019,,21
+indicador,Scooter,S2,precio_medio,,,,,,4326,4032,,21
 indicador,Scooter,S2,kw_medio,,,,,,13.4,13.2,,22
-indicador,Scooter,S2,pct_china,,,,,,20.6,36.3,,23
-indicador,Scooter,S2,pct_empresa,,,,,,7.6,6.4,,24
-indicador,Scooter,S2,top3_marcas,,,,,,58.4,65.3,,25
-indicador,Scooter,S2,top10_modelos,,,,,,49.5,54.4,,26
-indicador,Scooter,S2,modelos_100,,,,,,69,78,,27
-indicador,Total,Acumulado,precio_medio,,,,,,6477,6015,,1
-indicador,Total,Acumulado,kw_medio,,,,,,29.5,27.9,,2
-indicador,Total,Acumulado,pct_china,,,,,,25.6,33.9,,3
+indicador,Scooter,S2,pct_china,,,,,,20.6,36.2,,23
+indicador,Scooter,S2,pct_empresa,,,,,,7.6,6.5,,24
+indicador,Scooter,S2,top3_marcas,,,,,,58.3,64.9,,25
+indicador,Scooter,S2,top10_modelos,,,,,,49.3,53.8,,26
+indicador,Scooter,S2,modelos_100,,,,,,72,78,,27
+indicador,Total,Acumulado,precio_medio,,,,,,6491,6016,,1
+indicador,Total,Acumulado,kw_medio,,,,,,29.6,27.9,,2
+indicador,Total,Acumulado,pct_china,,,,,,25.8,34.1,,3
 indicador,Total,Acumulado,pct_empresa,,,,,,9.9,8.9,,4
-indicador,Total,Acumulado,top3_marcas,,,,,,47.3,46.8,,5
-indicador,Total,Acumulado,top10_modelos,,,,,,28.1,28.0,,6
-indicador,Total,Acumulado,modelos_100,,,,,,267,316,,7
+indicador,Total,Acumulado,top3_marcas,,,,,,47.1,46.7,,5
+indicador,Total,Acumulado,top10_modelos,,,,,,27.9,27.8,,6
+indicador,Total,Acumulado,modelos_100,,,,,,268,320,,7
 indicador,Total,S1,precio_medio,,,,,,6660,6293,,11
 indicador,Total,S1,kw_medio,,,,,,30.2,29.6,,12
 indicador,Total,S1,pct_china,,,,,,23.5,30.6,,13
@@ -67,13 +67,13 @@ indicador,Total,S1,pct_empresa,,,,,,11.5,10.0,,14
 indicador,Total,S1,top3_marcas,,,,,,48.9,44.5,,15
 indicador,Total,S1,top10_modelos,,,,,,28.4,26.5,,16
 indicador,Total,S1,modelos_100,,,,,,176,232,,17
-indicador,Total,S2,precio_medio,,,,,,6297,5696,,21
-indicador,Total,S2,kw_medio,,,,,,28.7,26.1,,22
-indicador,Total,S2,pct_china,,,,,,27.8,37.6,,23
-indicador,Total,S2,pct_empresa,,,,,,8.4,7.7,,24
-indicador,Total,S2,top3_marcas,,,,,,45.6,49.4,,25
-indicador,Total,S2,top10_modelos,,,,,,28.1,31.8,,26
-indicador,Total,S2,modelos_100,,,,,,179,207,,27
+indicador,Total,S2,precio_medio,,,,,,6337,5718,,21
+indicador,Total,S2,kw_medio,,,,,,29.0,26.2,,22
+indicador,Total,S2,pct_china,,,,,,27.9,37.8,,23
+indicador,Total,S2,pct_empresa,,,,,,8.4,7.8,,24
+indicador,Total,S2,top3_marcas,,,,,,45.4,49.0,,25
+indicador,Total,S2,top10_modelos,,,,,,27.7,31.2,,26
+indicador,Total,S2,modelos_100,,,,,,187,216,,27
 mes,Moto,1,,5725,7974,39.3,,,43.5,51.9,,1
 mes,Moto,2,,5810,8514,46.5,,,42.8,51.0,,2
 mes,Moto,3,,8304,11793,42.0,,,48.0,49.4,,3
@@ -85,8 +85,9 @@ mes,Moto,8,,6714,7053,5.0,,,41.1,35.4,,8
 mes,Moto,9,,9228,10236,10.9,,,41.0,37.7,,9
 mes,Moto,10,,10461,9403,-10.1,,,44.8,38.9,,10
 mes,Moto,11,,8908,8822,-1.0,,,50.2,45.6,,11
+mes,Moto,12,,4263,3939,-7.6,,,52.6,46.1,,12
 mes,Moto,S1,,48379,63914,32.1,,,44.2,46.9,,21
-mes,Moto,S2,,46892,47099,0.4,,,43.6,39.1,,22
+mes,Moto,S2,,51155,51038,-0.2,,,44.2,39.5,,22
 mes,Scooter,1,,7093,7094,0.0,,,53.9,46.2,,1
 mes,Scooter,2,,7411,7870,6.2,,,54.6,47.2,,2
 mes,Scooter,3,,8709,11640,33.7,,,50.3,48.8,,3
@@ -98,8 +99,9 @@ mes,Scooter,8,,9425,12474,32.4,,,57.6,62.5,,8
 mes,Scooter,9,,12968,16273,25.5,,,57.6,60.0,,9
 mes,Scooter,10,,12541,14023,11.8,,,53.8,58.0,,10
 mes,Scooter,11,,8527,9895,16.0,,,48.0,51.1,,11
+mes,Scooter,12,,3685,4205,14.1,,,45.5,49.2,,12
 mes,Scooter,S1,,59043,69977,18.5,,,53.9,51.4,,21
-mes,Scooter,S2,,59132,70417,19.1,,,54.9,58.4,,22
+mes,Scooter,S2,,62817,74622,18.8,,,54.3,57.8,,22
 mes,Sin modelo,1,,342,294,-14.0,,,2.6,1.9,,1
 mes,Sin modelo,2,,347,294,-15.3,,,2.6,1.8,,2
 mes,Sin modelo,3,,301,437,45.2,,,1.7,1.8,,3
@@ -111,8 +113,9 @@ mes,Sin modelo,8,,213,417,95.8,,,1.3,2.1,,8
 mes,Sin modelo,9,,335,633,89.0,,,1.5,2.3,,9
 mes,Sin modelo,10,,329,747,127.1,,,1.4,3.1,,10
 mes,Sin modelo,11,,316,645,104.1,,,1.8,3.3,,11
+mes,Sin modelo,12,,149,398,167.1,,,1.8,4.7,,12
 mes,Sin modelo,S1,,2041,2332,14.3,,,1.9,1.7,,21
-mes,Sin modelo,S2,,1632,3031,85.7,,,1.5,2.5,,22
+mes,Sin modelo,S2,,1781,3429,92.5,,,1.5,2.7,,22
 mes,Total,1,,13160,15362,16.7,,,100.0,100.0,,1
 mes,Total,2,,13568,16678,22.9,,,100.0,100.0,,2
 mes,Total,3,,17314,23870,37.9,,,100.0,100.0,,3
@@ -124,35 +127,36 @@ mes,Total,8,,16352,19944,22.0,,,100.0,100.0,,8
 mes,Total,9,,22531,27142,20.5,,,100.0,100.0,,9
 mes,Total,10,,23331,24173,3.6,,,100.0,100.0,,10
 mes,Total,11,,17751,19362,9.1,,,100.0,100.0,,11
+mes,Total,12,,8097,8542,5.5,,,100.0,100.0,,12
 mes,Total,S1,,109463,136223,24.4,,,100.0,100.0,,21
-mes,Total,S2,,107656,120547,12.0,,,100.0,100.0,,22
-modelo,Moto,Acumulado,Voge DS800X RALLY,1042,5376,416,,67,,4.8,2025-07,1
-modelo,Moto,Acumulado,Voge DS900X,5082,3396,-33,-11,-53,,3.1,2024-04,2
-modelo,Moto,Acumulado,Voge 625DSX,1855,2294,24,175,-35,,2.1,2025-03,3
-modelo,Moto,Acumulado,Yamaha MT-07,2368,2238,-5,1,-14,,2.0,2021-10,4
-modelo,Moto,Acumulado,Zontes 125C,1657,2155,30,25,37,,1.9,2024-01,5
-modelo,Moto,Acumulado,Rieju RALLY 307,219,2074,847,,21,,1.9,2025-10,6
-modelo,Moto,Acumulado,Yamaha XTZ 700 Tenere,1784,1905,7,25,-12,,1.7,2021-10,7
-modelo,Moto,Acumulado,Kawasaki Z900,2410,1744,-28,-17,-42,,1.6,2021-10,8
-modelo,Moto,Acumulado,Honda XL750 Transalp,1377,1738,26,72,-11,,1.6,2023-02,9
-modelo,Moto,Acumulado,BMW R 1300 GS,1800,1734,-4,-7,2,,1.6,2023-10,10
-modelo,Moto,Acumulado,CFMoto 450MT,869,1579,82,611,-16,,1.4,2024-05,11
-modelo,Moto,Acumulado,Voge R125,1508,1363,-10,60,-55,,1.2,2023-03,12
-modelo,Moto,Acumulado,Zontes 703RR,755,1316,74,8820,-43,,1.2,2025-05,13
-modelo,Moto,Acumulado,Yamaha MT-125,1193,1314,10,2,23,,1.2,2021-10,14
-modelo,Moto,Acumulado,Honda NX500,2027,1276,-37,-41,-32,,1.1,2021-10,15
-modelo,Scooter,Acumulado,Yamaha NMAX 125,12080,12828,6,3,10,,9.1,2021-10,1
-modelo,Scooter,Acumulado,Zontes 125X,0,10419,,,,,7.4,2026-04,2
-modelo,Scooter,Acumulado,Honda PCX 125,9167,10365,13,25,1,,7.4,2021-10,3
-modelo,Scooter,Acumulado,Zontes 368G,7110,8881,25,37,12,,6.3,2025-01,4
-modelo,Scooter,Acumulado,SYM SYMPHONY 125,5833,6268,7,12,3,,4.5,2021-10,5
-modelo,Scooter,Acumulado,Honda SH125i,4648,4765,3,8,-5,,3.4,2021-10,6
-modelo,Scooter,Acumulado,Honda FORZA125,5023,4622,-8,-13,-2,,3.3,2021-10,7
-modelo,Scooter,Acumulado,Zontes 125V,0,4202,,,,,3.0,2026-08,8
-modelo,Scooter,Acumulado,Honda ADV 350,4400,4146,-6,-6,-5,,3.0,2022-01,9
-modelo,Scooter,Acumulado,Yamaha XMAX 125,4032,3843,-5,19,-24,,2.7,2021-10,10
-modelo,Scooter,Acumulado,Kymco AGILITY S,3700,3649,-1,70,-43,,2.6,2023-05,11
-modelo,Scooter,Acumulado,SYM JET 14,3023,3073,2,23,-15,,2.2,2021-10,12
-modelo,Scooter,Acumulado,Honda VISION 110,2436,2921,20,49,-1,,2.1,2021-10,13
-modelo,Scooter,Acumulado,Yamaha RayZR 125,2884,2716,-6,-10,-2,,1.9,2024-05,14
-modelo,Scooter,Acumulado,Honda ADV 750,2724,2288,-16,-15,-17,,1.6,2021-10,15
+mes,Total,S2,,115753,129089,11.5,,,100.0,100.0,,22
+modelo,Moto,Acumulado,Voge DS800X RALLY,1180,5466,363,,55,,4.8,2025-07,1
+modelo,Moto,Acumulado,Voge DS900X,5279,3481,-34,-11,-54,,3.0,2024-04,2
+modelo,Moto,Acumulado,Voge 625DSX,2026,2339,15,175,-40,,2.0,2025-03,3
+modelo,Moto,Acumulado,Yamaha MT-07,2458,2288,-7,1,-16,,2.0,2021-10,4
+modelo,Moto,Acumulado,Zontes 125C,1737,2208,27,25,30,,1.9,2024-01,5
+modelo,Moto,Acumulado,Rieju RALLY 307,259,2112,715,,17,,1.8,2025-10,6
+modelo,Moto,Acumulado,Yamaha XTZ 700 Tenere,1851,1963,6,25,-13,,1.7,2021-10,7
+modelo,Moto,Acumulado,Kawasaki Z900,2513,1809,-28,-17,-41,,1.6,2021-10,8
+modelo,Moto,Acumulado,Honda XL750 Transalp,1442,1793,24,72,-11,,1.6,2023-02,9
+modelo,Moto,Acumulado,BMW R 1300 GS,1873,1778,-5,-7,-2,,1.5,2023-10,10
+modelo,Moto,Acumulado,CFMoto 450MT,903,1624,80,611,-14,,1.4,2024-05,11
+modelo,Moto,Acumulado,Voge R125S,0,1447,,,,,1.3,2026-05,12
+modelo,Moto,Acumulado,Zontes 703RR,856,1398,63,8820,-40,,1.2,2025-05,13
+modelo,Moto,Acumulado,Voge R125,1578,1379,-13,60,-57,,1.2,2023-03,14
+modelo,Moto,Acumulado,Yamaha MT-125,1226,1363,11,2,24,,1.2,2021-10,15
+modelo,Scooter,Acumulado,Yamaha NMAX 125,12335,13232,7,3,12,,9.2,2021-10,1
+modelo,Scooter,Acumulado,Zontes 125X,0,10826,,,,,7.5,2026-04,2
+modelo,Scooter,Acumulado,Honda PCX 125,9449,10472,11,25,-2,,7.2,2021-10,3
+modelo,Scooter,Acumulado,Zontes 368G,7296,9096,25,37,13,,6.3,2025-01,4
+modelo,Scooter,Acumulado,SYM SYMPHONY 125,6041,6411,6,12,1,,4.4,2021-10,5
+modelo,Scooter,Acumulado,Honda SH125i,4740,4885,3,8,-3,,3.4,2021-10,6
+modelo,Scooter,Acumulado,Honda FORZA125,5183,4775,-8,-13,-2,,3.3,2021-10,7
+modelo,Scooter,Acumulado,Zontes 125V,0,4347,,,,,3.0,2026-08,8
+modelo,Scooter,Acumulado,Honda ADV 350,4554,4258,-6,-6,-7,,2.9,2022-01,9
+modelo,Scooter,Acumulado,Yamaha XMAX 125,4171,3902,-6,19,-26,,2.7,2021-10,10
+modelo,Scooter,Acumulado,Kymco AGILITY S,3842,3713,-3,70,-43,,2.6,2023-05,11
+modelo,Scooter,Acumulado,SYM JET 14,3087,3155,2,23,-13,,2.2,2021-10,12
+modelo,Scooter,Acumulado,Honda VISION 110,2528,3002,19,49,-2,,2.1,2021-10,13
+modelo,Scooter,Acumulado,Yamaha RayZR 125,2969,2741,-8,-10,-6,,1.9,2024-05,14
+modelo,Scooter,Acumulado,Honda ADV 750,2824,2345,-17,-15,-19,,1.6,2021-10,15

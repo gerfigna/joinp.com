@@ -287,14 +287,19 @@
     var w = Math.min(24, hueco * 0.62);
     // every value is labelled when there is room; otherwise only the marked ones
     var etiquetar = hueco >= 34;
-    // axis labels: every other one when they would touch
+    // axis labels: every other one when they would touch, always the last one
     var cadaEje = hueco < 38 ? 2 : 1;
+    var ultimaFila = g.filas.length - 1;
     g.filas.forEach(function (f, i) {
       var cx = x0 + hueco * (i + 0.5);
       var grp = el("g", { "class": f.clase || (f.valor >= 0 ? "s-pos" : "s-neg") }, svg);
       filaHover(svg, grp, x0 + hueco * i, 0, hueco, H, f.tip);
       el("path", { "class": "barra", d: barraV(cx - w / 2, w, Y(0), Y(f.valor), 4) }, grp);
-      if (i % cadaEje === 0) texto(grp, cx, H - 8, f.etiqueta, { "text-anchor": "middle" });
+      if (i === ultimaFila || (i % cadaEje === 0 && ultimaFila - i >= cadaEje)) {
+        // a crowded last label is aligned to the right edge of its slot, so it does not run off the chart
+        var alFinal = i === ultimaFila && cadaEje > 1;
+        texto(grp, alFinal ? x0 + hueco * (i + 1) : cx, H - 8, f.etiqueta, { "text-anchor": alFinal ? "end" : "middle" });
+      }
       if (etiquetar || f.destacar) {
         var yv = f.valor >= 0 ? Y(f.valor) - 6 : Y(f.valor) + 15;
         texto(grp, cx, yv, fmt(f.valor), { "class": "valor", "text-anchor": "middle" });

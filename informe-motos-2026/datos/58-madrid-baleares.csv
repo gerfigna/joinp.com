@@ -1,48 +1,48 @@
 fila,nombre,v2023,v2024,v2025,v2026
-baleares,X,2062,1782,1185,1401
-baleares,X con B00,628,601,794,777
-baleares,X con A01,1397,1154,368,547
-baleares,X %,21.7,18.2,11.6,11.7
-baleares,X con A01 %,14.7,11.8,3.6,4.6
+baleares,X,2083,2135,1222,1449
+baleares,X con B00,649,617,816,806
+baleares,X con A01,1397,1491,383,563
+baleares,X %,21.4,20.4,11.6,11.8
+baleares,X con A01 %,14.4,14.2,3.6,4.6
 baleares_mes_a01,junio,407,312,170,238
-baleares_municipio,Palma,,,100,519
-baleares_municipio,Eivissa,,,52,140
+baleares_municipio,Palma,,,100,535
+baleares_municipio,Eivissa,,,52,142
 baleares_municipio,Sant Antoni de Portmany,,,55,81
-baleares_municipio,Sant Josep de sa Talaia,,,22,29
-baleares_x_no_a01,total,,,,854
-baleares_x_no_a01,SYM JET 14,,,,59
+baleares_municipio,Sant Josep de sa Talaia,,,22,31
+baleares_x_no_a01,total,,,,886
+baleares_x_no_a01,SYM JET 14,,,,60
 baleares_x_no_a01,Honda FORZA 350,,,,53
-baleares_x_no_a01,Yamaha NMAX 125,,,,41
-baleares_x_no_a01,SYM SYMPHONY 125,,,,32
-formentera,todas,413,523,186,361
-formentera,A01,340,449,119,277
+baleares_x_no_a01,Yamaha NMAX 125,,,,45
+baleares_x_no_a01,SYM SYMPHONY 125,,,,34
+formentera,todas,414,614,190,375
+formentera,A01,340,539,119,288
 formentera_modelo,Piaggio LIBERTY 125 ABS,,,,103
 formentera_modelo,Honda SH Mode 125,,,,70
-formentera_modelo,Piaggio MEDLEY 125,,,,42
+formentera_modelo,Piaggio MEDLEY 125,,,,53
 formentera_modelo,Honda VISION 110,,,,41
-madrid,X,4456,4456,4489,4766
-madrid,X con B00,2851,3499,3478,3921
-madrid,X con A01,1414,857,653,572
-madrid,X %,23.0,20.9,19.4,17.9
-madrid,X con A01 %,7.3,4.0,2.8,2.1
-madrid_bloque,"días con 40+ (v2025 = días, v2026 = uds)",,,15,1035
+madrid,X,4525,5009,4613,4951
+madrid,X con B00,2917,3990,3566,4061
+madrid,X con A01,1417,912,657,612
+madrid,X %,22.7,22.3,19.2,18.0
+madrid,X con A01 %,7.1,4.1,2.7,2.2
+madrid_bloque,"días con 40+ (v2025 = días, v2026 = uds)",,,16,1092
 madrid_bloque,2026-03-25,,,,125
 madrid_bloque,2026-11-27,,,,106
 madrid_bloque,2026-08-12,,,,101
 madrid_bloque,2026-08-25,,,,101
-madrid_modelo_x,BMW R 1300 RT,,,358,291
-madrid_modelo_x,CFMoto 1000MT-X,,,,149
+madrid_modelo_x,BMW R 1300 RT,,,389,291
+madrid_modelo_x,CFMoto 1000MT-X,,,,150
 madrid_modelo_x,BMW F 450 GS,,,,136
-madrid_modelo_x,Yamaha NMAX 125,74,201,342,128
-madrid_modelo_x,BMW R 1300 GS,162,75,128,109
-madrid_modelo_x,Piaggio LIBERTY 125 ABS,36,106,31,89
-madrid_modelo_x,BMW R 1300 GS ADVENTURE,,28,84,88
-madrid_modelo_x,Peugeot KISBEE M,,,62,80
+madrid_modelo_x,Yamaha NMAX 125,80,203,345,130
+madrid_modelo_x,BMW R 1300 GS,164,75,128,109
+madrid_modelo_x,Piaggio LIBERTY 125 ABS,40,165,31,90
+madrid_modelo_x,BMW R 1300 GS ADVENTURE,,29,85,88
+madrid_modelo_x,Peugeot KISBEE M,,,62,87
 madrid_modelo_x_a13,BMW R 1300 RT,,,,220
-madrid_municipio,Madrid,,,15.3,1938
-madrid_municipio,Navas del Rey,,,98.4,861
-madrid_municipio,Pozuelo de Alarcón,,,40.6,200
-madrid_municipio,Rozas de Madrid. Las,,,30.5,136
-madrid_perfil,precio medio (X / D),,,9579,6273
-madrid_perfil,% <=125 cc (X / D),,,33.2,48.6
-madrid_perfil,% >700 cc (X / D),,,38.0,20.1
+madrid_municipio,Madrid,,,15.3,1993
+madrid_municipio,Navas del Rey,,,98.4,877
+madrid_municipio,Pozuelo de Alarcón,,,39.9,204
+madrid_municipio,Rozas de Madrid. Las,,,30.2,138
+madrid_perfil,precio medio (X / D),,,9460,6274
+madrid_perfil,% <=125 cc (X / D),,,34.2,48.7
+madrid_perfil,% >700 cc (X / D),,,37.1,20.0

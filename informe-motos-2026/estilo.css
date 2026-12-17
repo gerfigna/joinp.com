@@ -1025,6 +1025,37 @@ table caption {
 }
 .volver-arriba:hover { background: var(--tinta); color: var(--hoja); }
 
+/* change log: small, below the footer line */
+.diario {
+  margin-top: 1.5rem;
+  font-size: 0.78rem;
+  line-height: 1.45;
+}
+.diario h2 {
+  margin: 0 0 0.4rem;
+  font-family: var(--titular);
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--tinta-2);
+}
+.diario ol { margin: 0; padding: 0; list-style: none; }
+.diario li { margin-bottom: 0.45rem; }
+.diario-version { font-weight: 600; color: var(--tinta); }
+.diario-actual { font-style: italic; }
+.diario a { color: var(--senal); }
+
+/* frozen copy of an older version: notice on top of the sheet */
+.aviso-version {
+  margin: 0 0 1rem;
+  padding: 0.55rem 0.8rem;
+  border-left: 4px solid var(--hito);
+  background: var(--lavado);
+  font-size: 0.9rem;
+}
+.aviso-version a { color: var(--senal); font-weight: 600; }
+
 /* --- narrower screens: the route becomes a bar on top of the sheet ----------- */
 
 @media (max-width: 70rem) {
