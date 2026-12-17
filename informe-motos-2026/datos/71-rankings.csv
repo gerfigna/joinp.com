@@ -1,11 +1,11 @@
 lista,puesto,marca,modelo,tipo,carne,pais,precio,primera,inicio,nueva,u2025,u2026,var,cuota
 marcas,0,,,,,,,,,,217119,256770,18,100.0
 marcas,1,Honda,,,,JP,6242,,,,50316,48573,-3,18.9
-marcas,2,Zontes,,,,CN,3906,,,,18813,36545,94,14.2
+marcas,2,Zontes,,,,CN,3974,,,,18813,36545,94,14.2
 marcas,3,Yamaha,,,,JP,6256,,,,33486,34991,4,13.6
 marcas,4,Voge,,,,CN,6197,,,,15680,20145,28,7.8
 marcas,5,SYM,,,,TW,2759,,,,11911,12779,7,5.0
-marcas,6,Kymco,,,,TW,3239,,,,12989,12384,-5,4.8
+marcas,6,Kymco,,,,TW,3165,,,,12989,12384,-5,4.8
 marcas,7,BMW,,,,DE,17074,,,,12335,11454,-7,4.5
 marcas,8,Kawasaki,,,,JP,9438,,,,8251,7644,-7,3.0
 marcas,9,QJMotor,,,,CN,4329,,,,6277,7354,17,2.9
@@ -58,7 +58,7 @@ tipo:Scooter Trail,7,QJMotor,ATR 125,Scooter Trail,A1,CN,3199,2024-04,2024-10,f,
 tipo:Scooter Trail,8,Kymco,DTX 350,Scooter Trail,A2,TW,4090,2022-02,2022-03,f,515,1039,102,4.0
 tipo:Scooter Trail,9,Voge,SR450X,Scooter Trail,A2,CN,6288,2026-09,2026-09,t,0,751,,2.9
 tipo:Scooter Trail,10,Keeway,XDV 125 EVO PRO,Scooter Trail,A1,CN,3190,2025-03,2025-04,f,520,685,32,2.6
-tipo:Trail,0,,,,,,,,,,35837,46039,28,100.0
+tipo:Trail,0,,,,,,,,,,35837,46040,28,100.0
 tipo:Trail,1,Voge,DS800X RALLY,Trail,A,CN,7888,2025-07,2025-08,f,1042,5376,416,11.7
 tipo:Trail,2,Voge,DS900X,Trail,"A2, A",CN,9192,2024-04,2024-04,f,5082,3396,-33,7.4
 tipo:Trail,3,Voge,625DSX,Trail,"A2, A",CN,6592,2025-03,2025-03,f,1855,2294,24,5.0
@@ -68,7 +68,7 @@ tipo:Trail,6,Honda,XL750 Transalp,Trail,"A2, A",JP,9990,2023-02,2023-02,f,1377,1
 tipo:Trail,7,BMW,R 1300 GS,Trail,A,DE,22230,2023-10,2023-10,f,1800,1734,-4,3.8
 tipo:Trail,8,CFMoto,450MT,Trail,A2,CN,5995,2024-05,2024-06,f,869,1579,82,3.4
 tipo:Trail,9,Honda,NX500,Trail,A2,JP,6450,2022-01,2022-01,f,2027,1276,-37,2.8
-tipo:Trail,10,Voge,DS525X,Trail,A2,CN,5392,2023-06,2023-06,f,1282,1206,-6,2.6
+tipo:Trail,10,Kove,800 X PRO,Trail,"A2, A",CN,7999,2024-06,2024-06,f,503,1260,150,2.7
 tipo:Naked,0,,,,,,,,,,25932,27017,4,100.0
 tipo:Naked,1,Yamaha,MT-07,Naked,"A2, A",JP,7799,2022-01,2022-01,f,2368,2238,-5,8.3
 tipo:Naked,2,Kawasaki,Z900,Naked,"A2, A",JP,10235,2022-01,2022-01,f,2410,1744,-28,6.5
@@ -96,9 +96,9 @@ tipo:Sport Turismo,1,Honda,NC 750 X,Sport Turismo,"A2, A",JP,9090,2022-01,2022-0
 tipo:Sport Turismo,2,BMW,R 1300 RT,Sport Turismo,A,DE,25060,2025-05,2025-05,f,783,959,22,10.3
 tipo:Sport Turismo,3,Yamaha,TRACER 700,Sport Turismo,"A2, A",JP,9999,2022-01,2022-01,f,454,959,111,10.3
 tipo:Sport Turismo,4,Yamaha,Tracer 9 GT,Sport Turismo,A,JP,16390,2022-01,2022-01,f,1173,849,-28,9.2
-tipo:Sport Turismo,5,Kove,KOVE 800 X GT,Sport Turismo,"A2, A",CN,7999,2026-01,2026-03,t,0,704,,7.6
+tipo:Sport Turismo,5,Kove,800 X GT,Sport Turismo,"A2, A",CN,7999,2026-01,2026-03,t,0,704,,7.6
 tipo:Sport Turismo,6,BMW,F 900 XR,Sport Turismo,"A2, A",DE,12950,2022-01,2022-01,f,751,568,-24,6.1
-tipo:Sport Turismo,7,Zontes,703T,Sport Turismo,"A2, A",CN,,2026-08,2026-08,t,0,459,,5.0
+tipo:Sport Turismo,7,Zontes,703T,Sport Turismo,"A2, A",CN,7288,2026-08,2026-08,t,0,459,,5.0
 tipo:Sport Turismo,8,Honda,NT1100,Sport Turismo,A,JP,15600,2022-01,2022-01,f,613,440,-28,4.7
 tipo:Sport Turismo,9,BMW,S 1000 XR,Sport Turismo,A,DE,18800,2022-01,2022-01,f,417,388,-7,4.2
 tipo:Sport Turismo,10,Kawasaki,VERSYS 650,Sport Turismo,"A2, A",JP,9050,2022-01,2022-01,f,642,370,-42,4.0
