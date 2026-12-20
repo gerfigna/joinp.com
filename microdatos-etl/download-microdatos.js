@@ -29,7 +29,7 @@ async function fetchZipUrls() {
   let m;
   while ((m = re.exec(listMatch[1])) !== null) {
     const raw = m[1];
-    const url = raw.startsWith('http') ? raw : `https://www.dgt.es${raw}`;
+    const url = new URL(raw, LISTING_URL).href;
     if (!seen.has(url)) { seen.add(url); urls.push(url); }
   }
   return urls;

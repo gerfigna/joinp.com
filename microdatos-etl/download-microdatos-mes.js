@@ -84,7 +84,7 @@ async function fetchDailyZipUrls(year, month) {
     const raw = m[1];
     const ym = (raw.match(/export_mat_(\d{6})\d{2}\.zip/) || [])[1];
     if (ym && ym > `${year}${month}`) complete = true;
-    const resolved = raw.startsWith('http') ? raw : `https://www.dgt.es${raw}`;
+    const resolved = new URL(raw, 'https://www.dgt.es/menusecundario/dgt-en-cifras/matraba-listados/matriculaciones-automoviles-diario.html').href;
     if (resolved.includes(prefix) && !seen.has(resolved)) {
       seen.add(resolved);
       urls.push(resolved);
