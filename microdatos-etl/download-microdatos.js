@@ -129,8 +129,33 @@ function writeMetadata() {
   console.log(`  Metadata written: ${metaPath}`);
 }
 
+// Fallback when the listing page is down: build direct ZIP URLs for every day
+// after the last processed date (up to today). Days not yet published return 404.
+function candidateZipUrls() {
+  const last = findLastDataDate();
+  const start = last ? new Date(`${last}T00:00:00Z`) : new Date(Date.now() - 30 * 86400000);
+  start.setUTCDate(start.getUTCDate() + 1);
+  const today = new Date();
+  const urls = [];
+  for (const d = start; d <= today; d.setUTCDate(d.getUTCDate() + 1)) {
+    const y = d.getUTCFullYear();
+    const m = String(d.getUTCMonth() + 1).padStart(2, '0');
+    const day = String(d.getUTCDate()).padStart(2, '0');
+    urls.push(`https://www.dgt.es/microdatos/salida/${y}/${d.getUTCMonth() + 1}/vehiculos/matriculaciones/export_mat_${y}${m}${day}.zip`);
+  }
+  return urls;
+}
+
 async function main() {
-  const urls = await fetchZipUrls();
+  let urls;
+  let fromFallback = false;
+  try {
+    urls = await fetchZipUrls();
+  } catch (e) {
+    console.warn(`Listing unavailable (${e.message}); falling back to direct ZIP URLs`);
+    urls = candidateZipUrls();
+    fromFallback = true;
+  }
   console.log(`Found ${urls.length} ZIP URL(s)`);
 
   const processedMonths = new Set();
@@ -146,7 +171,13 @@ async function main() {
     }
 
     console.log(`Downloading: ${url}`);
-    const zipBuf = await httpGet(url);
+    let zipBuf;
+    try {
+      zipBuf = await httpGet(url);
+    } catch (e) {
+      if (fromFallback && /HTTP 404/.test(e.message)) { console.log('  Not published yet (404) — skipping'); continue; }
+      throw e;
+    }
     console.log(`  Received ${zipBuf.length} bytes`);
 
     const txt = extractTxtFromZip(zipBuf);
