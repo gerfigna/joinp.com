@@ -1,170 +1,170 @@
 lista,puesto,marca,modelo,tipo,carne,pais,precio,primera,inicio,nueva,u2025,u2026,var,cuota
-marcas,0,,,,,,,,,,225216,265312,18,100.0
-marcas,1,Honda,,,,JP,6251,,,,52012,50038,-4,18.9
-marcas,2,Zontes,,,,CN,3985,,,,19536,37830,94,14.3
-marcas,3,Yamaha,,,,JP,6270,,,,34466,35971,4,13.6
-marcas,4,Voge,,,,CN,6164,,,,16528,21059,27,7.9
-marcas,5,SYM,,,,TW,2761,,,,12276,13117,7,4.9
-marcas,6,Kymco,,,,TW,3163,,,,13393,12758,-5,4.8
-marcas,7,BMW,,,,DE,17072,,,,12788,11728,-8,4.4
-marcas,8,Kawasaki,,,,JP,9419,,,,8565,7934,-7,3.0
-marcas,9,QJMotor,,,,CN,4337,,,,6547,7649,17,2.9
-marcas,10,Piaggio,,,,IT,4054,,,,6515,6456,-1,2.4
-marcas,11,KTM,,,,AT,9226,,,,2969,5026,69,1.9
-marcas,12,Rieju,,,,ES,4051,,,,1775,4745,167,1.8
-marcas,13,CFMoto,,,,CN,6929,,,,1471,4578,211,1.7
-marcas,14,Suzuki,,,,JP,6506,,,,2044,4049,98,1.5
-marcas,15,Aprilia,,,,IT,5002,,,,2674,3571,34,1.3
-modelos,0,,,,,,,,,,225216,265312,18,100.0
-modelos,1,Yamaha,NMAX 125,Scooter,A1,JP,3599,2022-01,2022-01,f,12335,13232,7,5.0
-modelos,2,Zontes,125X,Scooter,A1,CN,2688,2026-04,2026-04,t,0,10826,,4.1
-modelos,3,Honda,PCX 125,Scooter,A1,JP,3499,2022-01,2022-01,f,9449,10472,11,3.9
-modelos,4,Zontes,368G,Scooter Trail,A2,CN,4888,2025-01,2025-01,f,7296,9096,25,3.4
-modelos,5,SYM,SYMPHONY 125,Scooter,A1,TW,2399,2022-01,2022-01,f,6041,6411,6,2.4
-modelos,6,Voge,DS800X RALLY,Trail,A,CN,7888,2025-07,2025-08,f,1180,5466,363,2.1
-modelos,7,Honda,SH125i,Scooter,A1,JP,4190,2022-01,2022-01,f,4740,4885,3,1.8
-modelos,8,Honda,FORZA125,Scooter,A1,JP,5550,2022-01,2022-01,f,5183,4775,-8,1.8
-modelos,9,Zontes,125V,Scooter,A1,CN,3290,2026-08,2026-08,t,0,4347,,1.6
-modelos,10,Honda,ADV 350,Scooter Trail,A2,JP,6740,2022-01,2022-01,f,4554,4258,-6,1.6
-modelos,11,Yamaha,XMAX 125,Scooter,A1,JP,5499,2022-01,2022-01,f,4171,3902,-6,1.5
-modelos,12,Kymco,AGILITY S,Scooter,A1,TW,2450,2023-05,2023-06,f,3842,3713,-3,1.4
-modelos,13,Voge,DS900X,Trail,"A2, A",CN,9192,2024-04,2024-04,f,5279,3481,-34,1.3
-modelos,14,SYM,JET 14,Scooter,A1,TW,2299,2022-01,2022-01,f,3087,3155,2,1.2
-modelos,15,Honda,VISION 110,Scooter,A1,JP,2599,2022-01,2022-01,f,2528,3002,19,1.1
-modelos,16,Yamaha,RayZR 125,Scooter,A1,JP,2399,2024-05,2024-05,f,2969,2741,-8,1.0
-modelos,17,Honda,ADV 750,Scooter Trail,"A2, A",JP,13500,2022-01,2022-01,f,2824,2345,-17,0.9
-modelos,18,Voge,625DSX,Trail,"A2, A",CN,6592,2025-03,2025-03,f,2026,2339,15,0.9
-modelos,19,Yamaha,MT-07,Naked,"A2, A",JP,7799,2022-01,2022-01,f,2458,2288,-7,0.9
-modelos,20,Yamaha,XMAX 300,Scooter,A2,JP,6499,2022-01,2022-01,f,2308,2239,-3,0.8
-tipo:Scooter,0,,,,,,,,,,99620,117515,18,100.0
-tipo:Scooter,1,Yamaha,NMAX 125,Scooter,A1,JP,3599,2022-01,2022-01,f,12335,13232,7,11.3
-tipo:Scooter,2,Zontes,125X,Scooter,A1,CN,2688,2026-04,2026-04,t,0,10826,,9.2
-tipo:Scooter,3,Honda,PCX 125,Scooter,A1,JP,3499,2022-01,2022-01,f,9449,10472,11,8.9
-tipo:Scooter,4,SYM,SYMPHONY 125,Scooter,A1,TW,2399,2022-01,2022-01,f,6041,6411,6,5.5
-tipo:Scooter,5,Honda,SH125i,Scooter,A1,JP,4190,2022-01,2022-01,f,4740,4885,3,4.2
-tipo:Scooter,6,Honda,FORZA125,Scooter,A1,JP,5550,2022-01,2022-01,f,5183,4775,-8,4.1
-tipo:Scooter,7,Zontes,125V,Scooter,A1,CN,3290,2026-08,2026-08,t,0,4347,,3.7
-tipo:Scooter,8,Yamaha,XMAX 125,Scooter,A1,JP,5499,2022-01,2022-01,f,4171,3902,-6,3.3
-tipo:Scooter,9,Kymco,AGILITY S,Scooter,A1,TW,2450,2023-05,2023-06,f,3842,3713,-3,3.2
-tipo:Scooter,10,SYM,JET 14,Scooter,A1,TW,2299,2022-01,2022-01,f,3087,3155,2,2.7
-tipo:Scooter Trail,0,,,,,,,,,,22240,27084,22,100.0
-tipo:Scooter Trail,1,Zontes,368G,Scooter Trail,A2,CN,4888,2025-01,2025-01,f,7296,9096,25,33.6
-tipo:Scooter Trail,2,Honda,ADV 350,Scooter Trail,A2,JP,6740,2022-01,2022-01,f,4554,4258,-6,15.7
-tipo:Scooter Trail,3,Honda,ADV 750,Scooter Trail,"A2, A",JP,13500,2022-01,2022-01,f,2824,2345,-17,8.7
-tipo:Scooter Trail,4,Aprilia,SR GT 125,Scooter Trail,A1,IT,3350,2022-02,2022-02,f,1183,1749,48,6.5
-tipo:Scooter Trail,5,Kymco,DTX 125,Scooter Trail,A1,TW,3690,2022-01,2022-03,f,1075,1571,46,5.8
-tipo:Scooter Trail,6,Voge,SR1ADV,Scooter Trail,A1,CN,2992,2024-04,2024-05,f,1481,1267,-14,4.7
-tipo:Scooter Trail,7,QJMotor,ATR 125,Scooter Trail,A1,CN,3199,2024-04,2024-10,f,1086,1184,9,4.4
-tipo:Scooter Trail,8,Kymco,DTX 350,Scooter Trail,A2,TW,4090,2022-02,2022-03,f,532,1062,100,3.9
-tipo:Scooter Trail,9,Voge,SR450X,Scooter Trail,A2,CN,6288,2026-09,2026-09,t,0,956,,3.5
-tipo:Scooter Trail,10,Keeway,XDV 125 EVO PRO,Scooter Trail,A1,CN,3190,2025-03,2025-04,f,552,697,26,2.6
-tipo:Trail,0,,,,,,,,,,37578,47446,26,100.0
-tipo:Trail,1,Voge,DS800X RALLY,Trail,A,CN,7888,2025-07,2025-08,f,1180,5466,363,11.5
-tipo:Trail,2,Voge,DS900X,Trail,"A2, A",CN,9192,2024-04,2024-04,f,5279,3481,-34,7.3
-tipo:Trail,3,Voge,625DSX,Trail,"A2, A",CN,6592,2025-03,2025-03,f,2026,2339,15,4.9
-tipo:Trail,4,Rieju,RALLY 307,Trail,A2,ES,4499,2025-10,2025-10,t,259,2112,715,4.5
-tipo:Trail,5,Yamaha,XTZ 700 Tenere,Trail,"A2, A",JP,11199,2022-01,2022-01,f,1851,1963,6,4.1
-tipo:Trail,6,Honda,XL750 Transalp,Trail,"A2, A",JP,9990,2023-02,2023-02,f,1442,1793,24,3.8
-tipo:Trail,7,BMW,R 1300 GS,Trail,A,DE,22230,2023-10,2023-10,f,1873,1778,-5,3.7
-tipo:Trail,8,CFMoto,450MT,Trail,A2,CN,5995,2024-05,2024-06,f,903,1624,80,3.4
-tipo:Trail,9,Honda,NX500,Trail,A2,JP,6450,2022-01,2022-01,f,2087,1333,-36,2.8
-tipo:Trail,10,Kove,800 X PRO,Trail,"A2, A",CN,7999,2024-06,2024-06,f,571,1312,130,2.8
-tipo:Naked,0,,,,,,,,,,26920,28133,5,100.0
-tipo:Naked,1,Yamaha,MT-07,Naked,"A2, A",JP,7799,2022-01,2022-01,f,2458,2288,-7,8.1
-tipo:Naked,2,Kawasaki,Z900,Naked,"A2, A",JP,10235,2022-01,2022-01,f,2513,1809,-28,6.4
-tipo:Naked,3,Voge,R125S,Naked,A1,CN,3999,2026-05,2026-05,t,0,1447,,5.1
-tipo:Naked,4,Voge,R125,Naked,A1,CN,3087,2023-03,2023-03,f,1578,1379,-13,4.9
-tipo:Naked,5,Yamaha,MT-125,Naked,A1,JP,5499,2022-01,2022-01,f,1226,1363,11,4.8
-tipo:Naked,6,Yamaha,MT-09,Naked,"A2, A",JP,11299,2022-01,2022-01,f,1335,1164,-13,4.1
-tipo:Naked,7,Honda,CB750 Hornet,Naked,"A2, A",JP,8350,2022-11,2022-11,f,1056,982,-7,3.5
-tipo:Naked,8,Honda,CB650RA,Naked,"A2, A",JP,9100,2022-01,2022-01,f,1604,966,-40,3.4
-tipo:Naked,9,Rieju,NKD 125,Naked,A1,ES,3149,2026-02,2026-02,t,0,945,,3.4
-tipo:Naked,10,Zontes,ZT125-G1,Naked,A1,CN,3287,2023-01,2023-01,f,1008,921,-9,3.3
-tipo:Deportiva RR,0,,,,,,,,,,7970,9737,22,100.0
-tipo:Deportiva RR,1,Zontes,703RR,Deportiva RR,"A2, A",CN,7688,2025-05,2025-05,f,856,1398,63,14.4
-tipo:Deportiva RR,2,Honda,CBR 650 R,Deportiva RR,"A2, A",JP,11000,2022-01,2022-01,f,1171,1035,-12,10.6
-tipo:Deportiva RR,3,Yamaha,R125,Deportiva RR,A1,JP,5799,2022-01,2022-01,f,550,712,29,7.3
-tipo:Deportiva RR,4,Kawasaki,NINJA ZX-6R,Deportiva RR,A,JP,13395,2023-10,2023-11,f,578,526,-9,5.4
-tipo:Deportiva RR,5,CFMoto,675SR-R,Deportiva RR,"A2, A",CN,7995,2025-05,2025-12,t,39,520,1233,5.3
-tipo:Deportiva RR,6,Yamaha,YZF-R9,Deportiva RR,"A2, A",JP,16000,2025-05,2025-07,f,128,517,304,5.3
-tipo:Deportiva RR,7,Kawasaki,NINJA 650,Deportiva RR,"A2, A",JP,8585,2022-01,2022-01,f,524,419,-20,4.3
-tipo:Deportiva RR,8,Kawasaki,NINJA ZX-4R,Deportiva RR,"A2, A",JP,9450,2023-09,2023-10,f,335,394,18,4.0
-tipo:Deportiva RR,9,Honda,CBR500,Deportiva RR,A2,JP,7250,2022-01,2022-01,f,442,368,-17,3.8
-tipo:Deportiva RR,10,Yamaha,R7,Deportiva RR,"A2, A",JP,10499,2022-01,2022-01,f,155,361,133,3.7
-tipo:Sport Turismo,0,,,,,,,,,,9285,9570,3,100.0
-tipo:Sport Turismo,1,Honda,NC 750 X,Sport Turismo,"A2, A",JP,9090,2022-01,2022-01,f,1406,1083,-23,11.3
-tipo:Sport Turismo,2,BMW,R 1300 RT,Sport Turismo,A,DE,25060,2025-05,2025-05,f,856,983,15,10.3
-tipo:Sport Turismo,3,Yamaha,TRACER 700,Sport Turismo,"A2, A",JP,9999,2022-01,2022-01,f,500,980,96,10.2
-tipo:Sport Turismo,4,Yamaha,Tracer 9 GT,Sport Turismo,A,JP,16390,2022-01,2022-01,f,1219,883,-28,9.2
-tipo:Sport Turismo,5,Kove,800 X GT,Sport Turismo,"A2, A",CN,7999,2026-01,2026-03,t,0,736,,7.7
-tipo:Sport Turismo,6,BMW,F 900 XR,Sport Turismo,"A2, A",DE,12950,2022-01,2022-01,f,775,579,-25,6.1
-tipo:Sport Turismo,7,Zontes,703T,Sport Turismo,"A2, A",CN,7288,2026-08,2026-08,t,0,475,,5.0
-tipo:Sport Turismo,8,Honda,NT1100,Sport Turismo,A,JP,15600,2022-01,2022-01,f,634,451,-29,4.7
-tipo:Sport Turismo,9,BMW,S 1000 XR,Sport Turismo,A,DE,18800,2022-01,2022-01,f,435,399,-8,4.2
-tipo:Sport Turismo,10,Kawasaki,VERSYS 650,Sport Turismo,"A2, A",JP,9050,2022-01,2022-01,f,659,385,-42,4.0
-tipo:Custom,0,,,,,,,,,,7095,7391,4,100.0
-tipo:Custom,1,Zontes,125C,Custom,A1,CN,3087,2024-01,2024-01,f,1737,2208,27,29.9
-tipo:Custom,2,Honda,Rebel 500,Custom,A2,JP,6450,2022-01,2022-01,f,759,658,-13,8.9
-tipo:Custom,3,Kawasaki,ELIMINATOR,Custom,A2,JP,6699,2024-02,2024-02,f,414,433,5,5.9
-tipo:Custom,4,QJMotor,SRV 125,Custom,A1,CN,3299,2023-02,2023-02,f,504,419,-17,5.7
-tipo:Custom,5,Benda,NAPOLEON 125,Custom,A1,CN,4790,2026-01,2026-02,t,0,414,,5.6
-tipo:Custom,6,Kawasaki,VULCAN S,Custom,"A2, A",JP,8260,2022-01,2022-01,f,360,289,-20,3.9
-tipo:Custom,7,Keeway,V-CRUISE,Custom,A1,CN,4390,2022-05,2022-06,f,90,271,201,3.7
-tipo:Custom,8,Cyclone,RA125 PLUS,Custom,A1,CN,3090,2025-06,2025-07,f,67,228,240,3.1
-tipo:Custom,9,Honda,CMX1100,Custom,A,JP,11450,2022-01,2022-01,f,285,187,-34,2.5
-tipo:Custom,10,QJMotor,SRV 12,Custom,A1,CN,3899,2025-08,2025-09,f,53,152,187,2.1
-tipo:Clásica,0,,,,,,,,,,7050,5868,-17,100.0
-tipo:Clásica,1,Honda,GB350S,Clásica,A2,JP,4590,2024-12,2025-01,f,749,707,-6,12.0
-tipo:Clásica,2,Yamaha,XSR-125,Clásica,A1,JP,4999,2022-01,2022-01,f,327,392,20,6.7
-tipo:Clásica,3,Triumph,SPEED 400,Clásica,A2,GB,5745,2024-01,2024-01,f,360,278,-23,4.7
-tipo:Clásica,4,Honda,CL500,Clásica,A2,JP,6100,2023-03,2023-03,f,344,259,-25,4.4
-tipo:Clásica,5,Macbor,ROCKSTER 125 EVO E5+,Clásica,A1,CN,2499,2025-07,2025-07,f,119,217,82,3.7
-tipo:Clásica,6,Kawasaki,Z650RS,Clásica,"A2, A",JP,8399,2022-01,2022-01,f,306,216,-29,3.7
-tipo:Clásica,7,Macbor,ROCKSTER FLAT 125 EVO,Clásica,A1,CN,2599,2025-07,2025-08,f,116,200,72,3.4
-tipo:Clásica,8,Macbor,EIGHT MILE 125 LC,Clásica,A1,HK,3299,2023-10,2024-01,f,100,194,94,3.3
-tipo:Clásica,9,Triumph,SCRAMBLER 400 X,Clásica,A2,GB,6445,2024-01,2024-01,f,312,175,-44,3.0
-tipo:Clásica,10,Yamaha,XSR-900,Clásica,"A2, A",JP,12299,2022-05,2022-10,f,287,171,-40,2.9
-tipo:Off-road,0,,,,,,,,,,3636,6807,87,100.0
-tipo:Off-road,1,Yamaha,WR125,Off-road,A1,JP,4699,2026-01,2026-02,t,0,789,,11.6
-tipo:Off-road,2,KTM,KTM 300 EXC,Off-road,A2,AT,11195,2022-01,2022-01,f,339,729,115,10.7
-tipo:Off-road,3,Honda,CRF 300 L,Off-road,A2,JP,6050,2022-01,2022-01,f,366,394,8,5.8
-tipo:Off-road,4,Rieju,MRT 125,Off-road,A1,ES,,2022-01,2022-01,f,419,358,-15,5.3
-tipo:Off-road,5,Husqvarna,HUSQVARNA TE 300,Off-road,A2,AT,11395,2022-01,2022-01,f,112,337,201,5.0
-tipo:Off-road,6,KTM,KTM 390 ENDURO R,Off-road,A2,AT,6399,2025-09,2025-09,f,75,284,279,4.2
-tipo:Off-road,7,Rieju,MR 300,Off-road,A2,ES,,2022-01,2022-01,f,215,230,7,3.4
-tipo:Off-road,8,Suzuki,DR-Z400,Off-road,A2,JP,8999,2025-09,2025-11,t,41,217,429,3.2
-tipo:Off-road,9,Sherco,300 SE-R,Off-road,A2,FR,,2022-01,2022-01,f,139,215,55,3.2
-tipo:Off-road,10,KTM,KTM 125 ENDURO,Off-road,A1,AT,5499,2025-09,2025-09,f,74,201,172,3.0
-a2_serie,0,,,,,,,,,,46335,53390,15,100.0
-a2_serie,1,Zontes,368G,Scooter Trail,A2,CN,4888,2025-01,2025-01,f,7296,9096,25,17.0
-a2_serie,2,Honda,ADV 350,Scooter Trail,A2,JP,6740,2022-01,2022-01,f,4554,4258,-6,8.0
-a2_serie,3,Yamaha,XMAX 300,Scooter,A2,JP,6499,2022-01,2022-01,f,2308,2239,-3,4.2
-a2_serie,4,Rieju,RALLY 307,Trail,A2,ES,4499,2025-10,2025-10,t,259,2112,715,4.0
-a2_serie,5,CFMoto,450MT,Trail,A2,CN,5995,2024-05,2024-06,f,903,1624,80,3.0
-a2_serie,6,Honda,FORZA 350,Scooter,A2,JP,6500,2022-01,2022-01,f,2083,1602,-23,3.0
-a2_serie,7,Yamaha,TMAX 560,Scooter,A2,JP,14299,2022-01,2022-01,f,1635,1574,-4,2.9
-a2_serie,8,Honda,NX500,Trail,A2,JP,6450,2022-01,2022-01,f,2087,1333,-36,2.5
-a2_serie,9,Voge,DS525X,Trail,A2,CN,5392,2023-06,2023-06,f,1380,1240,-10,2.3
-a2_serie,10,Honda,SH350i,Scooter,A2,JP,6400,2022-01,2022-01,f,1291,1122,-13,2.1
-251-500,0,,,,,,,,,,18107,23170,28,100.0
-251-500,1,Rieju,RALLY 307,Trail,A2,ES,4499,2025-10,2025-10,t,259,2112,715,9.1
-251-500,2,CFMoto,450MT,Trail,A2,CN,5995,2024-05,2024-06,f,903,1624,80,7.0
-251-500,3,Honda,NX500,Trail,A2,JP,6450,2022-01,2022-01,f,2087,1333,-36,5.8
-251-500,4,Voge,DS525X,Trail,A2,CN,5392,2023-06,2023-06,f,1380,1240,-10,5.4
-251-500,5,KTM,KTM 300 EXC,Off-road,A2,AT,11195,2022-01,2022-01,f,339,729,115,3.1
-251-500,6,Honda,GB350S,Clásica,A2,JP,4590,2024-12,2025-01,f,749,707,-6,3.1
-251-500,7,BMW,F 450 GS,Trail,A2,DE,7390,2026-03,2026-03,t,0,667,,2.9
-251-500,8,Honda,Rebel 500,Custom,A2,JP,6450,2022-01,2022-01,f,759,658,-13,2.8
-251-500,9,Kawasaki,KLE500,Trail,A2,JP,6500,2026-02,2026-02,t,0,615,,2.7
-251-500,10,KTM,KTM 390 ADVENTURE R,Trail,A2,AT,7499,2025-08,2025-08,f,180,589,227,2.5
-trail_125,0,,,,,,,,,,3011,4848,61,100.0
-trail_125,1,Macbor,MONTANA XR1 125 EVO,Trail,A1,CN,3499,2024-12,2025-04,f,640,855,34,17.6
-trail_125,2,Cyclone,RX2,Trail,A1,CN,3999,2026-05,2026-05,t,0,694,,14.3
-trail_125,3,MH Motorcycles,TRAY,Trail,A1,CN,3495,2023-03,2023-03,f,685,521,-24,10.7
-trail_125,4,Rieju,AVENTURA 125,Trail,A1,ES,3993,2023-03,2023-03,f,356,463,30,9.6
-trail_125,5,Mitt,TY125T-26G,Trail,A1,CN,3195,2026-03,2026-04,t,0,459,,9.5
-trail_125,6,Aprilia,RX 125,Trail,A1,IT,4450,2022-01,2022-01,f,246,310,26,6.4
-trail_125,7,QJMotor,SRT 125 DX,Trail,A1,CN,,2026-07,2026-07,t,0,298,,6.1
-trail_125,8,Mitt,TY125T-26F,Trail,A1,CN,3945,2023-06,2023-07,f,249,281,13,5.8
-trail_125,9,Mitt,TY125T-58E,Trail,A1,CN,3945,2025-09,2025-09,f,63,257,308,5.3
-trail_125,10,Next,NX CROSS 125I,Trail,A1,CN,2999,2025-09,2025-10,t,52,225,333,4.6
+marcas,0,,,,,,,,,,227921,268576,18,100.0
+marcas,1,Honda,,,,JP,6253,,,,52588,50522,-4,18.8
+marcas,2,Zontes,,,,CN,3984,,,,19756,38270,94,14.2
+marcas,3,Yamaha,,,,JP,6272,,,,34787,36365,5,13.5
+marcas,4,Voge,,,,CN,6150,,,,16809,21351,27,7.9
+marcas,5,SYM,,,,TW,2754,,,,12403,13224,7,4.9
+marcas,6,Kymco,,,,TW,3164,,,,13498,12871,-5,4.8
+marcas,7,BMW,,,,DE,17087,,,,12992,11909,-8,4.4
+marcas,8,Kawasaki,,,,JP,9416,,,,8654,8054,-7,3.0
+marcas,9,QJMotor,,,,CN,4343,,,,6633,7735,17,2.9
+marcas,10,Piaggio,,,,IT,4055,,,,6579,6517,-1,2.4
+marcas,11,KTM,,,,AT,9239,,,,3034,5096,68,1.9
+marcas,12,Rieju,,,,ES,4049,,,,1794,4812,168,1.8
+marcas,13,CFMoto,,,,CN,6923,,,,1485,4618,211,1.7
+marcas,14,Suzuki,,,,JP,6509,,,,2086,4091,96,1.5
+marcas,15,Aprilia,,,,IT,5013,,,,2710,3617,33,1.3
+modelos,0,,,,,,,,,,227921,268576,18,100.0
+modelos,1,Yamaha,NMAX 125,Scooter,A1,JP,3599,2022-01,2022-01,f,12424,13394,8,5.0
+modelos,2,Zontes,125X,Scooter,A1,CN,2688,2026-04,2026-04,t,0,11000,,4.1
+modelos,3,Honda,PCX 125,Scooter,A1,JP,3499,2022-01,2022-01,f,9550,10504,10,3.9
+modelos,4,Zontes,368G,Scooter Trail,A2,CN,4888,2025-01,2025-01,f,7344,9156,25,3.4
+modelos,5,SYM,SYMPHONY 125,Scooter,A1,TW,2399,2022-01,2022-01,f,6109,6456,6,2.4
+modelos,6,Voge,DS800X RALLY,Trail,A,CN,7888,2025-07,2025-08,f,1231,5496,346,2.0
+modelos,7,Honda,SH125i,Scooter,A1,JP,4190,2022-01,2022-01,f,4779,4916,3,1.8
+modelos,8,Honda,FORZA125,Scooter,A1,JP,5550,2022-01,2022-01,f,5231,4829,-8,1.8
+modelos,9,Zontes,125V,Scooter,A1,CN,3290,2026-08,2026-08,t,0,4393,,1.6
+modelos,10,Honda,ADV 350,Scooter Trail,A2,JP,6740,2022-01,2022-01,f,4605,4310,-6,1.6
+modelos,11,Yamaha,XMAX 125,Scooter,A1,JP,5499,2022-01,2022-01,f,4208,3930,-7,1.5
+modelos,12,Kymco,AGILITY S,Scooter,A1,TW,2450,2023-05,2023-06,f,3872,3730,-4,1.4
+modelos,13,Voge,DS900X,Trail,"A2, A",CN,9192,2024-04,2024-04,f,5348,3501,-35,1.3
+modelos,14,SYM,JET 14,Scooter,A1,TW,2299,2022-01,2022-01,f,3109,3180,2,1.2
+modelos,15,Honda,VISION 110,Scooter,A1,JP,2599,2022-01,2022-01,f,2549,3028,19,1.1
+modelos,16,Yamaha,RayZR 125,Scooter,A1,JP,2399,2024-05,2024-05,f,2996,2756,-8,1.0
+modelos,17,Honda,ADV 750,Scooter Trail,"A2, A",JP,13500,2022-01,2022-01,f,2864,2363,-17,0.9
+modelos,18,Voge,625DSX,Trail,"A2, A",CN,6592,2025-03,2025-03,f,2068,2355,14,0.9
+modelos,19,Yamaha,MT-07,Naked,"A2, A",JP,7799,2022-01,2022-01,f,2491,2307,-7,0.9
+modelos,20,Piaggio,LIBERTY 125 ABS,Scooter,A1,IT,2999,2022-01,2022-01,f,2463,2249,-9,0.8
+tipo:Scooter,0,,,,,,,,,,100531,118728,18,100.0
+tipo:Scooter,1,Yamaha,NMAX 125,Scooter,A1,JP,3599,2022-01,2022-01,f,12424,13394,8,11.3
+tipo:Scooter,2,Zontes,125X,Scooter,A1,CN,2688,2026-04,2026-04,t,0,11000,,9.3
+tipo:Scooter,3,Honda,PCX 125,Scooter,A1,JP,3499,2022-01,2022-01,f,9550,10504,10,8.8
+tipo:Scooter,4,SYM,SYMPHONY 125,Scooter,A1,TW,2399,2022-01,2022-01,f,6109,6456,6,5.4
+tipo:Scooter,5,Honda,SH125i,Scooter,A1,JP,4190,2022-01,2022-01,f,4779,4916,3,4.1
+tipo:Scooter,6,Honda,FORZA125,Scooter,A1,JP,5550,2022-01,2022-01,f,5231,4829,-8,4.1
+tipo:Scooter,7,Zontes,125V,Scooter,A1,CN,3290,2026-08,2026-08,t,0,4393,,3.7
+tipo:Scooter,8,Yamaha,XMAX 125,Scooter,A1,JP,5499,2022-01,2022-01,f,4208,3930,-7,3.3
+tipo:Scooter,9,Kymco,AGILITY S,Scooter,A1,TW,2450,2023-05,2023-06,f,3872,3730,-4,3.1
+tipo:Scooter,10,SYM,JET 14,Scooter,A1,TW,2299,2022-01,2022-01,f,3109,3180,2,2.7
+tipo:Scooter Trail,0,,,,,,,,,,22471,27442,22,100.0
+tipo:Scooter Trail,1,Zontes,368G,Scooter Trail,A2,CN,4888,2025-01,2025-01,f,7344,9156,25,33.4
+tipo:Scooter Trail,2,Honda,ADV 350,Scooter Trail,A2,JP,6740,2022-01,2022-01,f,4605,4310,-6,15.7
+tipo:Scooter Trail,3,Honda,ADV 750,Scooter Trail,"A2, A",JP,13500,2022-01,2022-01,f,2864,2363,-17,8.6
+tipo:Scooter Trail,4,Aprilia,SR GT 125,Scooter Trail,A1,IT,3350,2022-02,2022-02,f,1203,1762,46,6.4
+tipo:Scooter Trail,5,Kymco,DTX 125,Scooter Trail,A1,TW,3690,2022-01,2022-03,f,1080,1580,46,5.8
+tipo:Scooter Trail,6,Voge,SR1ADV,Scooter Trail,A1,CN,2992,2024-04,2024-05,f,1501,1281,-15,4.7
+tipo:Scooter Trail,7,QJMotor,ATR 125,Scooter Trail,A1,CN,3199,2024-04,2024-10,f,1100,1193,8,4.3
+tipo:Scooter Trail,8,Kymco,DTX 350,Scooter Trail,A2,TW,4090,2022-02,2022-03,f,537,1073,100,3.9
+tipo:Scooter Trail,9,Voge,SR450X,Scooter Trail,A2,CN,6288,2026-09,2026-09,t,0,1022,,3.7
+tipo:Scooter Trail,10,Keeway,XDV 125 EVO PRO,Scooter Trail,A1,CN,3190,2025-03,2025-04,f,558,702,26,2.6
+tipo:Trail,0,,,,,,,,,,38225,48019,26,100.0
+tipo:Trail,1,Voge,DS800X RALLY,Trail,A,CN,7888,2025-07,2025-08,f,1231,5496,346,11.4
+tipo:Trail,2,Voge,DS900X,Trail,"A2, A",CN,9192,2024-04,2024-04,f,5348,3501,-35,7.3
+tipo:Trail,3,Voge,625DSX,Trail,"A2, A",CN,6592,2025-03,2025-03,f,2068,2355,14,4.9
+tipo:Trail,4,Rieju,RALLY 307,Trail,A2,ES,4499,2025-10,2025-10,t,264,2134,708,4.4
+tipo:Trail,5,Yamaha,XTZ 700 Tenere,Trail,"A2, A",JP,11199,2022-01,2022-01,f,1878,1976,5,4.1
+tipo:Trail,6,BMW,R 1300 GS,Trail,A,DE,22230,2023-10,2023-10,f,1899,1809,-5,3.8
+tipo:Trail,7,Honda,XL750 Transalp,Trail,"A2, A",JP,9990,2023-02,2023-02,f,1470,1809,23,3.8
+tipo:Trail,8,CFMoto,450MT,Trail,A2,CN,5995,2024-05,2024-06,f,911,1637,80,3.4
+tipo:Trail,9,Honda,NX500,Trail,A2,JP,6450,2022-01,2022-01,f,2121,1349,-36,2.8
+tipo:Trail,10,Kove,800 X PRO,Trail,"A2, A",CN,7999,2024-06,2024-06,f,591,1325,124,2.8
+tipo:Naked,0,,,,,,,,,,27276,28570,5,100.0
+tipo:Naked,1,Yamaha,MT-07,Naked,"A2, A",JP,7799,2022-01,2022-01,f,2491,2307,-7,8.1
+tipo:Naked,2,Kawasaki,Z900,Naked,"A2, A",JP,10235,2022-01,2022-01,f,2542,1831,-28,6.4
+tipo:Naked,3,Voge,R125S,Naked,A1,CN,3999,2026-05,2026-05,t,0,1543,,5.4
+tipo:Naked,4,Yamaha,MT-125,Naked,A1,JP,5499,2022-01,2022-01,f,1235,1390,13,4.9
+tipo:Naked,5,Voge,R125,Naked,A1,CN,3087,2023-03,2023-03,f,1596,1385,-13,4.8
+tipo:Naked,6,Yamaha,MT-09,Naked,"A2, A",JP,11299,2022-01,2022-01,f,1356,1182,-13,4.1
+tipo:Naked,7,Honda,CB750 Hornet,Naked,"A2, A",JP,8350,2022-11,2022-11,f,1077,991,-8,3.5
+tipo:Naked,8,Honda,CB650RA,Naked,"A2, A",JP,9100,2022-01,2022-01,f,1628,977,-40,3.4
+tipo:Naked,9,Rieju,NKD 125,Naked,A1,ES,3149,2026-02,2026-02,t,0,962,,3.4
+tipo:Naked,10,Zontes,ZT125-G1,Naked,A1,CN,3287,2023-01,2023-01,f,1022,933,-9,3.3
+tipo:Deportiva RR,0,,,,,,,,,,8110,9869,22,100.0
+tipo:Deportiva RR,1,Zontes,703RR,Deportiva RR,"A2, A",CN,7688,2025-05,2025-05,f,898,1412,57,14.3
+tipo:Deportiva RR,2,Honda,CBR 650 R,Deportiva RR,"A2, A",JP,11000,2022-01,2022-01,f,1195,1044,-13,10.6
+tipo:Deportiva RR,3,Yamaha,R125,Deportiva RR,A1,JP,5799,2022-01,2022-01,f,552,724,31,7.3
+tipo:Deportiva RR,4,Kawasaki,NINJA ZX-6R,Deportiva RR,A,JP,13395,2023-10,2023-11,f,583,534,-8,5.4
+tipo:Deportiva RR,5,Yamaha,YZF-R9,Deportiva RR,"A2, A",JP,16000,2025-05,2025-07,f,137,530,287,5.4
+tipo:Deportiva RR,6,CFMoto,675SR-R,Deportiva RR,"A2, A",CN,7995,2025-05,2025-12,t,40,525,1213,5.3
+tipo:Deportiva RR,7,Kawasaki,NINJA 650,Deportiva RR,"A2, A",JP,8585,2022-01,2022-01,f,529,424,-20,4.3
+tipo:Deportiva RR,8,Kawasaki,NINJA ZX-4R,Deportiva RR,"A2, A",JP,9450,2023-09,2023-10,f,339,399,18,4.0
+tipo:Deportiva RR,9,Honda,CBR500,Deportiva RR,A2,JP,7250,2022-01,2022-01,f,446,371,-17,3.8
+tipo:Deportiva RR,10,Yamaha,R7,Deportiva RR,"A2, A",JP,10499,2022-01,2022-01,f,156,369,137,3.7
+tipo:Sport Turismo,0,,,,,,,,,,9411,9705,3,100.0
+tipo:Sport Turismo,1,Honda,NC 750 X,Sport Turismo,"A2, A",JP,9090,2022-01,2022-01,f,1416,1099,-22,11.3
+tipo:Sport Turismo,2,BMW,R 1300 RT,Sport Turismo,A,DE,25060,2025-05,2025-05,f,872,998,14,10.3
+tipo:Sport Turismo,3,Yamaha,TRACER 700,Sport Turismo,"A2, A",JP,9999,2022-01,2022-01,f,509,991,95,10.2
+tipo:Sport Turismo,4,Yamaha,Tracer 9 GT,Sport Turismo,A,JP,16390,2022-01,2022-01,f,1228,891,-27,9.2
+tipo:Sport Turismo,5,Kove,800 X GT,Sport Turismo,"A2, A",CN,7999,2026-01,2026-03,t,0,744,,7.7
+tipo:Sport Turismo,6,BMW,F 900 XR,Sport Turismo,"A2, A",DE,12950,2022-01,2022-01,f,787,588,-25,6.1
+tipo:Sport Turismo,7,Zontes,703T,Sport Turismo,"A2, A",CN,7288,2026-08,2026-08,t,0,478,,4.9
+tipo:Sport Turismo,8,Honda,NT1100,Sport Turismo,A,JP,15600,2022-01,2022-01,f,644,455,-29,4.7
+tipo:Sport Turismo,9,BMW,S 1000 XR,Sport Turismo,A,DE,18800,2022-01,2022-01,f,440,406,-8,4.2
+tipo:Sport Turismo,10,Kawasaki,VERSYS 650,Sport Turismo,"A2, A",JP,9050,2022-01,2022-01,f,666,389,-42,4.0
+tipo:Custom,0,,,,,,,,,,7179,7502,4,100.0
+tipo:Custom,1,Zontes,125C,Custom,A1,CN,3087,2024-01,2024-01,f,1758,2238,27,29.8
+tipo:Custom,2,Honda,Rebel 500,Custom,A2,JP,6450,2022-01,2022-01,f,764,666,-13,8.9
+tipo:Custom,3,Kawasaki,ELIMINATOR,Custom,A2,JP,6699,2024-02,2024-02,f,420,439,5,5.9
+tipo:Custom,4,QJMotor,SRV 125,Custom,A1,CN,3299,2023-02,2023-02,f,511,425,-17,5.7
+tipo:Custom,5,Benda,NAPOLEON 125,Custom,A1,CN,4790,2026-01,2026-02,t,0,416,,5.5
+tipo:Custom,6,Kawasaki,VULCAN S,Custom,"A2, A",JP,8260,2022-01,2022-01,f,364,292,-20,3.9
+tipo:Custom,7,Keeway,V-CRUISE,Custom,A1,CN,4390,2022-05,2022-06,f,90,271,201,3.6
+tipo:Custom,8,Cyclone,RA125 PLUS,Custom,A1,CN,3090,2025-06,2025-07,f,70,228,226,3.0
+tipo:Custom,9,Honda,CMX1100,Custom,A,JP,11450,2022-01,2022-01,f,287,189,-34,2.5
+tipo:Custom,10,QJMotor,SRV 12,Custom,A1,CN,3899,2025-08,2025-09,f,53,154,191,2.1
+tipo:Clásica,0,,,,,,,,,,7130,6010,-16,100.0
+tipo:Clásica,1,Honda,GB350S,Clásica,A2,JP,4590,2024-12,2025-01,f,756,711,-6,11.8
+tipo:Clásica,2,Yamaha,XSR-125,Clásica,A1,JP,4999,2022-01,2022-01,f,331,396,20,6.6
+tipo:Clásica,3,Triumph,SPEED 400,Clásica,A2,GB,5745,2024-01,2024-01,f,361,280,-22,4.7
+tipo:Clásica,4,Honda,CL500,Clásica,A2,JP,6100,2023-03,2023-03,f,354,263,-26,4.4
+tipo:Clásica,5,Macbor,ROCKSTER 125 EVO E5+,Clásica,A1,CN,2499,2025-07,2025-07,f,121,219,81,3.6
+tipo:Clásica,6,Kawasaki,Z650RS,Clásica,"A2, A",JP,8399,2022-01,2022-01,f,309,217,-30,3.6
+tipo:Clásica,7,Macbor,ROCKSTER FLAT 125 EVO,Clásica,A1,CN,2599,2025-07,2025-08,f,120,201,68,3.3
+tipo:Clásica,8,Macbor,EIGHT MILE 125 LC,Clásica,A1,HK,3299,2023-10,2024-01,f,103,195,89,3.2
+tipo:Clásica,9,Triumph,SCRAMBLER 400 X,Clásica,A2,GB,6445,2024-01,2024-01,f,314,176,-44,2.9
+tipo:Clásica,10,Yamaha,XSR-900,Clásica,"A2, A",JP,12299,2022-05,2022-10,f,288,175,-39,2.9
+tipo:Off-road,0,,,,,,,,,,3715,6922,86,100.0
+tipo:Off-road,1,Yamaha,WR125,Off-road,A1,JP,4699,2026-01,2026-02,t,0,794,,11.5
+tipo:Off-road,2,KTM,KTM 300 EXC,Off-road,A2,AT,11195,2022-01,2022-01,f,347,741,114,10.7
+tipo:Off-road,3,Honda,CRF 300 L,Off-road,A2,JP,6050,2022-01,2022-01,f,373,401,8,5.8
+tipo:Off-road,4,Rieju,MRT 125,Off-road,A1,ES,,2022-01,2022-01,f,425,363,-15,5.2
+tipo:Off-road,5,Husqvarna,HUSQVARNA TE 300,Off-road,A2,AT,11395,2022-01,2022-01,f,120,348,190,5.0
+tipo:Off-road,6,KTM,KTM 390 ENDURO R,Off-road,A2,AT,6399,2025-09,2025-09,f,82,286,249,4.1
+tipo:Off-road,7,Rieju,MR 300,Off-road,A2,ES,,2022-01,2022-01,f,216,237,10,3.4
+tipo:Off-road,8,Suzuki,DR-Z400,Off-road,A2,JP,8999,2025-09,2025-11,t,45,219,387,3.2
+tipo:Off-road,9,Sherco,300 SE-R,Off-road,A2,FR,,2022-01,2022-01,f,142,216,52,3.1
+tipo:Off-road,10,KTM,KTM 125 ENDURO,Off-road,A1,AT,5499,2025-09,2025-09,f,74,205,177,3.0
+a2_serie,0,,,,,,,,,,46882,54098,15,100.0
+a2_serie,1,Zontes,368G,Scooter Trail,A2,CN,4888,2025-01,2025-01,f,7344,9156,25,16.9
+a2_serie,2,Honda,ADV 350,Scooter Trail,A2,JP,6740,2022-01,2022-01,f,4605,4310,-6,8.0
+a2_serie,3,Yamaha,XMAX 300,Scooter,A2,JP,6499,2022-01,2022-01,f,2327,2247,-3,4.2
+a2_serie,4,Rieju,RALLY 307,Trail,A2,ES,4499,2025-10,2025-10,t,264,2134,708,3.9
+a2_serie,5,CFMoto,450MT,Trail,A2,CN,5995,2024-05,2024-06,f,911,1637,80,3.0
+a2_serie,6,Honda,FORZA 350,Scooter,A2,JP,6500,2022-01,2022-01,f,2096,1617,-23,3.0
+a2_serie,7,Yamaha,TMAX 560,Scooter,A2,JP,14299,2022-01,2022-01,f,1650,1591,-4,2.9
+a2_serie,8,Honda,NX500,Trail,A2,JP,6450,2022-01,2022-01,f,2121,1349,-36,2.5
+a2_serie,9,Voge,DS525X,Trail,A2,CN,5392,2023-06,2023-06,f,1409,1251,-11,2.3
+a2_serie,10,Honda,SH350i,Scooter,A2,JP,6400,2022-01,2022-01,f,1296,1130,-13,2.1
+251-500,0,,,,,,,,,,18415,23572,28,100.0
+251-500,1,Rieju,RALLY 307,Trail,A2,ES,4499,2025-10,2025-10,t,264,2134,708,9.1
+251-500,2,CFMoto,450MT,Trail,A2,CN,5995,2024-05,2024-06,f,911,1637,80,6.9
+251-500,3,Honda,NX500,Trail,A2,JP,6450,2022-01,2022-01,f,2121,1349,-36,5.7
+251-500,4,Voge,DS525X,Trail,A2,CN,5392,2023-06,2023-06,f,1409,1251,-11,5.3
+251-500,5,KTM,KTM 300 EXC,Off-road,A2,AT,11195,2022-01,2022-01,f,347,741,114,3.1
+251-500,6,Honda,GB350S,Clásica,A2,JP,4590,2024-12,2025-01,f,756,711,-6,3.0
+251-500,7,BMW,F 450 GS,Trail,A2,DE,7390,2026-03,2026-03,t,0,677,,2.9
+251-500,8,Honda,Rebel 500,Custom,A2,JP,6450,2022-01,2022-01,f,764,666,-13,2.8
+251-500,9,Kawasaki,KLE500,Trail,A2,JP,6500,2026-02,2026-02,t,0,623,,2.6
+251-500,10,KTM,KTM 390 ADVENTURE R,Trail,A2,AT,7499,2025-08,2025-08,f,200,596,198,2.5
+trail_125,0,,,,,,,,,,3049,4940,62,100.0
+trail_125,1,Macbor,MONTANA XR1 125 EVO,Trail,A1,CN,3499,2024-12,2025-04,f,653,865,32,17.5
+trail_125,2,Cyclone,RX2,Trail,A1,CN,3999,2026-05,2026-05,t,0,729,,14.8
+trail_125,3,MH Motorcycles,TRAY,Trail,A1,CN,3495,2023-03,2023-03,f,690,522,-24,10.6
+trail_125,4,Mitt,TY125T-26G,Trail,A1,CN,3195,2026-03,2026-04,t,0,474,,9.6
+trail_125,5,Rieju,AVENTURA 125,Trail,A1,ES,3993,2023-03,2023-03,f,358,468,31,9.5
+trail_125,6,Aprilia,RX 125,Trail,A1,IT,4450,2022-01,2022-01,f,247,314,27,6.4
+trail_125,7,QJMotor,SRT 125 DX,Trail,A1,CN,,2026-07,2026-07,t,0,308,,6.2
+trail_125,8,Mitt,TY125T-26F,Trail,A1,CN,3945,2023-06,2023-07,f,252,286,13,5.8
+trail_125,9,Mitt,TY125T-58E,Trail,A1,CN,3945,2025-09,2025-09,f,64,258,303,5.2
+trail_125,10,Next,NX CROSS 125I,Trail,A1,CN,2999,2025-09,2025-10,t,53,227,328,4.6

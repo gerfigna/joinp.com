@@ -1,34 +1,34 @@
 grupo,municipio,provincia,habitantes,uds,pc,pct_juridica
-<5000,"Hiruela, La",Madrid,88,150,1704.5,100.0
-<5000,Navas del Rey,Madrid,3420,891,260.5,98.4
+<5000,"Hiruela, La",Madrid,88,154,1750.0,100.0
+<5000,Navas del Rey,Madrid,3420,898,262.6,98.4
 <5000,Rajadell,Barcelona,597,73,122.3,90.4
-<5000,Venturada,Madrid,2622,267,101.8,93.3
+<5000,Venturada,Madrid,2622,271,103.4,93.4
 <5000,Patones,Madrid,617,50,81.0,98.0
->20000,Almuñécar,Granada,27544,530,19.2,3.4
->20000,Eivissa,Illes Balears,55337,889,16.1,16.0
->20000,Nerja,Málaga,22132,321,14.5,4.7
->20000,Roses,Girona,20365,289,14.2,7.6
->20000,Mijas,Málaga,95104,1311,13.8,3.2
->20000,Marbella,Málaga,159786,2185,13.7,8.7
->20000,Lloret de Mar,Girona,43000,586,13.6,7.8
->20000,Sant Josep de sa Talaia,Illes Balears,29761,400,13.4,7.8
->20000,Calp,Alicante/Alacant,27616,360,13.0,6.9
->20000,Chipiona,Cádiz,20076,251,12.5,0.8
->20000,Sant Antoni de Portmany,Illes Balears,29132,362,12.4,22.4
+>20000,Almuñécar,Granada,27544,537,19.5,3.4
+>20000,Eivissa,Illes Balears,55337,895,16.2,15.9
+>20000,Nerja,Málaga,22132,322,14.5,4.7
+>20000,Roses,Girona,20365,291,14.3,7.6
+>20000,Mijas,Málaga,95104,1323,13.9,3.4
+>20000,Marbella,Málaga,159786,2205,13.8,8.8
+>20000,Lloret de Mar,Girona,43000,588,13.7,7.8
+>20000,Sant Josep de sa Talaia,Illes Balears,29761,402,13.5,7.7
+>20000,Calp,Alicante/Alacant,27616,362,13.1,6.9
+>20000,Chipiona,Cádiz,20076,252,12.6,0.8
+>20000,Sant Antoni de Portmany,Illes Balears,29132,365,12.5,22.2
 >20000,Altea,Alicante/Alacant,24592,306,12.4,6.9
->20000,Rota,Cádiz,29289,352,12.0,8.5
->20000,Blanes,Girona,42699,505,11.8,3.2
->20000,Jerez de la Frontera,Cádiz,213634,2502,11.7,30.4
->50000 min,Ponferrada,León,63186,157,2.3,8.3
->50000 min,Ferrol,A Coruña,64367,145,2.2,2.8
+>20000,Rota,Cádiz,29289,353,12.1,8.5
+>20000,Blanes,Girona,42699,506,11.9,3.2
+>20000,Jerez de la Frontera,Cádiz,213634,2522,11.8,30.4
+>50000 min,Ponferrada,León,63186,158,2.3,8.2
+>50000 min,Ferrol,A Coruña,64367,146,2.2,2.7
 >50000 min,Ávila,Ávila,59107,134,2.2,1.5
 >50000 min,Segovia,Segovia,52375,117,1.9,12.8
->50000 min,Santiago de Compostela,A Coruña,100965,208,1.8,12.0
-grandes,Palma,Illes Balears,434786,4797,11.0,11.2
-grandes,Málaga,Málaga,599063,6314,10.5,8.6
-grandes,Barcelona,Barcelona,1731649,14318,8.3,15.7
-grandes,Sevilla,Sevilla,689423,4390,6.4,11.8
-grandes,València,Valencia/València,840792,4835,5.8,10.5
-grandes,Murcia,Murcia,479405,2676,5.6,10.8
-grandes,Zaragoza,Zaragoza,693091,3166,4.6,11.9
-grandes,Madrid,Madrid,3506730,13054,3.7,15.3
+>50000 min,Santiago de Compostela,A Coruña,100965,210,1.8,11.9
+grandes,Palma,Illes Balears,434786,4854,11.2,11.3
+grandes,Málaga,Málaga,599063,6390,10.7,8.5
+grandes,Barcelona,Barcelona,1731649,14521,8.4,15.8
+grandes,Sevilla,Sevilla,689423,4454,6.5,11.8
+grandes,València,Valencia/València,840792,4909,5.8,10.5
+grandes,Murcia,Murcia,479405,2700,5.6,10.7
+grandes,Zaragoza,Zaragoza,693091,3200,4.6,12.1
+grandes,Madrid,Madrid,3506730,13191,3.8,15.2

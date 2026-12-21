@@ -1,8 +1,8 @@
 fila,nombre,detalle,uds
 anio,2026,,577
-anio,2025,,533
-anio,2023,,353
-anio,2024,,299
+anio,2025,,536
+anio,2023,,357
+anio,2024,,319
 modelo_2026,BMW R 1300 RT,,251
 modelo_2026,Honda FORZA 350,,67
 modelo_2026,Honda NC 750 X,,47
@@ -15,26 +15,43 @@ municipio_2026,Palma,,61
 municipio_2026,Murcia,,26
 municipio_2026,Brunete,,20
 municipio_2026,Santa Cruz de Tenerife,,15
-oficial,2026,todas,592
-oficial,2025,todas,548
+oficial,2026,todas,595
+oficial,2025,todas,551
 oficial,2025,bmw,375
-oficial,2023,todas,359
-oficial,2024,todas,314
-oficial,2026,bmw,296
+oficial,2023,todas,363
+oficial,2024,todas,335
+oficial,2026,bmw,298
 oficial,2023,bmw,160
 oficial,2024,bmw,100
-oficial_bmw_2026,BMW R 1300 RT,,251
+oficial_bmw_2026,BMW R 1300 RT,,252
 oficial_bmw_2026,BMW C 400 GT,,23
 oficial_bmw_2026,BMW F 800 GS,,19
 oficial_bmw_2026,BMW C 400 X,,3
+oficial_bmw_2026,BMW F 900 GS,,1
+oficial_marca_2026,BMW,,298
+oficial_marca_2026,Honda,,165
+oficial_marca_2026,Yamaha,,66
+oficial_marca_2026,Kymco,,23
+oficial_marca_2026,SYM,,18
+oficial_marca_2026,Cyclone,,6
+oficial_marca_2026,Macbor,,4
+oficial_marca_2026,Zontes,,3
+oficial_marca_2026,CFMoto,,3
+oficial_marca_2026,Suzuki,,2
+oficial_marca_2026,KTM,,2
+oficial_marca_2026,Rieju,,2
+oficial_marca_2026,Voge,,1
+oficial_marca_2026,Kawasaki,,1
+oficial_marca_2026,Piaggio,,1
+oficial_modelo_2026,BMW R 1300 RT,,252
 rt_municipio,Madrid,"2025-11: 310, 2025-12: 28, 2026-10: 90, 2026-11: 110",538
 rt_municipio,Barcelona,2026-05: 20,20
 rt_municipio,Brunete,2026-05: 20,20
 rt_municipio,Pamplona/Iruña,"2025-12: 7, 2026-12: 8",15
 rt_municipio,Arrecife,2026-06: 3,3
-rt_total,2026,todas,983
+rt_total,2026,todas,998
 rt_total,2025,año completo,914
-rt_total,2025,todas,856
+rt_total,2025,todas,872
 rt_total,2025,policia,345
 rt_total,2025,año completo policia,345
 rt_total,2026,policia,251

@@ -2,7 +2,7 @@ fila,mes,pcx_25,pcx_26,var_pcx,var_mercado,cuota_125_25,cuota_125_26
 mes,1,519,585,12.7,16.7,7.8,9.0
 mes,10,930,921,-1.0,3.6,7.9,6.8
 mes,11,628,321,-48.9,9.1,8.0,3.2
-mes,12,282,107,-62.1,5.5,8.1,2.4
+mes,12,383,139,-63.7,9.3,8.3,2.3
 mes,2,706,642,-9.1,22.9,10.7,8.9
 mes,3,726,1071,47.5,37.9,9.5,9.9
 mes,4,671,1041,55.1,24.6,7.4,9.1
@@ -12,7 +12,9 @@ mes,7,1233,1271,3.1,8.1,8.5,7.4
 mes,8,764,1040,36.1,22.0,8.5,8.6
 mes,9,1106,1166,5.4,20.5,9.3,7.5
 dato,cuota_mercado,4.2,3.9,,,,
-dato,nmax_total,12335,13232,,,,
+dato,dic canarias,56,74,,,,
+dato,dic resto,327,65,,,,
+dato,nmax_total,12424,13394,,,,
 dato,nov: honda/adv-125,0,277,,,,
 dato,nov: honda/sh125i,238,299,,,,
 dato,nov: yamaha/nmax-125,652,1034,,,,
@@ -23,4 +25,4 @@ dato,oct_nov_26_prov: Madrid,91,18,,,,
 dato,oct_nov_26_prov: Málaga,95,19,,,,
 dato,oct_nov_26_prov: Sevilla,48,8,,,,
 dato,oct_nov_26_prov: Valencia/València,59,19,,,,
-dato,total,9449,10472,,,,
+dato,total,9550,10504,,,,
