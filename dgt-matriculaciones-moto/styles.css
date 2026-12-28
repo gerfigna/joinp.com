@@ -96,6 +96,15 @@ header p {
 
 .header-alert strong { color: #fbbf24; }
 
+.header-alert a {
+  color: #fbbf24;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  white-space: nowrap;
+}
+
+.header-alert a:hover { color: var(--fg); }
+
 .main {
   flex: 1;
   padding: 2rem 2.5rem;
