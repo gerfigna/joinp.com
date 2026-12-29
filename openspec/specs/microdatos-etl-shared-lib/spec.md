@@ -89,6 +89,20 @@ The `microdatos-etl/lib/` directory SHALL contain the following CommonJS modules
 - **WHEN** the server returns a non-2xx status code
 - **THEN** the promise rejects with an error indicating the status code
 
+### Requirement: http.js exports httpGetZip
+
+`lib/http.js` SHALL export `httpGetZip(url)`: like `httpGet`, but it rejects when the body does not start with the ZIP signature, whatever the content type. The error SHALL have `isHtml` set to `true` when the response is an HTML page.
+
+#### Scenario: HTML error page served with status 200
+
+- **WHEN** the server returns status 200 with an HTML page instead of a ZIP
+- **THEN** the promise rejects with an error whose `isHtml` is `true`
+
+#### Scenario: ZIP served with a generic content type
+
+- **WHEN** the body is a ZIP and the content type is `application/octet-stream`
+- **THEN** the promise resolves with a Buffer of the response body
+
 ### Requirement: zip.js exports extractTxtFromZip
 
 `lib/zip.js` SHALL export `extractTxtFromZip(zipBuf)`: accepts a Buffer containing a ZIP archive, extracts the first `.txt` entry, and returns its contents as a string.

@@ -23,7 +23,7 @@ joinp.com/
 │   │   ├── constants.js                # DATA_DIR shared base path
 │   │   ├── fields.js                   # FIELDS array, FIELD_MAP, getField()
 │   │   ├── normalize.js                # Brand/province normalization tables and functions
-│   │   ├── http.js                     # httpGet() with redirect following
+│   │   ├── http.js                     # httpGet() with redirect following, httpGetZip()
 │   │   ├── zip.js                      # extractTxtFromZip()
 │   │   ├── filter.js                   # isMotorcycleRow() predicate, extractRowFields()
 │   │   └── aggregate.js                # writeAggregates() and CSV path helpers
