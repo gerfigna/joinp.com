@@ -10,7 +10,7 @@ const LISTING_URL =
 const { DATA_DIR } = require('./lib/constants');
 const { normalizeProvince } = require('./lib/normalize');
 const { writeAggregates, writeAnnualAggregate, monthDir, csvField, parseCsvLine } = require('./lib/aggregate');
-const { httpGet } = require('./lib/http');
+const { httpGet, httpGetZip } = require('./lib/http');
 const { extractTxtFromZip } = require('./lib/zip');
 const { isMotorcycleRow, extractRowFields, isPlaceholderModel } = require('./lib/filter');
 const { updateMetadata } = require('./lib/metadata');
@@ -130,7 +130,8 @@ function writeMetadata() {
 }
 
 // Fallback when the listing page is down: build direct ZIP URLs for every day
-// after the last processed date (up to today). Days not yet published return 404.
+// after the last processed date (up to today). Days not yet published return 404,
+// or an HTML error page with status 200 while the DGT site is down.
 function candidateZipUrls() {
   const last = findLastDataDate();
   const start = last ? new Date(`${last}T00:00:00Z`) : new Date(Date.now() - 30 * 86400000);
@@ -173,9 +174,10 @@ async function main() {
     console.log(`Downloading: ${url}`);
     let zipBuf;
     try {
-      zipBuf = await httpGet(url);
+      zipBuf = await httpGetZip(url);
     } catch (e) {
       if (fromFallback && /HTTP 404/.test(e.message)) { console.log('  Not published yet (404) — skipping'); continue; }
+      if (fromFallback && e.isHtml) { console.warn(`  ${e.message} — skipping`); continue; }
       throw e;
     }
     console.log(`  Received ${zipBuf.length} bytes`);
